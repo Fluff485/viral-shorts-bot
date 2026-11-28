@@ -24,12 +24,12 @@ logger = logging.getLogger(__name__)
 
 GEMINI_API_BASE = "https://generativelanguage.googleapis.com/v1beta/models"
 DEFAULT_GEMINI_MODEL_CHAIN = (
-    "gemini-4-carbon",
-    "gemini-4-neon",
-    "gemini-3.1-pro-preview",
     "gemini-4-hydrogen",
     "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
     "gemini-3-flash-preview",
+    "gemini-3.1-flash-lite",
 )
 
 _JSON_FENCE_RE = re.compile(r"```(?:json)?\s*(\{.*?\})\s*```", re.DOTALL | re.IGNORECASE)
@@ -72,9 +72,9 @@ class GeminiCuratorClient:
         self,
         api_key: str,
         *,
-        model: str = "gemini-4-carbon",
+        model: str = "gemini-4-hydrogen",
         fallback_models: tuple[str, ...] = DEFAULT_GEMINI_MODEL_CHAIN,
-        timeout: int = 90,
+        timeout: int = 35,
     ) -> None:
         self.api_key = api_key.strip()
         if not self.api_key:
