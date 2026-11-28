@@ -1,0 +1,161 @@
+name: 24/7 Viral Trend & IRL Shorts AI Curator
+
+on:
+  schedule:
+    # Runs every 4 hours 24/7 (UTC 00:00, 04:00, 08:00, 12:00, 16:00, 20:00)
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (AI pick + render + Gemini Vision QA without uploading)"
+        type: boolean
+        default: false
+      gemini_model:
+        description: "Optional Gemini model override (default: gemini-4-hydrogen)"
+        type: string
+        default: "gemini-4-hydrogen"
+      scope:
+        description: "Discovery scope ('trending' or specific Twitch category)"
+        type: string
+        default: "trending"
+
+concurrency:
+  group: viral-curator-single-runner
+  cancel-in-progress: false
+
+jobs:
+  curate-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install system FFmpeg & display fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+
+      - name: Install project dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+
+      - name: Restore persistent state & refreshed tokens cache
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/state.db
+            data/events_watchlist.json
+            data/.cloud_tokens
+          key: curator-state-${{ github.run_id }}
+          restore-keys: |
+            curator-state-
+
+      - name: Hydrate credentials & tokens from GitHub Secrets (preserving fresher rotated tokens)
+        env:
+          ENV_FILE_SECRET: ${{ secrets.ENV_FILE }}
+          GEMINI_API_KEY_SECRET: ${{ secrets.GEMINI_API_KEY }}
+          CLIENT_SECRETS_JSON: ${{ secrets.CLIENT_SECRETS_JSON }}
+          YOUTUBE_TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN_JSON }}
+          TIKTOK_TOKEN_JSON: ${{ secrets.TIKTOK_TOKEN_JSON }}
+          INSTAGRAM_TOKEN_JSON: ${{ secrets.INSTAGRAM_TOKEN_JSON }}
+        run: |
+          python - <<'PY'
+          import json, os, shutil
+          from pathlib import Path
+
+          def write_if_present(path: Path, raw: str) -> None:
+              if raw and raw.strip():
+                  path.write_text(raw.strip() + "\n", encoding="utf-8")
+
+          write_if_present(Path(".env"), os.environ.get("ENV_FILE_SECRET", ""))
+          write_if_present(Path("client_secrets.json"), os.environ.get("CLIENT_SECRETS_JSON", ""))
+
+          # Reconcile OAuth tokens: keep whichever copy (cached vs GitHub Secret) has the newer expiry
+          cache_dir = Path("data/.cloud_tokens")
+          cache_dir.mkdir(parents=True, exist_ok=True)
+          for fname, env_key in (
+              ("youtube_token.json", "YOUTUBE_TOKEN_JSON"),
+              ("tiktok_token.json", "TIKTOK_TOKEN_JSON"),
+              ("instagram_token.json", "INSTAGRAM_TOKEN_JSON"),
+          ):
+              secret_raw = (os.environ.get(env_key) or "").strip()
+              cached = cache_dir / fname
+              target = Path(fname)
+              use_cached = False
+              if cached.exists() and secret_raw:
+                  try:
+                      c_exp = int(json.loads(cached.read_text(encoding="utf-8")).get("expires_at") or 0)
+                      s_exp = int(json.loads(secret_raw).get("expires_at") or 0)
+                      use_cached = c_exp > s_exp
+                  except Exception:
+                      use_cached = False
+              elif cached.exists():
+                  use_cached = True
+
+              if use_cached:
+                  shutil.copy2(cached, target)
+                  print(f"Loaded newer cached {fname}")
+              elif secret_raw:
+                  target.write_text(secret_raw + "\n", encoding="utf-8")
+                  print(f"Hydrated {fname} from GitHub Secret")
+
+          # Ensure GEMINI_API_KEY from dedicated secret is always present
+          g_key = (os.environ.get("GEMINI_API_KEY_SECRET") or "").strip()
+          if g_key:
+              env_path = Path(".env")
+              existing = env_path.read_text(encoding="utf-8") if env_path.exists() else ""
+              lines = [ln for ln in existing.splitlines() if not ln.startswith("GEMINI_API_KEY=")]
+              lines.append(f"GEMINI_API_KEY={g_key}")
+              env_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+          PY
+
+      - name: Run 24/7 Gemini 4 + Vision AI Curator
+        env:
+          DRY_RUN_INPUT: ${{ inputs.dry_run || 'false' }}
+          MODEL_INPUT: ${{ inputs.gemini_model || 'gemini-4-hydrogen' }}
+          SCOPE_INPUT: ${{ inputs.scope || 'trending' }}
+        run: |
+          ARGS="--limit 15 --model ${MODEL_INPUT} --game ${SCOPE_INPUT}"
+          if [ "${DRY_RUN_INPUT}" = "true" ]; then
+            ARGS="${ARGS} --dry-run"
+          fi
+          gta6-shorts curate ${ARGS}
+
+      - name: Snapshot refreshed OAuth tokens into cache folder
+        if: always()
+        run: |
+          mkdir -p data/.cloud_tokens
+          for f in youtube_token.json tiktok_token.json instagram_token.json; do
+            if [ -f "$f" ]; then cp "$f" "data/.cloud_tokens/$f"; fi
+          done
+
+      - name: Save persistent state & tokens cache for next 4h run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/state.db
+            data/events_watchlist.json
+            data/.cloud_tokens
+          key: curator-state-${{ github.run_id }}
+
+      - name: Upload preview frames & run log artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: curator-run-${{ github.run_number }}
+          retention-days: 7
+          if-no-files-found: ignore
+          path: |
+            output/shorts/*_preview.jpg
+            output/shorts/*.caption.txt
+            data/bot.log

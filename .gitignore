@@ -1,0 +1,13 @@
+.env
+client_secrets.json
+youtube_token.json
+tiktok_token.json
+instagram_token.json
+data/
+output/
+.venv/
+.uv-cache/
+.uv-python/
+__pycache__/
+*.pyc
+.pytest_cache/

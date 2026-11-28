@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gta6-shorts-bot"
+version = "0.2.0"
+description = "Curate viral GTA 6 Twitch moments where chat explodes, render 9:16 Shorts with 3D typography, and publish to YouTube & TikTok."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32.0",
+    "urllib3>=2.2.0",
+    "yt-dlp>=2025.1.0",
+    "imageio-ffmpeg>=0.5.1",
+    "google-api-python-client>=2.140.0",
+    "google-auth-oauthlib>=1.2.0",
+    "google-auth-httplib2>=0.2.0",
+    "python-dotenv>=1.0.1",
+    "pillow>=11.0.0",
+    "opencv-python-headless>=4.10.0",
+    "numpy>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+gta6-shorts = "gta6_shorts.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/gta6_shorts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
