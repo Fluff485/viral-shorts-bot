@@ -1,8 +1,8 @@
 {
-  "server_time_utc": "2026-12-04T04:13:02.958232+00:00",
+  "server_time_utc": "2026-12-04T04:29:18.204289+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
-  "snapshot_source": "desktop_init",
+  "snapshot_source": "desktop",
   "status": {
     "game_name": "trending",
     "shorts_layout": "split",
@@ -238,7 +238,7 @@
       }
     },
     "pending_inbox_count": 0,
-    "checked_at": "2026-12-04T04:13:02.957224+00:00"
+    "checked_at": "2026-12-04T04:29:18.203291+00:00"
   },
   "incidents": [
     {
