@@ -1,0 +1,106 @@
+{
+  "updated_at": "2026-12-04T04:13:03.952311+00:00",
+  "settings": {},
+  "quarantine_add": [],
+  "quarantine_remove": [],
+  "events": [
+    {
+      "id": "gta6-drops",
+      "name": "GTA 6 Trailers, Leaks & Creator Marathons",
+      "keywords": [
+        "gta 6",
+        "gta vi",
+        "rockstar games",
+        "vice city",
+        "lucia",
+        "jason gta"
+      ],
+      "categories": [
+        "Grand Theft Auto VI"
+      ],
+      "creators": [
+        "kaicenat",
+        "ishowspeed",
+        "xqc",
+        "jynxzi",
+        "caseoh_"
+      ],
+      "niche": "gaming",
+      "drop_time_utc": null,
+      "pre_window_min": 30,
+      "post_window_hours": 12,
+      "enabled": true
+    },
+    {
+      "id": "mega-streamer-irl-collabs",
+      "name": "Mega-Streamer IRL Tours, Subathons & Celebrity Collabs",
+      "keywords": [
+        "world tour",
+        "in real life",
+        "subathon",
+        "mafiathon",
+        "streamer awards",
+        "celebrity",
+        "collab",
+        "mrbeast",
+        "drake",
+        "kevin hart",
+        "lebron"
+      ],
+      "categories": [
+        "Just Chatting",
+        "IRL",
+        "Special Events"
+      ],
+      "creators": [
+        "kaicenat",
+        "ishowspeed",
+        "plaqueboymax",
+        "jasontheween",
+        "stableronaldo",
+        "lacy",
+        "fanum",
+        "agent00",
+        "extraemily"
+      ],
+      "niche": "irl",
+      "drop_time_utc": null,
+      "pre_window_min": 30,
+      "post_window_hours": 12,
+      "enabled": true
+    },
+    {
+      "id": "major-sports-combat-events",
+      "name": "Major Fight Nights, Knockouts & Championship Finals",
+      "keywords": [
+        "ufc",
+        "knockout",
+        "boxing",
+        "championship",
+        "super bowl",
+        "world cup",
+        "champions league",
+        "nba finals",
+        "pgl",
+        "esports world cup"
+      ],
+      "categories": [
+        "Sports",
+        "Special Events",
+        "Just Chatting"
+      ],
+      "creators": [
+        "ishowspeed",
+        "kaicenat",
+        "jynxzi",
+        "hasanabi",
+        "xqc"
+      ],
+      "niche": "sports",
+      "drop_time_utc": null,
+      "pre_window_min": 30,
+      "post_window_hours": 8,
+      "enabled": true
+    }
+  ]
+}
