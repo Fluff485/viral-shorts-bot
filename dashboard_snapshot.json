@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-04T04:35:27.410911+00:00",
+  "server_time_utc": "2026-12-04T05:01:51.549877+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 0,
     "recent_uploads": [
+      {
+        "source_key": "clip:ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "caseoh_: CASEOH REVEALED HIS SPOTIFY WRAPPED! #IRL #Viral #Shorts",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
+        "hype_score": 6553.46,
+        "peak_mps": 16.2,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7715309341880125458",
+        "instagram_media_id": null,
+        "created_at": "2026-12-04T05:01:49.152427+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_ComfortablePopularPicklesSm_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "CASEOH REVEALED HIS SPOTIFY WRAPPED!\n\nChat went crazy at 16.2 msgs/sec watching @caseoh_! Follow for the biggest viral moments & breaking drops.\n\n#IRL #caseoh #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:TsundereSpeedyHareResidentSleeper-NVBoCCJtkUVbgTLV",
         "source_type": "clip",
@@ -212,6 +230,12 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
+      "v_inbox_file~v2.7715309341880125458": {
+        "status": "SEND_TO_USER_INBOX",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
       "v_inbox_file~v2.7713177846889400326": {
         "status": "PUBLISH_COMPLETE",
         "post_ids": [
@@ -237,8 +261,8 @@
         "fail_reason": null
       }
     },
-    "pending_inbox_count": 0,
-    "checked_at": "2026-12-04T04:35:27.410158+00:00"
+    "pending_inbox_count": 1,
+    "checked_at": "2026-12-04T05:01:51.549051+00:00"
   },
   "incidents": [],
   "quarantined": [],
@@ -381,7 +405,7 @@
       },
       {
         "id": "live-surge-caseoh_",
-        "name": "Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8",
+        "name": "Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -400,7 +424,7 @@
       },
       {
         "id": "live-surge-theburntpeanut",
-        "name": "Live Stream Surge: TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGE",
+        "name": "Live Stream Surge: TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGE",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -422,7 +446,7 @@
       },
       {
         "id": "live-surge-ow_esports",
-        "name": "Live Stream Surge: ow_esports (21,647 live): [DROPS] OWCS World Finals | Day 3",
+        "name": "Live Stream Surge: ow_esports (24,393 live): [DROPS] OWCS World Finals | Day 3",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -438,50 +462,6 @@
         ],
         "creators": [
           "ow_esports"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-primevideo",
-        "name": "Live Stream Surge: PrimeVideo (20,850 live): Thursday Night Football: Kansas City Ch",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "primevideo",
-          "thursday night",
-          "night football",
-          "football kansas",
-          "kansas city"
-        ],
-        "categories": [
-          "Sports"
-        ],
-        "creators": [
-          "primevideo"
-        ],
-        "niche": "sports",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-xqc",
-        "name": "Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "xqc",
-          "click lock",
-          "lock drama",
-          "drama games",
-          "games reacts"
-        ],
-        "categories": [
-          "ROB RUN"
-        ],
-        "creators": [
-          "xqc"
         ],
         "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
@@ -506,7 +486,7 @@
         "heat_score": 100.0,
         "sample_headlines": [
           "ROB RUN",
-          "TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
+          "TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
         ],
         "is_breaking_drop": false
       },
@@ -514,9 +494,9 @@
         "theme": "Thursday Night",
         "keywords": [
           "thursday night",
+          "chiefs-rams thursday",
           "night football",
-          "football highlights",
-          "highlights chiefs",
+          "football learned",
           "primevideo",
           "football kansas"
         ],
@@ -527,8 +507,8 @@
         "niche": "sports",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
-          "PrimeVideo (20,850 live): Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams \u2013 December 3rd,"
+          "Chiefs-Rams on 'Thursday Night Football': What We Learned from Kansas City's 17-10 win",
+          "PrimeVideo (13,324 live): Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams \u2013 December 3rd,"
         ],
         "is_breaking_drop": false
       },
@@ -536,9 +516,9 @@
         "theme": "Night Football",
         "keywords": [
           "night football",
+          "chiefs-rams thursday",
           "thursday night",
-          "football highlights",
-          "highlights chiefs",
+          "football learned",
           "primevideo",
           "football kansas"
         ],
@@ -549,8 +529,8 @@
         "niche": "sports",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Week 13 Thursday Night Football highlights: Chiefs visit the Rams",
-          "PrimeVideo (20,850 live): Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams \u2013 December 3rd,"
+          "Chiefs-Rams on 'Thursday Night Football': What We Learned from Kansas City's 17-10 win",
+          "PrimeVideo (13,324 live): Thursday Night Football: Kansas City Chiefs vs. Los Angeles Rams \u2013 December 3rd,"
         ],
         "is_breaking_drop": false
       },
@@ -592,7 +572,7 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
+          "TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
         ],
         "is_breaking_drop": false
       },
@@ -610,7 +590,7 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
+          "TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
         ],
         "is_breaking_drop": false
       },
@@ -629,7 +609,7 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
+          "TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
         ],
         "is_breaking_drop": false
       },
@@ -648,7 +628,7 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (41,547 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
+          "TheBurntPeanut (40,845 live): ROB RUN | THE DYNASTY GROWS STRONGER BYE THE DAY | JOHN X KONA | #BUNGULATE"
         ],
         "is_breaking_drop": false
       }
@@ -659,53 +639,12 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:BoldAbstemiousMagpieAMPTropPunch-PkCLG_WxQCd6Kna-",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "nickeh gta6",
-        "source_url": "https://www.twitch.tv/xqc/clip/BoldAbstemiousMagpieAMPTropPunch-PkCLG_WxQCd6Kna-",
-        "hype_score": 10103.5,
-        "peak_mps": 16.2,
-        "unique_chatters": 194,
-        "hype_ratio": 0.43,
-        "sample_messages": [
-          "THEY ARE FRIENDS WITH AN ACTUAL ANIMAL ABUSER AND THEY ARE SAYING THIS @xQc",
-          "PLACE",
-          "bro has sense thank fuck",
-          "PLACE",
-          "IFISPEAK",
-          "IFISPEAK",
-          "TOP COMMENT LO",
-          "LOL PLACE"
-        ],
-        "view_count": 62681,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 496.6,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 1,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
         "source_type": "clip",
         "broadcaster": "caseoh_",
         "title": "case wrapped",
         "source_url": "https://www.twitch.tv/caseoh_/clip/ComfortablePopularPicklesSmoocherZ-xtLhmPWNdgPlFS7Y",
-        "hype_score": 6531.95,
+        "hype_score": 6553.46,
         "peak_mps": 16.2,
         "unique_chatters": 200,
         "hype_ratio": 0.51,
@@ -719,18 +658,18 @@
           "CLASSIC",
           "bro listening to a little bit of this and a little bit of that"
         ],
-        "view_count": 3193,
+        "view_count": 3279,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 13.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 223.3,
+        "views_per_hour": 222.5,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 2,
+        "index": 1,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.1,
@@ -746,10 +685,10 @@
         "broadcaster": "caseoh_",
         "title": "messed up",
         "source_url": "https://www.twitch.tv/caseoh_/clip/BoldPluckyEggplantPeanutButterJellyTime-LRxcUQMpAVZ8a638",
-        "hype_score": 5781.71,
+        "hype_score": 5594.1,
         "peak_mps": 14.6,
-        "unique_chatters": 138,
-        "hype_ratio": 0.42,
+        "unique_chatters": 106,
+        "hype_ratio": 0.45,
         "sample_messages": [
           "Omg",
           "gta 6 rewired his brain everyone",
@@ -760,59 +699,18 @@
           "L road roage",
           "FRRR"
         ],
-        "view_count": 8578,
+        "view_count": 8624,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 140.3,
+        "views_per_hour": 140.1,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 3,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "hasan gamba warlord",
-        "source_url": "https://www.twitch.tv/xqc/clip/NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
-        "hype_score": 4865.87,
-        "peak_mps": 14.0,
-        "unique_chatters": 94,
-        "hype_ratio": 0.32,
-        "sample_messages": [
-          "????????",
-          "????",
-          "SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL",
-          "????",
-          "\ud83d\ude2domg so insufferable",
-          "XQC OP",
-          "SHEEESH CAUGHT 4K",
-          "PLACE ZAPPER OF HEAVENS"
-        ],
-        "view_count": 10571,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 5.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 134.5,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 4,
+        "index": 2,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -828,10 +726,10 @@
         "broadcaster": "caseoh_",
         "title": "got nothing",
         "source_url": "https://www.twitch.tv/caseoh_/clip/HungrySmellyJackalTwitchRaid-hHwh958UVAwf0AZs",
-        "hype_score": 4683.56,
+        "hype_score": 4622.5,
         "peak_mps": 11.8,
-        "unique_chatters": 170,
-        "hype_ratio": 0.44,
+        "unique_chatters": 138,
+        "hype_ratio": 0.48,
         "sample_messages": [
           "DANGGGG",
           "GET EMMM CASE GET EMMMM",
@@ -842,18 +740,18 @@
           "He\u2019s hit!!!",
           "HEAL"
         ],
-        "view_count": 5382,
+        "view_count": 5410,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 9.0,
         "category_name": "Half Sword",
         "niche": "gaming",
-        "views_per_hour": 143.5,
+        "views_per_hour": 142.6,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 5,
+        "index": 3,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -869,9 +767,9 @@
         "broadcaster": "caseoh_",
         "title": "bathroom scare",
         "source_url": "https://www.twitch.tv/caseoh_/clip/BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
-        "hype_score": 4551.98,
-        "peak_mps": 12.0,
-        "unique_chatters": 123,
+        "hype_score": 3018.33,
+        "peak_mps": 9.8,
+        "unique_chatters": 49,
         "hype_ratio": 0.37,
         "sample_messages": [
           "OMGG",
@@ -883,18 +781,18 @@
           "WHATS THAT",
           "DID HE DO THAT?"
         ],
-        "view_count": 9950,
+        "view_count": 9990,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
+        "clip_trim_start_sec": 0.0,
         "category_name": "Last Bake",
         "niche": "gaming",
-        "views_per_hour": 115.8,
+        "views_per_hour": 115.6,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 6,
+        "index": 4,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.16,
@@ -905,94 +803,12 @@
         "rendered": false
       },
       {
-        "source_key": "clip:EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "liar",
-        "source_url": "https://www.twitch.tv/xqc/clip/EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
-        "hype_score": 3560.47,
-        "peak_mps": 8.8,
-        "unique_chatters": 96,
-        "hype_ratio": 0.19,
-        "sample_messages": [
-          "PLACE",
-          "PLACE",
-          "PLACE",
-          "PLACE SIT",
-          "PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN",
-          "TRUEING",
-          "tf you mean could he did that shit live lmfao",
-          "PLACE MAO ZAPDOG"
-        ],
-        "view_count": 20444,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 17.7,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 260.9,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 7,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "viewbottahs",
-        "source_url": "https://www.twitch.tv/xqc/clip/HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
-        "hype_score": 3021.65,
-        "peak_mps": 11.6,
-        "unique_chatters": 138,
-        "hype_ratio": 0.18,
-        "sample_messages": [
-          "LACY LOL",
-          "KICK KEVIN ANDY",
-          "SHUT UP THE GOD GAMER IS SPEAKING madcat",
-          "LO SEZ U",
-          "LACY LO",
-          "@XQC BRO ITS RAKAI BOT",
-          "POGGERS",
-          "RAKAI BOT"
-        ],
-        "view_count": 1298,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 5.3,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 207.6,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 8,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:DarkRudeGoldfishHumbleLife-7rb4ULLUHmozWn2c",
         "source_type": "clip",
         "broadcaster": "caseoh_",
         "title": ".",
         "source_url": "https://www.twitch.tv/caseoh_/clip/DarkRudeGoldfishHumbleLife-7rb4ULLUHmozWn2c",
-        "hype_score": 1865.49,
+        "hype_score": 1866.61,
         "peak_mps": 6.6,
         "unique_chatters": 69,
         "hype_ratio": 0.3,
@@ -1006,18 +822,18 @@
           "W 5",
           "Lmao"
         ],
-        "view_count": 3645,
+        "view_count": 3663,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 150.4,
+        "views_per_hour": 148.5,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 9,
+        "index": 5,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.16,
@@ -1028,92 +844,28 @@
         "rendered": false
       },
       {
-        "source_key": "clip:FitAwkwardPeafowlGivePLZ-qILWNrPrDLL8Ywdq",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "xqc defends ohne",
-        "source_url": "https://www.twitch.tv/xqc/clip/FitAwkwardPeafowlGivePLZ-qILWNrPrDLL8Ywdq",
-        "hype_score": 1808.48,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 13450,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 0.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 106.5,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 10,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:InquisitiveRelievedCucumberBCouch-xHtmHIMqn9T2iypq",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "Hasan clip ive clipped 67",
-        "source_url": "https://www.twitch.tv/xqc/clip/InquisitiveRelievedCucumberBCouch-xHtmHIMqn9T2iypq",
-        "hype_score": 1754.15,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 11843,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 93.7,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (20,471 live): \ud83d\udc27LIVE\ud83d\udc27CLICK\ud83d\udc27LOCK IN\ud83d\udc27DRAMA\ud83d\udc27NEWS\ud83d\udc27VIDEOS\ud83d\udc27GAMES\ud83d\udc27RE"
-        ],
-        "is_breaking_event": true,
-        "index": 11,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
         "source_type": "clip",
         "broadcaster": "caseoh_",
         "title": "Caseoh died",
         "source_url": "https://www.twitch.tv/caseoh_/clip/UnusualSingleKoupreyPipeHype-Zb4A-aeSjFGo-ij_",
-        "hype_score": 1586.35,
+        "hype_score": 1586.46,
         "peak_mps": 0.0,
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 6981,
+        "view_count": 6997,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Alone at School: Christmas",
         "niche": "gaming",
-        "views_per_hour": 74.5,
+        "views_per_hour": 74.3,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 12,
+        "index": 6,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1129,23 +881,23 @@
         "broadcaster": "caseoh_",
         "title": "HES ALIVE????",
         "source_url": "https://www.twitch.tv/caseoh_/clip/NimblePreciousFriseeDoritosChip-8GTU3z7V-bFQa0Fu",
-        "hype_score": 1454.76,
+        "hype_score": 1455.58,
         "peak_mps": 0.0,
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 3848,
+        "view_count": 3868,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 2.0,
         "category_name": "Half Sword",
         "niche": "gaming",
-        "views_per_hour": 78.9,
+        "views_per_hour": 78.7,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 13,
+        "index": 7,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1161,23 +913,23 @@
         "broadcaster": "caseoh_",
         "title": "Who's outside?",
         "source_url": "https://www.twitch.tv/caseoh_/clip/TenuousSuperPuffinYouDontSay-BwsFHPO3vmdYEIXi",
-        "hype_score": 1382.68,
+        "hype_score": 1382.53,
         "peak_mps": 0.0,
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 3714,
+        "view_count": 3721,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 2.0,
         "category_name": "Haishin",
         "niche": "gaming",
-        "views_per_hour": 51.5,
+        "views_per_hour": 51.3,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (53,834 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "EVENT:Live Stream Surge: caseoh_ (55,629 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
         ],
         "is_breaking_event": true,
-        "index": 14,
+        "index": 8,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1188,33 +940,282 @@
         "rendered": false
       },
       {
-        "source_key": "yt:2P1nE57dvNw",
-        "source_type": "youtube_clip",
-        "broadcaster": "Kai Cenat Live",
-        "title": "The Kai N' Speed Show | Official Trailer",
-        "source_url": "https://www.youtube.com/watch?v=2P1nE57dvNw",
-        "hype_score": 398.45,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 18654991,
+        "source_key": "clip:BoldAbstemiousMagpieAMPTropPunch-PkCLG_WxQCd6Kna-",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "nickeh gta6",
+        "source_url": "https://www.twitch.tv/xqc/clip/BoldAbstemiousMagpieAMPTropPunch-PkCLG_WxQCd6Kna-",
+        "hype_score": 6606.75,
+        "peak_mps": 16.2,
+        "unique_chatters": 194,
+        "hype_ratio": 0.43,
+        "sample_messages": [
+          "THEY ARE FRIENDS WITH AN ACTUAL ANIMAL ABUSER AND THEY ARE SAYING THIS @xQc",
+          "PLACE",
+          "bro has sense thank fuck",
+          "PLACE",
+          "IFISPEAK",
+          "IFISPEAK",
+          "TOP COMMENT LO",
+          "LOL PLACE"
+        ],
+        "view_count": 62745,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 0.0,
-        "category_name": "Real Life / YouTube Viral",
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 0.0,
+        "views_per_hour": 495.4,
         "matched_trends": [
-          "Kai Cenat"
+          "Click Lock"
         ],
-        "is_breaking_event": true,
-        "index": 15,
+        "is_breaking_event": false,
+        "index": 9,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "hasan gamba warlord",
+        "source_url": "https://www.twitch.tv/xqc/clip/NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
+        "hype_score": 2448.61,
+        "peak_mps": 11.8,
+        "unique_chatters": 65,
+        "hype_ratio": 0.31,
+        "sample_messages": [
+          "????????",
+          "????",
+          "SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL",
+          "????",
+          "\ud83d\ude2domg so insufferable",
+          "XQC OP",
+          "SHEEESH CAUGHT 4K",
+          "PLACE ZAPPER OF HEAVENS"
+        ],
+        "view_count": 10579,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 133.9,
+        "matched_trends": [
+          "Click Lock"
+        ],
+        "is_breaking_event": false,
+        "index": 10,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:WimpySpookyCockroachBrokeBack-xRb7gmFCLc1CtfC0",
+        "source_type": "clip",
+        "broadcaster": "HasanAbi",
+        "title": "The most annoying chatters are the AI obsessed ones",
+        "source_url": "https://www.twitch.tv/hasanabi/clip/WimpySpookyCockroachBrokeBack-xRb7gmFCLc1CtfC0",
+        "hype_score": 2443.94,
+        "peak_mps": 13.6,
+        "unique_chatters": 213,
+        "hype_ratio": 0.43,
+        "sample_messages": [
+          "@HasanAbi People need to read the Player Piano!!!!",
+          "the irony of people giving their opinion statements in the chat right now lmao",
+          "OMEGALUL",
+          "@HasanAbi chatters are pretty fucking stupid sometimes, what can you do",
+          "Dawg this is a great summary of what its like taling about ai with anyone ever",
+          "lmfao",
+          "SADGE",
+          "KEKW"
+        ],
+        "view_count": 3399,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 374.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 11,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.33,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.33); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "liar",
+        "source_url": "https://www.twitch.tv/xqc/clip/EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
+        "hype_score": 2328.33,
+        "peak_mps": 8.8,
+        "unique_chatters": 96,
+        "hype_ratio": 0.19,
+        "sample_messages": [
+          "PLACE",
+          "PLACE",
+          "PLACE",
+          "PLACE SIT",
+          "PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN",
+          "TRUEING",
+          "tf you mean could he did that shit live lmfao",
+          "PLACE MAO ZAPDOG"
+        ],
+        "view_count": 20473,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 17.7,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 259.8,
+        "matched_trends": [
+          "Click Lock"
+        ],
+        "is_breaking_event": false,
+        "index": 12,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.08,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "viewbottahs",
+        "source_url": "https://www.twitch.tv/xqc/clip/HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
+        "hype_score": 1989.35,
+        "peak_mps": 11.6,
+        "unique_chatters": 138,
+        "hype_ratio": 0.18,
+        "sample_messages": [
+          "LACY LOL",
+          "KICK KEVIN ANDY",
+          "SHUT UP THE GOD GAMER IS SPEAKING madcat",
+          "LO SEZ U",
+          "LACY LO",
+          "@XQC BRO ITS RAKAI BOT",
+          "POGGERS",
+          "RAKAI BOT"
+        ],
+        "view_count": 1364,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 5.3,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 203.9,
+        "matched_trends": [
+          "Click Lock"
+        ],
+        "is_breaking_event": false,
+        "index": 13,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "intelligence",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/BumblingGorgeousKangarooCharlietheUnicorn-8qmAsVcOyoSEQ8Y0",
+        "hype_score": 1975.18,
+        "peak_mps": 15.2,
+        "unique_chatters": 173,
+        "hype_ratio": 0.37,
+        "sample_messages": [
+          "LMFAO",
+          "GO CHESS",
+          "OOOO NEW PB NOT BAD KID",
+          "PLAY FARFLUNG",
+          "GO CHESS ,",
+          "THAT WAS SO PAINFULLLLL MY GOD",
+          "LUL",
+          "bro thinks he gunna top early stream"
+        ],
+        "view_count": 2122,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 3.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 240.8,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 14,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.16,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "wwww kai",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/CredulousImpartialClipzRiPepperonis-FdhShoYHhgzvc1Kh",
+        "hype_score": 1698.53,
+        "peak_mps": 9.4,
+        "unique_chatters": 98,
+        "hype_ratio": 0.61,
+        "sample_messages": [
+          "WWWWWWWWWWWWWWWWWW",
+          "SIEBE GET YOUR BLACK ASS IN HERE",
+          "w whatnot",
+          "IM STILL ON PS4",
+          "That\u2019s crazy stuf",
+          "MEEEEEE PS5",
+          "W",
+          "bro u just got channel points me bru"
+        ],
+        "view_count": 26284,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 176.8,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 15,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.1,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.10); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
