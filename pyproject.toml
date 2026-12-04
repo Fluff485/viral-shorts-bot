@@ -26,6 +26,9 @@ dependencies = [
 dev = [
     "pytest>=8.3.0",
 ]
+desktop = [
+    "pywebview>=5.0.0",
+]
 
 [project.scripts]
 gta6-shorts = "gta6_shorts.cli:main"

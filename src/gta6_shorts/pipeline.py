@@ -783,6 +783,25 @@ def _load_cached_candidate(settings: Settings, selector: str) -> tuple[str, Cand
                 chosen = item
                 break
     if chosen is None:
+        # Fallback to SQLite processed_moments so historical uploads can be retried from Dashboard
+        store = StateStore(settings.db_path)
+        rec = store.get_processed(selector) or store.get_processed(f"clip:{selector}")
+        if rec is not None:
+            return canonical_game, CandidateMoment(
+                source_key=rec.source_key,
+                source_type=rec.source_type,
+                broadcaster=rec.broadcaster,
+                title=rec.title,
+                source_url=rec.source_url,
+                hype_score=rec.hype_score,
+                peak_mps=rec.peak_mps,
+                unique_chatters=0,
+                hype_ratio=0.0,
+                sample_messages=[],
+                view_count=0,
+                category_name=canonical_game,
+                niche=classify_niche(canonical_game, rec.title),
+            )
         raise LookupError(f"Candidate {selector!r} not found in {cache_path}.")
 
     return canonical_game, CandidateMoment(

@@ -125,12 +125,27 @@ def _resolve_ytdlp_ffmpeg_location() -> str:
     return str(scripts_dir)
 
 
+def _subprocess_win_kwargs() -> dict[str, int | object]:
+    """Prevent child ffmpeg/ffprobe processes from popping blank console windows under pythonw.exe."""
+    if sys.platform == "win32":
+        return {
+            "creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0x08000000),
+            "stdin": subprocess.DEVNULL,
+        }
+    return {"stdin": subprocess.DEVNULL}
+
+
 def has_audio_stream(video_path: Path, ffmpeg_exe: str | None = None) -> bool:
     """Inspect media container headers via ffmpeg to verify an audio stream is present."""
     if not video_path.exists():
         return True
     exe = ffmpeg_exe or resolve_ffmpeg_exe()
-    proc = subprocess.run([exe, "-hide_banner", "-i", str(video_path)], capture_output=True, text=True)
+    proc = subprocess.run(
+        [exe, "-hide_banner", "-i", str(video_path)],
+        capture_output=True,
+        text=True,
+        **_subprocess_win_kwargs(),
+    )
     return "Audio:" in proc.stderr
 
 
@@ -1047,6 +1062,10 @@ def _mp4_output_flags(video_map: str, audio_map: str, duration_sec: int, dest: P
         "yuv420p",
         "-c:a",
         "aac",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
         "-b:a",
         "192k",
         "-movflags",
@@ -1407,7 +1426,7 @@ def format_as_short(
             social_output_path is not None,
             output_path.name,
         )
-        proc = subprocess.run(cmd, capture_output=True, text=True)
+        proc = subprocess.run(cmd, capture_output=True, text=True, **_subprocess_win_kwargs())
         if proc.returncode != 0 and layout == "split":
             logger.warning(
                 "Split layout ffmpeg failed (%d); self-healing with full 9:16 crop fallback...",
@@ -1429,7 +1448,7 @@ def format_as_short(
                 sfx_wav=sfx_wav,
                 input_has_audio=audio_present,
             )
-            proc = subprocess.run(fallback_cmd, capture_output=True, text=True)
+            proc = subprocess.run(fallback_cmd, capture_output=True, text=True, **_subprocess_win_kwargs())
         if proc.returncode != 0:
             raise RuntimeError(f"ffmpeg failed ({proc.returncode}):\n{proc.stderr[-1500:]}")
     return output_path
@@ -1450,6 +1469,7 @@ def extract_preview_frames(
         [ff, "-y", "-ss", "1.5", "-i", str(short_path), "-vframes", "1", "-q:v", "2", str(preview_short)],
         check=True,
         capture_output=True,
+        **_subprocess_win_kwargs(),
     )
     subprocess.run(
         [
@@ -1467,6 +1487,7 @@ def extract_preview_frames(
         ],
         check=True,
         capture_output=True,
+        **_subprocess_win_kwargs(),
     )
 
     if preview_raw.exists():

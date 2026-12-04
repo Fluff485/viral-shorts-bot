@@ -162,6 +162,7 @@ def test_build_shorts_ffmpeg_cmd_reels_compliant_and_no_voiceover(tmp_path: Path
     assert "loudnorm=I=-14" in joined
     assert "+cgop" in split_cmd  # Closed GOP for Instagram Reels
     assert "+faststart" in split_cmd
+    assert "48000" in split_cmd
     assert "adelay" not in joined  # Voiceover removed
 
     silent_cmd = build_shorts_ffmpeg_cmd(
@@ -225,6 +226,20 @@ def test_state_store_quarantine_and_incident_ledger(tmp_path: Path) -> None:
 
 def test_diagnostics_classifier_and_offline_doctor_self_repair(tmp_path: Path) -> None:
     assert classify_exception(RuntimeError("HttpError 403: quotaExceeded"), stage="youtube").category == "quota_exceeded"
+    assert (
+        classify_exception(
+            RuntimeError("HttpError 400: uploadLimitExceeded - The user has exceeded the number of videos they may upload."),
+            stage="youtube",
+        ).category
+        == "quota_exceeded"
+    )
+    assert (
+        classify_exception(
+            RuntimeError("TikTok init failed (400): spam_risk_too_many_pending_share"),
+            stage="tiktok",
+        ).category
+        == "quota_exceeded"
+    )
     assert classify_exception(RuntimeError("PersistedQueryNotFound"), stage="discover").category == "gql_schema"
     assert classify_exception(RuntimeError("invalid_grant: Token has been expired or revoked"), stage="youtube").category == "auth_expired"
     assert classify_exception(requests.ConnectionError("DNS timeout"), stage="discover").category == "transient_network"
@@ -590,3 +605,142 @@ def test_gemini_curator_client_json_parsing_and_model_fallback(tmp_path: Path) -
     call_kwargs = mock_session.post.call_args_list[1].kwargs
     assert call_kwargs["headers"]["x-goog-api-key"] == "AIza_TEST_KEY"
     assert len(call_kwargs["json"]["contents"][0]["parts"]) == 2
+
+
+def test_dashboard_server_api_auth_settings_and_media_range(tmp_path: Path) -> None:
+    import threading
+    from gta6_shorts.dashboard_server import create_dashboard_server
+
+    env_file = tmp_path / ".env"
+    env_file.write_text(
+        "TWITCH_CLIENT_ID=secret_id\n"
+        "TWITCH_CLIENT_SECRET=secret_val\n"
+        "GAME_NAME=trending\n"
+        "SHORTS_LAYOUT=split\n"
+        f"DB_PATH={tmp_path / 'data' / 'state.db'}\n"
+        f"OUTPUT_DIR={tmp_path / 'output'}\n",
+        encoding="utf-8",
+    )
+    shorts_dir = tmp_path / "output" / "shorts"
+    shorts_dir.mkdir(parents=True)
+    sample_mp4 = shorts_dir / "sample_short.mp4"
+    sample_mp4.write_bytes(b"0123456789ABCDEFGHIJ")
+
+    store = StateStore(tmp_path / "data" / "state.db")
+    store.record_processed(
+        source_key="clip:merge1",
+        source_type="clip",
+        broadcaster="xQc",
+        title="xQc test",
+        source_url="https://twitch.tv/xqc/clip/merge1",
+        hype_score=100.0,
+        peak_mps=10.0,
+        local_short_path=sample_mp4,
+        youtube_video_id=None,
+        tiktok_publish_id="tt_keep_me",
+    )
+    # Re-recording with only YouTube ID must preserve existing tiktok_publish_id
+    store.record_processed(
+        source_key="clip:merge1",
+        source_type="clip",
+        broadcaster="xQc",
+        title="xQc test",
+        source_url="https://twitch.tv/xqc/clip/merge1",
+        hype_score=100.0,
+        peak_mps=10.0,
+        local_short_path=sample_mp4,
+        youtube_video_id="yt_added",
+        tiktok_publish_id=None,
+    )
+    merged = store.get_processed("clip:merge1")
+    assert merged is not None
+    assert merged.youtube_video_id == "yt_added"
+    assert merged.tiktok_publish_id == "tt_keep_me"
+
+    server, _ctx = create_dashboard_server(env_file=env_file, host="127.0.0.1", port=0, pin="4321")
+    port = server.server_address[1]
+    t = threading.Thread(target=server.serve_forever, daemon=True)
+    t.start()
+    try:
+        base = f"http://127.0.0.1:{port}"
+        assert requests.get(f"{base}/api/ping", timeout=5).json()["ok"] is True
+        assert requests.get(f"{base}/api/overview", timeout=5).status_code == 401
+
+        hdr = {"X-Dashboard-Token": "4321"}
+        ov = requests.get(f"{base}/api/overview", headers=hdr, timeout=5)
+        assert ov.status_code == 200
+        body = ov.json()
+        assert body["status"]["recent_uploads"][0]["youtube_video_id"] == "yt_added"
+        # Secrets must never be exposed in /api/overview settings
+        assert "TWITCH_CLIENT_SECRET" not in body["settings"]
+
+        # Settings PATCH updates whitelisted keys only
+        patch = requests.patch(
+            f"{base}/api/settings",
+            headers=hdr,
+            json={"SHORTS_LAYOUT": "blur", "TWITCH_CLIENT_SECRET": "HACKED"},
+            timeout=5,
+        )
+        assert patch.status_code == 200
+        assert patch.json()["updated"] == {"SHORTS_LAYOUT": "blur"}
+        assert "TWITCH_CLIENT_SECRET=secret_val" in env_file.read_text(encoding="utf-8")
+
+        # HTTP Range streaming for video scrubbing on Desktop & Android
+        rng = requests.get(
+            f"{base}/api/media/shorts/sample_short.mp4?token=4321",
+            headers={"Range": "bytes=0-9"},
+            timeout=5,
+        )
+        assert rng.status_code == 206
+        assert rng.content == b"0123456789"
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+def test_cloud_snapshot_never_exposes_secrets(tmp_path: Path) -> None:
+    import json
+    from gta6_shorts.cloud_sync import build_cloud_snapshot
+
+    shorts_dir = tmp_path / "output" / "shorts"
+    shorts_dir.mkdir(parents=True)
+    prev = shorts_dir / "xQc_clip_test123_short_preview.jpg"
+    prev.write_bytes(b"\xff\xd8\xff\xe0JPEG")
+
+    store = StateStore(tmp_path / "data" / "state.db")
+    store.record_processed(
+        source_key="clip:test123",
+        source_type="clip",
+        broadcaster="xQc",
+        title="xQc Cloud Test",
+        source_url="https://twitch.tv/xqc/clip/test123",
+        hype_score=500.0,
+        peak_mps=12.0,
+        local_short_path=shorts_dir / "xQc_clip_test123_short.mp4",
+        youtube_video_id="yt_cloud_1",
+        tiktok_publish_id="tt_cloud_1",
+    )
+
+    cfg = Settings(
+        twitch_client_id="SUPER_SECRET_TWITCH_ID",
+        twitch_client_secret="SUPER_SECRET_TWITCH_SECRET",
+        tiktok_client_key="sbaw_secret_key",
+        tiktok_client_secret="SUPER_SECRET_TT_SECRET",
+        gemini_api_key="AQ.SUPER_SECRET_GEMINI",
+        db_path=tmp_path / "data" / "state.db",
+        output_dir=tmp_path / "output",
+    )
+    snap, previews = build_cloud_snapshot(
+        cfg,
+        repo="Fluff485/viral-shorts-bot",
+        source="unit_test",
+        include_tiktok_live=False,
+    )
+    raw_dump = json.dumps(snap)
+    assert "SUPER_SECRET" not in raw_dump
+    assert "sbaw_secret_key" not in raw_dump
+    assert snap["cloud_mode"] is True
+    assert len(previews) == 1
+    assert "raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/" in (
+        snap["status"]["recent_uploads"][0]["preview_url"] or ""
+    )

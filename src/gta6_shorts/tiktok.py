@@ -24,6 +24,7 @@ TIKTOK_AUTH_URL = "https://www.tiktok.com/v2/auth/authorize/"
 TIKTOK_TOKEN_URL = "https://open.tiktokapis.com/v2/oauth/token/"
 TIKTOK_INBOX_INIT_URL = "https://open.tiktokapis.com/v2/post/publish/inbox/video/init/"
 TIKTOK_DIRECT_INIT_URL = "https://open.tiktokapis.com/v2/post/publish/video/init/"
+TIKTOK_STATUS_URL = "https://open.tiktokapis.com/v2/post/publish/status/fetch/"
 
 SINGLE_UPLOAD_MAX_BYTES = 64 * 1024 * 1024
 DEFAULT_CHUNK_BYTES = 10 * 1024 * 1024
@@ -312,6 +313,26 @@ class TikTokUploader:
         saved = self._save_token(token_data)
         return str(saved["access_token"])
 
+    def fetch_publish_status(
+        self,
+        publish_id: str,
+        *,
+        access_token: str | None = None,
+    ) -> dict[str, Any]:
+        """Query TikTok's Content Posting API status for a publish_id."""
+        token = access_token or self.authenticate(scopes=("video.upload", "video.publish"))
+        resp = self._session.post(
+            TIKTOK_STATUS_URL,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json; charset=UTF-8",
+            },
+            json={"publish_id": publish_id},
+            timeout=self.timeout,
+        )
+        resp.raise_for_status()
+        return resp.json()
+
     def upload_video(
         self,
         *,
@@ -319,6 +340,9 @@ class TikTokUploader:
         caption: str,
         mode: str = "direct",
         privacy_level: str = "SELF_ONLY",
+        verify_status: bool = True,
+        poll_interval_sec: float = 2.0,
+        max_poll_attempts: int = 6,
     ) -> str:
         """Upload a local MP4 to TikTok (inbox drafts or direct post) and return publish_id."""
         access_token = self.authenticate(
@@ -383,6 +407,16 @@ class TikTokUploader:
                     caption=caption,
                     mode="inbox",
                     privacy_level=privacy_level,
+                    verify_status=verify_status,
+                    poll_interval_sec=poll_interval_sec,
+                    max_poll_attempts=max_poll_attempts,
+                )
+            if "spam_risk_too_many_pending_share" in init_resp.text:
+                raise RuntimeError(
+                    "TikTok init failed (400): spam_risk_too_many_pending_share — "
+                    "TikTok limits accounts to 5 pending Inbox shares per rolling 24h window. "
+                    "Open the TikTok mobile app -> Inbox -> System Notifications to post/clear pending drafts "
+                    "(and ensure local + GitHub Actions aren't double-uploading), or wait for the 24h window to reset."
                 )
             raise RuntimeError(
                 f"TikTok init failed ({init_resp.status_code}): {init_resp.text}"
@@ -420,5 +454,27 @@ class TikTokUploader:
                         f"({put_resp.status_code}): {put_resp.text}"
                     )
 
-        logger.info("Uploaded to TikTok (%s): publish_id=%s", mode, publish_id)
+        final_status = "UPLOADED"
+        if verify_status:
+            for _ in range(max(1, max_poll_attempts)):
+                try:
+                    status_json = self.fetch_publish_status(publish_id, access_token=access_token)
+                except Exception as exc:
+                    logger.debug("TikTok status poll error for %s: %s", publish_id, exc)
+                    break
+                s_data = status_json.get("data") or {}
+                status = str(s_data.get("status") or "")
+                if status == "FAILED":
+                    fail_reason = s_data.get("fail_reason") or status_json
+                    raise RuntimeError(
+                        f"TikTok processing failed for {publish_id}: {fail_reason}"
+                    )
+                if status in {"SEND_TO_USER_INBOX", "PUBLISH_COMPLETE"}:
+                    final_status = status
+                    break
+                if status:
+                    final_status = status
+                time.sleep(poll_interval_sec)
+
+        logger.info("Uploaded to TikTok (%s, status=%s): publish_id=%s", mode, final_status, publish_id)
         return publish_id

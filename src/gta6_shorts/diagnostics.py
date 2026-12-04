@@ -45,7 +45,16 @@ def classify_exception(exc: BaseException, *, stage: str) -> FailureDiagnosis:
     tb = "".join(traceback.format_exception(type(exc), exc, exc.__traceback__))
     err_type = type(exc).__name__
 
-    if "quotaexceeded" in low or "daily 6-upload quota" in low or "rate limit" in low or "429" in low:
+    if (
+        "quotaexceeded" in low
+        or "uploadlimitexceeded" in low
+        or "exceeded the number of videos" in low
+        or "spam_risk_too_many_pending_share" in low
+        or "spam_risk" in low
+        or "daily 6-upload quota" in low
+        or "rate limit" in low
+        or "429" in low
+    ):
         return FailureDiagnosis(
             category="quota_exceeded",
             stage=stage,
@@ -218,7 +227,12 @@ def run_doctor(
         ff = resolve_ffmpeg_exe()
         if fix:
             _resolve_ytdlp_ffmpeg_location()
-        proc = subprocess.run([ff, "-version"], capture_output=True, text=True, timeout=10)
+        win_kw = (
+            {"creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0x08000000)}
+            if subprocess.os.name == "nt"
+            else {}
+        )
+        proc = subprocess.run([ff, "-version"], capture_output=True, text=True, timeout=10, **win_kw)
         if proc.returncode == 0:
             first_line = (proc.stdout.splitlines() or ["ffmpeg ok"])[0]
             checks.append(CheckItem("ffmpeg", "ok", first_line))

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B0E14" />
+  <title>Viral Shorts Bot — Command Center</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Desktop Sidebar -->
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="brand-logo">⚡</div>
+        <div class="brand-text">
+          <div class="brand-title">VIRAL SHORTS</div>
+          <div class="brand-sub">Command Center</div>
+        </div>
+      </div>
+
+      <div class="conn-card" id="sidebar-conn-card" onclick="openModal('modal-connect')">
+        <span class="dot dot-muted" id="conn-dot"></span>
+        <div class="conn-meta">
+          <div class="conn-state" id="conn-label">Connecting…</div>
+          <div class="conn-url" id="conn-url-label">Local Server</div>
+        </div>
+        <span class="conn-gear">⚙</span>
+      </div>
+
+      <nav class="nav-list" id="desktop-nav">
+        <button class="nav-item active" data-tab="overview"><span class="nav-ico">◈</span><span>Overview</span></button>
+        <button class="nav-item" data-tab="uploads"><span class="nav-ico">▲</span><span>Uploads</span><span class="nav-badge" id="badge-uploads">0</span></button>
+        <button class="nav-item" data-tab="curate"><span class="nav-ico">✦</span><span>Discover & Curate</span></button>
+        <button class="nav-item" data-tab="events"><span class="nav-ico">◎</span><span>Trends & Events</span></button>
+        <button class="nav-item" data-tab="health"><span class="nav-ico">✚</span><span>Health & Logs</span><span class="nav-badge badge-warn hidden" id="badge-incidents">0</span></button>
+        <button class="nav-item" data-tab="settings"><span class="nav-ico">⚙</span><span>Settings</span></button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <button class="btn btn-primary btn-block" onclick="openModal('modal-curate-auto')">▶ Run AI Curator</button>
+        <button class="btn btn-secondary btn-block btn-sm" onclick="triggerCloudSync()">☁ Sync to 24/7 Cloud</button>
+        <button class="btn btn-ghost btn-block btn-sm" onclick="openModal('modal-connect')">🔌 Cloud & Phone Setup</button>
+      </div>
+    </aside>
+
+    <!-- Main Viewport -->
+    <div class="main-wrap">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div class="mobile-brand">⚡ <span>Viral Shorts</span></div>
+          <h1 class="page-title" id="page-title">Overview</h1>
+        </div>
+        <div class="topbar-right">
+          <button class="pill pill-running hidden" id="active-jobs-pill" onclick="openModal('modal-jobs')">
+            <span class="spinner-xs"></span><span id="active-jobs-text">1 running</span>
+          </button>
+          <button class="btn btn-ghost btn-sm" id="btn-refresh-all" onclick="refreshAll(true)">↻ Refresh</button>
+          <button class="btn btn-ghost btn-sm mobile-only" onclick="openModal('modal-connect')">🔌</button>
+        </div>
+      </header>
+
+      <!-- Offline Banner (Mobile / Disconnected) -->
+      <div class="offline-banner hidden" id="offline-banner">
+        <div>
+          <strong>Cannot reach PC Bot Server</strong>
+          <div class="muted-sm" id="offline-reason">Keep ViralShortsDashboard.exe open on your PC (and click "Allow Phone Sync" on PC once).</div>
+        </div>
+        <div class="row-gap">
+          <button class="btn btn-secondary btn-sm" onclick="autoDiscoverServer()">🔍 Auto-Find PC</button>
+          <button class="btn btn-primary btn-sm" onclick="openModal('modal-connect')">Connect PC</button>
+        </div>
+      </div>
+
+      <!-- Firewall Banner (Desktop when Windows Public Firewall blocks inbound LAN) -->
+      <div class="firewall-banner hidden" id="firewall-banner">
+        <div>
+          <strong>📱 Enable Android Phone Wi-Fi Sync (One-Time Setup)</strong>
+          <div class="muted-sm">Windows Firewall (Public Network) is blocking inbound Wi-Fi connections from your phone to port 8787.</div>
+        </div>
+        <button class="btn btn-primary btn-sm" id="btn-allow-fw" onclick="allowWindowsFirewall()">🔓 Allow Phone Sync</button>
+      </div>
+
+      <!-- Scrollable Content -->
+      <main class="content">
+        <!-- TAB 1: OVERVIEW -->
+        <section class="tab-panel active" id="tab-overview">
+          <div class="kpi-grid" id="overview-kpis">
+            <div class="kpi-card">
+              <div class="kpi-head"><span class="platform-tag tag-yt">YouTube Shorts</span><span class="status-pill" id="kpi-yt-auth">—</span></div>
+              <div class="kpi-val" id="kpi-yt-quota">— / 6</div>
+              <div class="kpi-sub" id="kpi-yt-sub">Daily PT uploads remaining</div>
+              <div class="progress-track"><div class="progress-fill fill-yt" id="kpi-yt-bar" style="width:0%"></div></div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-head"><span class="platform-tag tag-tt">TikTok</span><span class="status-pill" id="kpi-tt-mode">—</span></div>
+              <div class="kpi-val" id="kpi-tt-handle">—</div>
+              <div class="kpi-sub" id="kpi-tt-sub">Checking live TikTok API…</div>
+              <div class="kpi-actions">
+                <button class="btn btn-ghost btn-xs" onclick="refreshTikTokLive(true)">↻ Live Status</button>
+                <a class="btn btn-ghost btn-xs" href="https://www.tiktok.com/tiktokstudio/upload" target="_blank" rel="noopener">Studio ↗</a>
+              </div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-head"><span class="platform-tag tag-ig">Instagram Reels</span><span class="status-pill" id="kpi-ig-auth">—</span></div>
+              <div class="kpi-val" id="kpi-ig-state">—</div>
+              <div class="kpi-sub" id="kpi-ig-sub">Meta Resumable Reels API</div>
+            </div>
+
+            <div class="kpi-card">
+              <div class="kpi-head"><span class="platform-tag tag-sys">Bot Engine</span><span class="status-pill pill-ok" id="kpi-sys-state">Ready</span></div>
+              <div class="kpi-val" id="kpi-sys-uploads">0</div>
+              <div class="kpi-sub" id="kpi-sys-sub">Recent uploads tracked</div>
+            </div>
+          </div>
+
+          <!-- Quick Controls -->
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Quick Controls</h2>
+              <span class="muted-sm" id="overview-scope-label">Scope: trending</span>
+            </div>
+            <div class="action-bar">
+              <button class="btn btn-primary" onclick="openModal('modal-curate-auto')">🤖 Run AI Curator</button>
+              <button class="btn btn-secondary" onclick="triggerDiscover()">🔍 Scan Viral Clips</button>
+              <button class="btn btn-secondary" onclick="triggerTrends()">📈 Scan Global Trends</button>
+              <button class="btn btn-secondary" onclick="triggerDoctor(true)">🩺 Doctor Auto-Repair</button>
+              <button class="btn btn-ghost" onclick="openModal('modal-jobs')">📋 Jobs & Live Logs</button>
+            </div>
+          </div>
+
+          <!-- Active / Recent Jobs -->
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Recent Uploads</h2>
+                <button class="btn btn-ghost btn-xs" onclick="switchTab('uploads')">View All →</button>
+              </div>
+              <div id="overview-recent-uploads" class="stack-sm"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Live Jobs & Android Pairing</h2>
+                <button class="btn btn-ghost btn-xs" onclick="openModal('modal-connect')">Pair Phone 📱</button>
+              </div>
+              <div class="lan-box" id="overview-lan-box">
+                <div class="muted-sm">Android APK Server URL (same Wi-Fi):</div>
+                <div class="lan-url-row">
+                  <code id="overview-lan-url">Detecting…</code>
+                  <button class="btn btn-ghost btn-xs" onclick="copyLanUrl()">Copy</button>
+                </div>
+              </div>
+              <div id="overview-jobs-list" class="stack-sm" style="margin-top:12px;"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 2: UPLOADS -->
+        <section class="tab-panel" id="tab-uploads">
+          <div class="toolbar">
+            <input type="search" id="uploads-search" class="input" placeholder="Filter by creator, title, or ID…" oninput="renderUploads()" />
+            <div class="filter-pills" id="uploads-filters">
+              <button class="chip active" data-filter="all">All</button>
+              <button class="chip" data-filter="missing-yt">Missing YT</button>
+              <button class="chip" data-filter="tt-inbox">TikTok Pending</button>
+              <button class="chip" data-filter="complete">Published</button>
+            </div>
+            <button class="btn btn-secondary btn-sm" onclick="refreshTikTokLive(true)">↻ Sync TikTok Status</button>
+          </div>
+          <div id="uploads-grid" class="uploads-grid"></div>
+        </section>
+
+        <!-- TAB 3: DISCOVER & CURATE -->
+        <section class="tab-panel" id="tab-curate">
+          <div class="panel">
+            <div class="toolbar">
+              <input type="text" id="discover-scope" class="input" placeholder="Scope: trending (or Grand Theft Auto VI, Just Chatting…)" />
+              <select id="discover-limit" class="input input-sm">
+                <option value="12">Top 12</option>
+                <option value="15" selected>Top 15</option>
+                <option value="20">Top 20</option>
+              </select>
+              <button class="btn btn-primary" onclick="triggerDiscover()">🔍 Scan Live Candidates</button>
+            </div>
+            <div id="curate-surges" class="chip-row" style="margin-top:10px;"></div>
+          </div>
+          <div id="candidates-list" class="candidates-grid"></div>
+        </section>
+
+        <!-- TAB 4: TRENDS & EVENTS -->
+        <section class="tab-panel" id="tab-events">
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Top Cross-Platform Themes</h2>
+                <button class="btn btn-secondary btn-xs" onclick="triggerTrends()">↻ Rescan Trends</button>
+              </div>
+              <div id="themes-list" class="stack-sm"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Event Anticipation Watchlist</h2>
+                <button class="btn btn-primary btn-xs" onclick="openModal('modal-add-event')">+ Add Event</button>
+              </div>
+              <div id="events-list" class="stack-sm"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- TAB 5: HEALTH & LOGS -->
+        <section class="tab-panel" id="tab-health">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>System Diagnostics</h2>
+              <div class="row-gap">
+                <button class="btn btn-secondary btn-sm" onclick="triggerDoctor(false)">Run Check</button>
+                <button class="btn btn-primary btn-sm" onclick="triggerDoctor(true)">🩺 Doctor --fix</button>
+              </div>
+            </div>
+            <div id="doctor-checks" class="checks-grid">
+              <div class="muted-sm">Click <strong>Doctor --fix</strong> to run live SQLite, FFmpeg, YuNet, Twitch, YouTube & TikTok diagnostics.</div>
+            </div>
+          </div>
+
+          <div class="two-col">
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Recent Incidents</h2>
+                <button class="btn btn-ghost btn-xs" onclick="refreshAll(true)">↻ Refresh</button>
+              </div>
+              <div id="incidents-list" class="stack-sm"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-head">
+                <h2>Quarantined Clips</h2>
+              </div>
+              <div id="quarantine-list" class="stack-sm"></div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Live Bot Log (data/bot.log)</h2>
+              <button class="btn btn-ghost btn-xs" onclick="refreshLogs()">↻ Tail Log</button>
+            </div>
+            <pre class="log-box" id="bot-log-box">Loading logs…</pre>
+          </div>
+        </section>
+
+        <!-- TAB 6: SETTINGS -->
+        <section class="tab-panel" id="tab-settings">
+          <div class="panel">
+            <div class="panel-head">
+              <h2>Bot Configuration (.env)</h2>
+              <button class="btn btn-primary btn-sm" onclick="saveSettings()">💾 Save Settings</button>
+            </div>
+            <div class="form-grid" id="settings-form">
+              <label class="field"><span>Discovery Scope (GAME_NAME)</span><input class="input" id="set-GAME_NAME" /></label>
+              <label class="field"><span>Trend Geo</span><input class="input" id="set-TREND_GEO" /></label>
+              <label class="field"><span>Pipeline Mode</span>
+                <select class="input" id="set-PIPELINE_MODE"><option value="clips">clips</option><option value="vods">vods</option><option value="both">both</option></select>
+              </label>
+              <label class="field"><span>Default Shorts Layout</span>
+                <select class="input" id="set-SHORTS_LAYOUT"><option value="split">split</option><option value="crop">crop</option><option value="blur">blur</option></select>
+              </label>
+              <label class="field"><span>Clip Duration (sec)</span><input type="number" min="10" max="59" class="input" id="set-CLIP_DURATION_SEC" /></label>
+              <label class="field"><span>Hook Duration (sec)</span><input type="number" step="0.5" min="1.5" max="59" class="input" id="set-HOOK_DURATION_SEC" /></label>
+              <label class="field"><span>Meme SFX Mode</span>
+                <select class="input" id="set-MEME_SFX_MODE">
+                  <option value="auto">auto</option><option value="none">none</option><option value="fart_reverb">fart_reverb</option>
+                  <option value="cartoon_bonk">cartoon_bonk</option><option value="cartoon_boing">cartoon_boing</option>
+                  <option value="slide_whistle">slide_whistle</option><option value="sad_wah">sad_wah</option>
+                </select>
+              </label>
+              <label class="field"><span>YouTube Privacy</span>
+                <select class="input" id="set-YOUTUBE_PRIVACY"><option value="public">public</option><option value="unlisted">unlisted</option><option value="private">private</option></select>
+              </label>
+              <label class="field"><span>TikTok Mode</span>
+                <select class="input" id="set-TIKTOK_MODE"><option value="direct">direct</option><option value="inbox">inbox</option></select>
+              </label>
+              <label class="field"><span>TikTok Privacy</span>
+                <select class="input" id="set-TIKTOK_PRIVACY"><option value="SELF_ONLY">SELF_ONLY</option><option value="PUBLIC_TO_EVERYONE">PUBLIC_TO_EVERYONE</option></select>
+              </label>
+              <label class="field"><span>Gemini Curator Model</span><input class="input" id="set-GEMINI_MODEL" /></label>
+              <label class="field"><span>Lookback Hours</span><input type="number" class="input" id="set-LOOKBACK_HOURS" /></label>
+              <label class="toggle-field"><input type="checkbox" id="set-TIKTOK_ENABLED" /><span>Enable TikTok Uploads</span></label>
+              <label class="toggle-field"><input type="checkbox" id="set-INSTAGRAM_ENABLED" /><span>Enable Instagram Reels</span></label>
+              <label class="toggle-field"><input type="checkbox" id="set-SFX_ENABLED" /><span>Enable Sound Effects</span></label>
+              <label class="toggle-field"><input type="checkbox" id="set-CTA_ENABLED" /><span>Enable 3/4 Subscribe/Follow CTA</span></label>
+              <label class="field field-full"><span>Priority Creators (comma-separated)</span><textarea class="input" rows="3" id="set-TARGET_CREATORS"></textarea></label>
+            </div>
+            <p class="muted-sm" style="margin-top:10px;">API keys and OAuth tokens are never exposed over HTTP and remain safely on your PC.</p>
+          </div>
+        </section>
+      </main>
+
+      <!-- Mobile Bottom Navigation -->
+      <nav class="mobile-nav" id="mobile-nav">
+        <button class="mnav-item active" data-tab="overview"><span>◈</span><small>Home</small></button>
+        <button class="mnav-item" data-tab="uploads"><span>▲</span><small>Uploads</small></button>
+        <button class="mnav-item" data-tab="curate"><span>✦</span><small>Curate</small></button>
+        <button class="mnav-item" data-tab="health"><span>✚</span><small>Health</small></button>
+        <button class="mnav-item" data-tab="settings"><span>⚙</span><small>Config</small></button>
+      </nav>
+    </div>
+  </div>
+
+  <!-- MODAL: AI Curator Run -->
+  <div class="modal-backdrop hidden" id="modal-curate-auto">
+    <div class="modal">
+      <div class="modal-head"><h3>🤖 Run Autonomous AI Curator</h3><button class="close-btn" onclick="closeModal('modal-curate-auto')">✕</button></div>
+      <div class="modal-body stack-md">
+        <label class="field"><span>Scope</span><input class="input" id="auto-game" placeholder="trending" /></label>
+        <div class="two-col-tight">
+          <label class="field"><span>Candidates</span><input type="number" class="input" id="auto-limit" value="15" /></label>
+          <label class="field"><span>YouTube Privacy</span>
+            <select class="input" id="auto-privacy"><option value="public">public</option><option value="unlisted">unlisted</option><option value="private">private</option></select>
+          </label>
+        </div>
+        <label class="field"><span>Gemini Model (optional override)</span><input class="input" id="auto-model" placeholder="Default from .env" /></label>
+        <div class="check-row">
+          <label class="toggle-field"><input type="checkbox" id="auto-dry-run" /><span>Dry Run (Render + QA only)</span></label>
+          <label class="toggle-field"><input type="checkbox" id="auto-skip-yt" /><span>Skip YouTube</span></label>
+          <label class="toggle-field"><input type="checkbox" id="auto-skip-tt" /><span>Skip TikTok</span></label>
+          <label class="toggle-field"><input type="checkbox" id="auto-skip-ig" /><span>Skip Instagram</span></label>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" onclick="closeModal('modal-curate-auto')">Cancel</button>
+        <button class="btn btn-primary" onclick="submitAutoCurate()">▶ Start Curator</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Manual Render & Publish Studio -->
+  <div class="modal-backdrop hidden" id="modal-studio">
+    <div class="modal modal-lg">
+      <div class="modal-head"><h3 id="studio-title">Curate & Render Short</h3><button class="close-btn" onclick="closeModal('modal-studio')">✕</button></div>
+      <div class="modal-body">
+        <input type="hidden" id="studio-selector" />
+        <div class="studio-layout">
+          <div class="stack-md">
+            <div class="muted-sm" id="studio-meta"></div>
+            <label class="field">
+              <span>3D Viral Hook (3–6 words) <strong id="studio-word-count" class="muted-sm"></strong></span>
+              <input class="input" id="studio-hook" oninput="updateHookWordCount()" placeholder="BREAKING: XQC RATES GTA 6 LIVE" />
+            </label>
+            <div class="two-col-tight">
+              <label class="field"><span>Layout</span>
+                <select class="input" id="studio-layout"><option value="split">split</option><option value="crop">crop</option><option value="blur">blur</option></select>
+              </label>
+              <label class="field"><span>Meme SFX</span>
+                <select class="input" id="studio-sfx">
+                  <option value="auto">auto</option><option value="none">none</option><option value="fart_reverb">fart_reverb</option>
+                  <option value="cartoon_bonk">cartoon_bonk</option><option value="cartoon_boing">cartoon_boing</option>
+                  <option value="slide_whistle">slide_whistle</option><option value="sad_wah">sad_wah</option>
+                </select>
+              </label>
+            </div>
+            <label class="field"><span>Webcam Crop Override (optional: x,y,w,h)</span><input class="input" id="studio-crop" placeholder="e.g. 0,68,430,270" /></label>
+            <button class="btn btn-secondary btn-block" id="btn-studio-render" onclick="submitStudioRender()">🎬 Render Preview</button>
+
+            <hr class="divider" />
+            <div class="two-col-tight">
+              <label class="field"><span>YouTube Privacy</span>
+                <select class="input" id="studio-privacy"><option value="public">public</option><option value="unlisted">unlisted</option><option value="private">private</option></select>
+              </label>
+              <div class="check-row" style="align-self:end;">
+                <label class="toggle-field"><input type="checkbox" id="studio-pub-yt" checked /><span>YouTube</span></label>
+                <label class="toggle-field"><input type="checkbox" id="studio-pub-tt" checked /><span>TikTok</span></label>
+                <label class="toggle-field"><input type="checkbox" id="studio-pub-ig" /><span>IG</span></label>
+              </div>
+            </div>
+            <button class="btn btn-primary btn-block" onclick="submitStudioPublish()">🚀 Publish Verified Short</button>
+          </div>
+
+          <div class="studio-preview-pane">
+            <div class="preview-tabs">
+              <button class="chip active" id="ptab-short" onclick="toggleStudioPreview('short')">Short Preview</button>
+              <button class="chip" id="ptab-grid" onclick="toggleStudioPreview('grid')">200px Raw Grid</button>
+            </div>
+            <div class="preview-stage" id="studio-preview-stage">
+              <div class="muted-sm">Click <strong>Render Preview</strong> to inspect framing before publishing.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Video / Preview Inspector -->
+  <div class="modal-backdrop hidden" id="modal-media">
+    <div class="modal">
+      <div class="modal-head"><h3 id="media-modal-title">Short Preview</h3><button class="close-btn" onclick="closeMediaModal()">✕</button></div>
+      <div class="modal-body stack-md">
+        <video id="media-player" class="video-player" controls playsinline></video>
+        <div id="media-caption-wrap" class="hidden">
+          <div class="panel-head"><span class="muted-sm">TikTok / Reels Caption</span><button class="btn btn-ghost btn-xs" onclick="copyMediaCaption()">Copy Caption</button></div>
+          <pre class="caption-box" id="media-caption-text"></pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Jobs & Live Console -->
+  <div class="modal-backdrop hidden" id="modal-jobs">
+    <div class="modal modal-lg">
+      <div class="modal-head"><h3>📋 Background Jobs & Live Output</h3><button class="close-btn" onclick="closeModal('modal-jobs')">✕</button></div>
+      <div class="modal-body stack-md">
+        <div id="jobs-modal-list" class="stack-sm"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Server Connection / Cloud 24/7 Mode -->
+  <div class="modal-backdrop hidden" id="modal-connect">
+    <div class="modal">
+      <div class="modal-head"><h3>☁️ 24/7 Cloud & PC Connection</h3><button class="close-btn" onclick="closeModal('modal-connect')">✕</button></div>
+      <div class="modal-body stack-md">
+        <label class="field">
+          <span>Connection Mode</span>
+          <select class="input" id="connect-mode">
+            <option value="auto">Auto (PC on Wi-Fi → Automatic 24/7 Cloud when PC is Off)</option>
+            <option value="cloud">24/7 Cloud Only (GitHub Actions — Never Needs PC)</option>
+            <option value="lan">Local PC Server Only (Wi-Fi LAN)</option>
+          </select>
+        </label>
+
+        <div class="lan-box">
+          <div style="font-weight:700; font-size:12.5px; margin-bottom:4px;">☁️ 24/7 GitHub Cloud Mode (Works When Desktop Is Off)</div>
+          <div class="muted-sm">Reads live uploads, quotas & previews from your GitHub repo 24/7. Add a GitHub Personal Access Token (with <code>repo</code> & <code>workflow</code> / Actions+Contents write) once to trigger cloud renders & edits from anywhere.</div>
+          <label class="field" style="margin-top:8px;">
+            <span>GitHub Repository</span>
+            <input class="input" id="connect-gh-repo" placeholder="Fluff485/viral-shorts-bot" />
+          </label>
+          <label class="field" style="margin-top:8px;">
+            <span>GitHub Token (for remote controls when PC is off) <a href="https://github.com/settings/tokens/new?scopes=repo,workflow&description=ViralShortsMobile" target="_blank" rel="noopener">Get Token ↗</a></span>
+            <input type="password" class="input" id="connect-gh-token" placeholder="ghp_... or github_pat_..." />
+          </label>
+        </div>
+
+        <hr class="divider" />
+
+        <div id="connect-lan-hint" class="lan-box hidden">
+          <div class="muted-sm">Your PC's LAN URLs (used automatically when PC is on):</div>
+          <div id="connect-lan-list" class="stack-xs" style="margin-top:6px;"></div>
+        </div>
+        <div class="two-col-tight">
+          <label class="field">
+            <span>Optional PC LAN URL</span>
+            <input class="input" id="connect-url" placeholder="http://192.168.68.67:8787" />
+          </label>
+          <label class="field">
+            <span>PC PIN (optional)</span>
+            <input type="password" class="input" id="connect-pin" placeholder="None" />
+          </label>
+        </div>
+        <div id="connect-status-msg" class="muted-sm"></div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-secondary" onclick="autoDiscoverServer()">🔍 Find PC</button>
+        <button class="btn btn-ghost" onclick="closeModal('modal-connect')">Close</button>
+        <button class="btn btn-primary" onclick="saveServerConnection()">Save & Connect</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: Add Watchlist Event -->
+  <div class="modal-backdrop hidden" id="modal-add-event">
+    <div class="modal">
+      <div class="modal-head"><h3>◎ Add Anticipated Event</h3><button class="close-btn" onclick="closeModal('modal-add-event')">✕</button></div>
+      <div class="modal-body stack-md">
+        <label class="field"><span>Event Name</span><input class="input" id="ev-name" placeholder="GTA 6 Online Launch" /></label>
+        <label class="field"><span>Keywords (comma-separated)</span><input class="input" id="ev-keywords" placeholder="gta 6 online, vice city online" /></label>
+        <label class="field"><span>Twitch Categories</span><input class="input" id="ev-categories" placeholder="Grand Theft Auto VI, Just Chatting" /></label>
+        <label class="field"><span>Priority Creators</span><input class="input" id="ev-creators" placeholder="kaicenat, xqc, ishowspeed" /></label>
+        <div class="two-col-tight">
+          <label class="field"><span>Niche</span>
+            <select class="input" id="ev-niche"><option value="event">event</option><option value="irl">irl</option><option value="gaming">gaming</option><option value="sports">sports</option><option value="music">music</option></select>
+          </label>
+          <label class="field"><span>Drop UTC (optional)</span><input class="input" id="ev-drop" placeholder="2026-12-05T18:00:00Z" /></label>
+        </div>
+      </div>
+      <div class="modal-foot">
+        <button class="btn btn-ghost" onclick="closeModal('modal-add-event')">Cancel</button>
+        <button class="btn btn-primary" onclick="submitAddEvent()">Save Event</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -328,6 +328,15 @@ class StateStore:
     ) -> None:
         now_iso = datetime.now(timezone.utc).isoformat()
         with self._connect() as conn:
+            existing = conn.execute(
+                "SELECT local_short_path, youtube_video_id, tiktok_publish_id, instagram_media_id "
+                "FROM processed_moments WHERE source_key = ?",
+                (source_key,),
+            ).fetchone()
+            merged_path = str(local_short_path) if local_short_path else (existing[0] if existing else None)
+            merged_yt = youtube_video_id or (existing[1] if existing else None)
+            merged_tt = tiktok_publish_id or (existing[2] if existing else None)
+            merged_ig = instagram_media_id or (existing[3] if existing else None)
             conn.execute(
                 """
                 INSERT OR REPLACE INTO processed_moments (
@@ -344,11 +353,40 @@ class StateStore:
                     source_url,
                     float(hype_score),
                     float(peak_mps),
-                    str(local_short_path) if local_short_path else None,
-                    youtube_video_id,
-                    tiktok_publish_id,
-                    instagram_media_id,
+                    merged_path,
+                    merged_yt,
+                    merged_tt,
+                    merged_ig,
                     now_iso,
                 ),
             )
             conn.commit()
+
+    def get_processed(self, source_key: str) -> ProcessedRecord | None:
+        with self._connect() as conn:
+            r = conn.execute(
+                """
+                SELECT source_key, source_type, broadcaster, title, source_url,
+                       hype_score, peak_mps, local_short_path, youtube_video_id,
+                       tiktok_publish_id, instagram_media_id, created_at
+                FROM processed_moments
+                WHERE source_key = ?
+                """,
+                (source_key,),
+            ).fetchone()
+        if not r:
+            return None
+        return ProcessedRecord(
+            source_key=str(r[0]),
+            source_type=str(r[1]),
+            broadcaster=str(r[2]),
+            title=str(r[3]),
+            source_url=str(r[4]),
+            hype_score=float(r[5]),
+            peak_mps=float(r[6]),
+            local_short_path=str(r[7]) if r[7] else None,
+            youtube_video_id=str(r[8]) if r[8] else None,
+            tiktok_publish_id=str(r[9]) if r[9] else None,
+            instagram_media_id=str(r[10]) if r[10] else None,
+            created_at=str(r[11]),
+        )

@@ -6,18 +6,45 @@ on:
     - cron: "0 */4 * * *"
   workflow_dispatch:
     inputs:
+      action:
+        description: "Bot command to execute in cloud"
+        type: choice
+        default: "curate"
+        options:
+          - curate
+          - discover
+          - render_and_publish
+          - render_only
+          - retry_publish
+          - doctor
+          - sync_status
+      selector:
+        description: "Clip source_key or candidate index (for render/publish/retry)"
+        type: string
+        required: false
+        default: ""
+      hook:
+        description: "Custom 3D viral hook text (optional)"
+        type: string
+        required: false
+        default: ""
       dry_run:
-        description: "Dry run (AI pick + render + Gemini Vision QA without uploading)"
+        description: "Dry run (render + QA without uploading)"
         type: boolean
         default: false
-      gemini_model:
-        description: "Optional Gemini model override (default: gemini-4-hydrogen)"
-        type: string
-        default: "gemini-4-hydrogen"
       scope:
         description: "Discovery scope ('trending' or specific Twitch category)"
         type: string
         default: "trending"
+      payload_json:
+        description: "Optional JSON options from Mobile/Desktop Command Center"
+        type: string
+        required: false
+        default: "{}"
+
+permissions:
+  contents: write
+  actions: read
 
 concurrency:
   group: viral-curator-single-runner
@@ -26,7 +53,7 @@ concurrency:
 jobs:
   curate-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 18
 
     steps:
       - name: Checkout repository
@@ -54,6 +81,7 @@ jobs:
           path: |
             data/state.db
             data/events_watchlist.json
+            data/last_candidates.json
             data/.cloud_tokens
           key: curator-state-${{ github.run_id }}
           restore-keys: |
@@ -79,7 +107,6 @@ jobs:
           write_if_present(Path(".env"), os.environ.get("ENV_FILE_SECRET", ""))
           write_if_present(Path("client_secrets.json"), os.environ.get("CLIENT_SECRETS_JSON", ""))
 
-          # Reconcile OAuth tokens: keep whichever copy (cached vs GitHub Secret) has the newer expiry
           cache_dir = Path("data/.cloud_tokens")
           cache_dir.mkdir(parents=True, exist_ok=True)
           for fname, env_key in (
@@ -108,7 +135,6 @@ jobs:
                   target.write_text(secret_raw + "\n", encoding="utf-8")
                   print(f"Hydrated {fname} from GitHub Secret")
 
-          # Ensure GEMINI_API_KEY from dedicated secret is always present
           g_key = (os.environ.get("GEMINI_API_KEY_SECRET") or "").strip()
           if g_key:
               env_path = Path(".env")
@@ -118,17 +144,145 @@ jobs:
               env_path.write_text("\n".join(lines) + "\n", encoding="utf-8")
           PY
 
-      - name: Run 24/7 Gemini 4 + Vision AI Curator
-        env:
-          DRY_RUN_INPUT: ${{ inputs.dry_run || 'false' }}
-          MODEL_INPUT: ${{ inputs.gemini_model || 'gemini-4-hydrogen' }}
-          SCOPE_INPUT: ${{ inputs.scope || 'trending' }}
+      - name: Pull mobile cloud_config.json & merge cloud upload ledger
         run: |
-          ARGS="--limit 15 --model ${MODEL_INPUT} --game ${SCOPE_INPUT}"
-          if [ "${DRY_RUN_INPUT}" = "true" ]; then
-            ARGS="${ARGS} --dry-run"
-          fi
-          gta6-shorts curate ${ARGS}
+          gta6-shorts sync-cloud --only-apply || true
+
+      - name: Execute Cloud Bot Command
+        env:
+          ACTION_INPUT: ${{ inputs.action || 'curate' }}
+          SELECTOR_INPUT: ${{ inputs.selector || '' }}
+          HOOK_INPUT: ${{ inputs.hook || '' }}
+          DRY_RUN_INPUT: ${{ inputs.dry_run || 'false' }}
+          SCOPE_INPUT: ${{ inputs.scope || 'trending' }}
+          PAYLOAD_JSON_INPUT: ${{ inputs.payload_json || '{}' }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from gta6_shorts.ai_curator import run_ai_curated_cycle
+          from gta6_shorts.cloud_sync import apply_remote_cloud_overrides
+          from gta6_shorts.config import Settings
+          from gta6_shorts.diagnostics import run_doctor
+          from gta6_shorts.pipeline import (
+              list_candidates_summary,
+              publish_candidate_clip,
+              render_candidate_clip,
+          )
+
+          settings = Settings.from_env()
+          apply_remote_cloud_overrides(settings)
+
+          action = (os.environ.get("ACTION_INPUT") or "curate").strip()
+          selector = (os.environ.get("SELECTOR_INPUT") or "").strip()
+          hook = (os.environ.get("HOOK_INPUT") or "").strip() or None
+          dry_run = (os.environ.get("DRY_RUN_INPUT") or "false").lower() == "true"
+          scope = (os.environ.get("SCOPE_INPUT") or "").strip()
+          try:
+              extra = json.loads(os.environ.get("PAYLOAD_JSON_INPUT") or "{}")
+              if not isinstance(extra, dict):
+                  extra = {}
+          except Exception:
+              extra = {}
+
+          if extra.get("game") or scope:
+              settings.game_name = str(extra.get("game") or scope)
+
+          limit = int(extra.get("limit") or 15)
+          privacy = extra.get("privacy") or None
+          skip_yt = bool(extra.get("skip_youtube", False))
+          skip_tt = bool(extra.get("skip_tiktok", False))
+          skip_ig = bool(extra.get("skip_instagram", False))
+          layout = extra.get("layout") or None
+          meme_sfx = extra.get("meme_sfx") or None
+          cam_crop = extra.get("cam_crop") or None
+          model = extra.get("model") or None
+          if extra.get("hook") and not hook:
+              hook = str(extra["hook"]).strip()
+          if extra.get("selector") and not selector:
+              selector = str(extra["selector"]).strip()
+          if "dry_run" in extra:
+              dry_run = bool(extra["dry_run"])
+
+          if action == "discover":
+              res = list_candidates_summary(settings, limit=limit)
+          elif action == "doctor":
+              res = run_doctor(settings, fix=True, probe_network=True)
+          elif action == "sync_status":
+              res = {"status": "synced"}
+          elif action in ("render_only", "render_and_publish"):
+              if not selector:
+                  summary = list_candidates_summary(settings, limit=limit)
+                  cands = summary.get("candidates") or []
+                  if not cands:
+                      raise RuntimeError("No candidates found to render.")
+                  selector = cands[0]["source_key"]
+              render_res = render_candidate_clip(
+                  settings,
+                  selector,
+                  hook_text=hook,
+                  cam_crop=cam_crop,
+                  layout=layout,
+                  meme_sfx=meme_sfx,
+              )
+              pub_res = None
+              if action == "render_and_publish" and not dry_run:
+                  pub_res = publish_candidate_clip(
+                      settings,
+                      selector,
+                      hook_text=render_res.get("hook_text") or hook,
+                      privacy=privacy,
+                      skip_youtube=skip_yt,
+                      skip_tiktok=skip_tt,
+                      skip_instagram=skip_ig,
+                  )
+              res = {"render": render_res, "publish": pub_res}
+          elif action == "retry_publish":
+              if not selector:
+                  raise ValueError("Missing selector for retry_publish")
+              try:
+                  pub_res = publish_candidate_clip(
+                      settings,
+                      selector,
+                      hook_text=hook,
+                      privacy=privacy,
+                      skip_youtube=skip_yt,
+                      skip_tiktok=skip_tt,
+                      skip_instagram=skip_ig,
+                  )
+              except FileNotFoundError:
+                  # Re-render automatically in cloud if MP4 wasn't cached on this runner
+                  list_candidates_summary(settings, limit=20)
+                  render_candidate_clip(settings, selector, hook_text=hook)
+                  pub_res = publish_candidate_clip(
+                      settings,
+                      selector,
+                      hook_text=hook,
+                      privacy=privacy,
+                      skip_youtube=skip_yt,
+                      skip_tiktok=skip_tt,
+                      skip_instagram=skip_ig,
+                  )
+              res = {"publish": pub_res}
+          else:
+              res = run_ai_curated_cycle(
+                  settings,
+                  limit=limit,
+                  privacy=privacy,
+                  dry_run=True if dry_run else None,
+                  model_override=model,
+                  skip_youtube=skip_yt,
+                  skip_tiktok=skip_tt,
+                  skip_instagram=skip_ig,
+              )
+          print(json.dumps(res, indent=2, default=str))
+          PY
+
+      - name: Publish live telemetry & preview JPEGs to cloud-state branch (for Mobile APK)
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gta6-shorts sync-cloud --source github_actions || true
 
       - name: Snapshot refreshed OAuth tokens into cache folder
         if: always()
@@ -145,6 +299,7 @@ jobs:
           path: |
             data/state.db
             data/events_watchlist.json
+            data/last_candidates.json
             data/.cloud_tokens
           key: curator-state-${{ github.run_id }}
 

@@ -238,6 +238,22 @@ def build_parser() -> argparse.ArgumentParser:
     sub.add_parser("auth-youtube", help="Run the one-time YouTube OAuth sign-in flow.")
     sub.add_parser("auth-tiktok", help="Run the one-time TikTok OAuth sign-in flow.")
     sub.add_parser("demo", help="Run an offline chat-explosion detection demo (no API keys needed).")
+
+    dash_p = sub.add_parser("dashboard", help="Run the HTTP dashboard API & Web UI server (for Desktop & Android APK).")
+    dash_p.add_argument("--host", default="0.0.0.0", help="Bind host (default: 0.0.0.0 for LAN/Android access).")
+    dash_p.add_argument("--port", type=int, default=8787, help="Port to listen on (default: 8787).")
+    dash_p.add_argument("--pin", default=None, help="Optional PIN protecting dashboard API requests.")
+
+    desk_p = sub.add_parser("desktop", help="Launch the native Windows Desktop Dashboard App (+ LAN server for Android APK).")
+    desk_p.add_argument("--host", default="0.0.0.0", help="Bind host (default: 0.0.0.0 for LAN/Android access).")
+    desk_p.add_argument("--port", type=int, default=8787, help="Port to listen on (default: 8787).")
+    desk_p.add_argument("--pin", default=None, help="Optional PIN protecting dashboard API requests.")
+    desk_p.add_argument("--browser", action="store_true", help="Open in default browser instead of native WebView2 window.")
+
+    sync_p = sub.add_parser("sync-cloud", help="Sync public-safe dashboard snapshot & previews to origin/cloud-state.")
+    sync_p.add_argument("--apply-remote", action="store_true", help="Apply mobile cloud_config.json overrides before syncing.")
+    sync_p.add_argument("--only-apply", action="store_true", help="Only pull & apply mobile cloud_config.json + cloud uploads into local DB.")
+    sync_p.add_argument("--source", default="cloud", help="Snapshot source label (e.g. 'github_actions' or 'desktop').")
     return parser
 
 
@@ -254,6 +270,41 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.command == "status":
         print(json.dumps(get_bot_status(settings, limit=args.limit), indent=2))
+        return 0
+
+    if args.command == "dashboard":
+        from gta6_shorts.dashboard_server import run_dashboard_server
+
+        run_dashboard_server(env_file=args.env_file, host=args.host, port=args.port, pin=args.pin)
+        return 0
+
+    if args.command == "desktop":
+        from gta6_shorts.desktop_app import launch_desktop_app
+
+        return launch_desktop_app(
+            env_file=args.env_file,
+            host=args.host,
+            port=args.port,
+            pin=args.pin,
+            use_browser_fallback=args.browser,
+        )
+
+    if args.command == "sync-cloud":
+        from gta6_shorts.cloud_sync import (
+            apply_remote_cloud_overrides,
+            merge_cloud_uploads_into_local_db,
+            push_cloud_snapshot,
+        )
+
+        applied = {}
+        if args.apply_remote or args.only_apply:
+            applied = apply_remote_cloud_overrides(settings)
+            merge_cloud_uploads_into_local_db(settings)
+        if args.only_apply:
+            print(json.dumps({"ok": True, "applied": bool(applied)}, indent=2))
+            return 0
+        res = push_cloud_snapshot(settings, source=args.source)
+        print(json.dumps(res, indent=2))
         return 0
 
     if args.command == "doctor":
