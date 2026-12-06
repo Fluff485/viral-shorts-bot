@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-06T04:55:58.712170+00:00",
+  "server_time_utc": "2026-12-06T08:43:59.077934+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 1,
     "recent_uploads": [
+      {
+        "source_key": "clip:ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
+        "source_type": "clip",
+        "broadcaster": "Emiru",
+        "title": "EMIRU GOT WASTED IN GTA! #GTA6 #Gaming #Shorts",
+        "source_url": "https://www.twitch.tv/emiru/clip/ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
+        "hype_score": 2775.14,
+        "peak_mps": 10.8,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7716108541446998037",
+        "instagram_media_id": null,
+        "created_at": "2026-12-06T08:43:54.875833+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Emiru_clip_ObliqueSpeedyMangetoutOSfrog-_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "EMIRU GOT WASTED IN GTA!\n\nTwitch chat exploded at 10.8 msgs/sec watching @Emiru in Grand Theft Auto VI! Follow for daily viral clips.\n\n#GTA6 #GTAVI #Emiru #GranTurismo #Gran #GTA6Clips #TwitchClips #Gaming #TwitchMoments #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
         "source_type": "clip",
@@ -428,6 +446,12 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
+      "v_inbox_file~v2.7716108541446998037": {
+        "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
       "v_inbox_file~v2.7716049326874724360": {
         "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
@@ -479,20 +503,23 @@
         ],
         "post_url": "https://www.tiktok.com/@certifiedgamermoments/video/7715762774986460422",
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7715617420471355398": {
-        "status": "PUBLISH_COMPLETE",
-        "post_ids": [
-          7715639685615340818
-        ],
-        "post_url": "https://www.tiktok.com/@certifiedgamermoments/video/7715639685615340818",
-        "fail_reason": null
       }
     },
     "pending_inbox_count": 2,
-    "checked_at": "2026-12-06T04:55:58.711306+00:00"
+    "checked_at": "2026-12-06T08:43:59.077118+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 10,
+      "created_at": "2026-12-06T08:43:34.824688+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
+      "auto_recovered": false
+    },
     {
       "incident_id": 9,
       "created_at": "2026-12-06T04:55:34.374923+00:00",
@@ -737,99 +764,55 @@
           "xqc"
         ],
         "niche": "sports",
-        "reason": "Live signals matched watchlist keywords: ['ufc', 'world cup']"
+        "reason": "Live signals matched watchlist keywords: ['ufc', 'championship', 'world cup', 'pgl']"
       },
       {
-        "id": "live-surge-theburntpeanut",
-        "name": "Live Stream Surge: TheBurntPeanut (41,607 live): NEW BEGINNINGS | SLUR SATURDAY | 10",
+        "id": "live-surge-ow_esports",
+        "name": "Live Stream Surge: ow_esports (36,978 live): [DROPS] OWCS World Finals | Day 5",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
         "keywords": [
-          "theburntpeanut",
-          "beginnings slur",
-          "slur saturday",
-          "saturday gamble",
-          "gamble wipe"
+          "ow_esports",
+          "drops owcs",
+          "owcs world",
+          "world finals",
+          "drops"
         ],
         "categories": [
-          "ROB RUN"
+          "Overwatch"
         ],
         "creators": [
-          "theburntpeanut"
+          "ow_esports"
         ],
         "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
-        "id": "live-surge-stableronaldo",
-        "name": "Live Stream Surge: stableronaldo (39,612 live): \ud83d\udfe9 VEGAS DAY 2 \ud83d\udfe9 JOE BART JYNXZI LOS ",
+        "id": "live-surge-pgl",
+        "name": "Live Stream Surge: PGL (30,977 live): Ninjas in Pyjamas vs. Legacy - PGL Major Singa",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
         "keywords": [
-          "stableronaldo",
-          "vegas joe",
-          "joe bart",
-          "bart jynxzi",
-          "jynxzi los"
+          "pgl",
+          "ninjas pyjamas",
+          "pyjamas legacy",
+          "legacy pgl",
+          "pgl major"
         ],
         "categories": [
-          "Just Chatting"
+          "Counter-Strike"
         ],
         "creators": [
-          "stableronaldo"
+          "pgl"
         ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-jynxzi",
-        "name": "Live Stream Surge: Jynxzi (35,866 live): [696/730] \u2b50\ufe0f LAS VEGAS IRL STREAM \u2b50\ufe0f DAY 2 ",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "jynxzi",
-          "las vegas",
-          "vegas irl",
-          "las",
-          "vegas"
-        ],
-        "categories": [
-          "IRL"
-        ],
-        "creators": [
-          "jynxzi"
-        ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-joe_bartolozzi",
-        "name": "Live Stream Surge: Joe_Bartolozzi (34,002 live): DAY 2 | LAS VEGAS DEGEN ACTIVITES W",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "joe_bartolozzi",
-          "las vegas",
-          "vegas degen",
-          "degen activites",
-          "activites jynxzi"
-        ],
-        "categories": [
-          "IRL"
-        ],
-        "creators": [
-          "joe_bartolozzi"
-        ],
-        "niche": "irl",
+        "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
         "id": "live-surge-typicalgamer",
-        "name": "Live Stream Surge: TypicalGamer (32,806 live): (!DROPS ON) \ud83d\udd34 WATCH 2 HOURS = FREE GO",
+        "name": "Live Stream Surge: TypicalGamer (30,090 live): (!DROPS ON) \ud83d\udd34 WATCH 2 HOURS = FREE GO",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -848,92 +831,185 @@
         ],
         "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
+      },
+      {
+        "id": "live-surge-summit1g",
+        "name": "Live Stream Surge: summit1g (8,531 live): Gran Turismo World Finals Watch Party #GTW",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "summit1g",
+          "gran turismo",
+          "turismo world",
+          "world finals",
+          "finals party"
+        ],
+        "categories": [
+          "Gran Turismo 7"
+        ],
+        "creators": [
+          "summit1g"
+        ],
+        "niche": "gaming",
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
       }
     ],
     "top_themes": [
       {
+        "theme": "Gran Turismo",
+        "keywords": [
+          "gran turismo",
+          "gran turismo 7",
+          "gran",
+          "turismo",
+          "summit1g",
+          "turismo world",
+          "world finals",
+          "turismo edit"
+        ],
+        "sources": [
+          "twitch_category",
+          "twitch_live",
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Gran Turismo 7",
+          "summit1g (8,531 live): Gran Turismo World Finals Watch Party #GTWS #ad - Not gotten mad in <4> days. - ",
+          "Gran Turismo Edit - BabyDoll"
+        ],
+        "is_breaking_drop": true
+      },
+      {
+        "theme": "Vought Rising",
+        "keywords": [
+          "vought rising",
+          "jensen ackles",
+          "ackles vought",
+          "rising trailer",
+          "trailer boys",
+          "boys prequel",
+          "all private",
+          "private angel"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends",
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "jensen ackles",
+          "\u2018Vought Rising\u2019 Trailer: \u2018The Boys\u2019 Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
+          "All private angel clips for editing (vought rising)"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Gran",
+        "keywords": [
+          "gran",
+          "gran turismo 7",
+          "gran turismo",
+          "turismo",
+          "turismo edit",
+          "rburgring accident",
+          "accident gran",
+          "rburgring"
+        ],
+        "sources": [
+          "twitch_category",
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Gran Turismo 7",
+          "Gran Turismo Edit - BabyDoll",
+          "The N\u00fcrburgring accident | Gran Turismo | CLIP"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Rising Trailer",
+        "keywords": [
+          "rising trailer",
+          "jensen ackles",
+          "ackles vought",
+          "vought rising",
+          "trailer boys",
+          "boys prequel"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends"
+        ],
+        "niche": "irl",
+        "heat_score": 73.97,
+        "sample_headlines": [
+          "jensen ackles",
+          "\u2018Vought Rising\u2019 Trailer: \u2018The Boys\u2019 Prequel Sets Amazon Release Date and Drops Super-Charged Footage"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Trailer Boys",
+        "keywords": [
+          "trailer boys",
+          "jensen ackles",
+          "ackles vought",
+          "vought rising",
+          "rising trailer",
+          "boys prequel"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends"
+        ],
+        "niche": "irl",
+        "heat_score": 73.97,
+        "sample_headlines": [
+          "jensen ackles",
+          "\u2018Vought Rising\u2019 Trailer: \u2018The Boys\u2019 Prequel Sets Amazon Release Date and Drops Super-Charged Footage"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Boys Prequel",
+        "keywords": [
+          "boys prequel",
+          "jensen ackles",
+          "ackles vought",
+          "vought rising",
+          "rising trailer",
+          "trailer boys"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends"
+        ],
+        "niche": "irl",
+        "heat_score": 73.97,
+        "sample_headlines": [
+          "jensen ackles",
+          "\u2018Vought Rising\u2019 Trailer: \u2018The Boys\u2019 Prequel Sets Amazon Release Date and Drops Super-Charged Footage"
+        ],
+        "is_breaking_drop": false
+      },
+      {
         "theme": "Kai Cenat",
         "keywords": [
           "kai cenat",
-          "cenat ishowspeed",
-          "kai",
-          "cenat",
-          "moments ishowspeed",
-          "ishowspeed kai",
-          "moments",
-          "peace lapis"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "KAI CENAT vs ISHOWSPEED",
-          "Viral moments of ishowspeed and kai cenat",
-          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Free Gold",
-        "keywords": [
-          "free gold",
-          "typicalgamer",
-          "drops hours",
-          "hours free",
-          "happyhappygal",
-          "drops free",
-          "gold skin",
-          "nickeh30"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TypicalGamer (32,806 live): (!DROPS ON) \ud83d\udd34 WATCH 2 HOURS = FREE GOLD SKIN! \ud83d\udd34 DAY 9 of 10 MARATHON! \ud83d\udd34 !piratet",
-          "HappyHappyGal (11,679 live): DROPS ON! Free Gold Skin! Power Hour! New Season! \ud83d\udce2",
-          "NickEh30 (10,431 live): FREE GOLD SKIN DROPS - NEW FORTNITE SEASON | use code NickEh30 #EpicPartner"
-        ],
-        "is_breaking_drop": true
-      },
-      {
-        "theme": "Gold Skin",
-        "keywords": [
-          "gold skin",
-          "typicalgamer",
-          "drops hours",
-          "hours free",
-          "free gold",
-          "happyhappygal",
-          "drops free",
-          "nickeh30"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TypicalGamer (32,806 live): (!DROPS ON) \ud83d\udd34 WATCH 2 HOURS = FREE GOLD SKIN! \ud83d\udd34 DAY 9 of 10 MARATHON! \ud83d\udd34 !piratet",
-          "HappyHappyGal (11,679 live): DROPS ON! Free Gold Skin! Power Hour! New Season! \ud83d\udce2",
-          "NickEh30 (10,431 live): FREE GOLD SKIN DROPS - NEW FORTNITE SEASON | use code NickEh30 #EpicPartner"
-        ],
-        "is_breaking_drop": true
-      },
-      {
-        "theme": "Ishowspeed Kai",
-        "keywords": [
-          "ishowspeed kai",
-          "moments ishowspeed",
-          "kai cenat",
-          "moments",
           "peace lapis",
           "lapis ishowspeed",
-          "cenat recreate",
-          "recreate peace"
+          "ishowspeed kai",
+          "cenat reacts",
+          "reacts ishowspeed",
+          "ishowspeed famous",
+          "cenat ishowspeed"
         ],
         "sources": [
           "youtube_viral"
@@ -941,19 +1017,19 @@
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Viral moments of ishowspeed and kai cenat",
           "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02"
+          "Kai Cenat Reacts to the Viral Clips That Made iShowSpeed Famous! \ud83d\ude02\ud83d\udd25",
+          "Kai Cenat and IShowSpeed that\u2019s La Peace (Original)"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Beginnings Slur",
+        "theme": "Drops Owcs",
         "keywords": [
-          "beginnings slur",
-          "theburntpeanut",
-          "slur saturday",
-          "saturday gamble"
+          "drops owcs",
+          "ow_esports",
+          "owcs world",
+          "world finals"
         ],
         "sources": [
           "twitch_live"
@@ -961,64 +1037,9 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (41,607 live): NEW BEGINNINGS | SLUR SATURDAY | 100% NO GAMBLE WIPE (MAYBE) | w/ HutchMF | NEW "
+          "ow_esports (36,978 live): [DROPS] OWCS World Finals | Day 5"
         ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Slur Saturday",
-        "keywords": [
-          "slur saturday",
-          "theburntpeanut",
-          "beginnings slur",
-          "saturday gamble"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TheBurntPeanut (41,607 live): NEW BEGINNINGS | SLUR SATURDAY | 100% NO GAMBLE WIPE (MAYBE) | w/ HutchMF | NEW "
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Saturday Gamble",
-        "keywords": [
-          "saturday gamble",
-          "theburntpeanut",
-          "beginnings slur",
-          "slur saturday"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TheBurntPeanut (41,607 live): NEW BEGINNINGS | SLUR SATURDAY | 100% NO GAMBLE WIPE (MAYBE) | w/ HutchMF | NEW "
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Gamble Wipe",
-        "keywords": [
-          "gamble wipe",
-          "theburntpeanut",
-          "beginnings slur",
-          "slur saturday",
-          "saturday gamble"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TheBurntPeanut (41,607 live): NEW BEGINNINGS | SLUR SATURDAY | 100% NO GAMBLE WIPE (MAYBE) | w/ HutchMF | NEW "
-        ],
-        "is_breaking_drop": false
+        "is_breaking_drop": true
       }
     ],
     "youtube_uploads_today_pt": 0,
@@ -1027,81 +1048,362 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
+        "source_key": "clip:ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
         "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "bathroom scare",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BombasticSmoggyCarrotEagleEye-qtyYAtcpHrYGYkPF",
-        "hype_score": 4514.53,
-        "peak_mps": 12.0,
-        "unique_chatters": 85,
-        "hype_ratio": 0.41,
+        "broadcaster": "Emiru",
+        "title": "?",
+        "source_url": "https://www.twitch.tv/emiru/clip/ObliqueSpeedyMangetoutOSfrog-a2uSlalZx1trvv0T",
+        "hype_score": 2775.14,
+        "peak_mps": 10.8,
+        "unique_chatters": 88,
+        "hype_ratio": 0.19,
         "sample_messages": [
-          "OMGG",
-          "NASTY",
-          "Omg that got me \ud83e\udd23",
-          "old lady sent him since you took forever lmao",
-          "DOOKIE ALL OVER",
-          "EWWWWWWWWWW",
-          "WHATS THAT",
-          "DID HE DO THAT?"
+          "lmao",
+          "WASTED",
+          "????",
+          "HELL NO",
+          "omg",
+          "lmao",
+          "double ejection OMEGALUL",
+          "bro LO"
         ],
-        "view_count": 14754,
+        "view_count": 11190,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Last Bake",
+        "clip_trim_start_sec": null,
+        "category_name": "Grand Theft Auto VI",
         "niche": "gaming",
-        "views_per_hour": 109.9,
+        "views_per_hour": 158.9,
         "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (35,866 live): [696/730] \u2b50\ufe0f LAS VEGAS IRL STREAM \u2b50\ufe0f DAY 2 "
+          "Gran Turismo",
+          "Gran"
         ],
         "is_breaking_event": true,
         "index": 1,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.16,
+        "comedy_score": 0.25,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_BombasticSmoggyCarrotEagleE_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_BombasticSmoggyCarrotEagleE_short_raw_grid.jpg",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.25); skipping meme SFX.",
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Emiru_clip_ObliqueSpeedyMangetoutOSfrog-_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Emiru_clip_ObliqueSpeedyMangetoutOSfrog-_short_raw_grid.jpg",
         "rendered": true
       },
       {
-        "source_key": "clip:ColdbloodedLuckyTubersSMOrc-wL3hTS2mUkKVh5b4",
+        "source_key": "clip:ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
         "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "settings",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/ColdbloodedLuckyTubersSMOrc-wL3hTS2mUkKVh5b4",
-        "hype_score": 4503.83,
-        "peak_mps": 10.2,
-        "unique_chatters": 104,
-        "hype_ratio": 0.49,
+        "broadcaster": "SypherPK",
+        "title": "lucia hand",
+        "source_url": "https://www.twitch.tv/sypherpk/clip/ExuberantAgileLadiesSoBayed-hpLCAOhuqCbYE8dl",
+        "hype_score": 1486.14,
+        "peak_mps": 0.8,
+        "unique_chatters": 9,
+        "hype_ratio": 0.08,
         "sample_messages": [
-          "DROOL LAIYS",
-          "LMFAO",
-          "???????????",
-          "\ud83d\udfe5 SUB TO MY CAR CHANNEL https://www.youtube.com/@TheStableYT \ud83d\udfe5",
-          "????",
-          "HAHAH",
-          "LOL TRUE",
-          "PARDON?"
+          "Wtf lol"
         ],
-        "view_count": 11039,
+        "view_count": 10131,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 3.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 110.5,
+        "clip_trim_start_sec": 9.0,
+        "category_name": "Grand Theft Auto VI",
+        "niche": "gaming",
+        "views_per_hour": 152.2,
         "matched_trends": [
-          "EVENT:Live Stream Surge: stableronaldo (39,612 live): \ud83d\udfe9 VEGAS DAY 2 \ud83d\udfe9 JOE BART JYNXZI LOS ",
-          "Vegas Joe",
-          "Joe Bart",
-          "Bart Jynxzi"
+          "Gran Turismo",
+          "Gran"
         ],
         "is_breaking_event": true,
         "index": 2,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+        "source_type": "clip",
+        "broadcaster": "NickEh30",
+        "title": "GG Granny",
+        "source_url": "https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP",
+        "hype_score": 1451.01,
+        "peak_mps": 1.2,
+        "unique_chatters": 12,
+        "hype_ratio": 0.29,
+        "sample_messages": [
+          "Vice city blender",
+          "Vice city butcher FamilyFriendly",
+          "instant sub HAHAHAHA LUL",
+          "https://www.twitch.tv/nickeh30/clip/SaltySleepyArugulaHotPokket-Lqltxkd1iZTAVJXP"
+        ],
+        "view_count": 11107,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 7.0,
+        "category_name": "Grand Theft Auto VI",
+        "niche": "gaming",
+        "views_per_hour": 103.3,
+        "matched_trends": [
+          "Gran Turismo",
+          "Gran"
+        ],
+        "is_breaking_event": true,
+        "index": 3,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.16,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:ProtectiveHomelyAntelopeAMPTropPunch-B4rWLMN9BTSkcA5u",
+        "source_type": "clip",
+        "broadcaster": "shroud",
+        "title": "First person booba",
+        "source_url": "https://www.twitch.tv/shroud/clip/ProtectiveHomelyAntelopeAMPTropPunch-B4rWLMN9BTSkcA5u",
+        "hype_score": 1360.4,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 9923,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Grand Theft Auto VI",
+        "niche": "gaming",
+        "views_per_hour": 63.7,
+        "matched_trends": [
+          "Gran Turismo",
+          "Gran"
+        ],
+        "is_breaking_event": true,
+        "index": 4,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+        "source_type": "clip",
+        "broadcaster": "NickEh30",
+        "title": "PSYCHO NICK",
+        "source_url": "https://www.twitch.tv/nickeh30/clip/GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+        "hype_score": 1324.23,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 8343,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Grand Theft Auto VI",
+        "niche": "gaming",
+        "views_per_hour": 62.9,
+        "matched_trends": [
+          "Gran Turismo",
+          "Gran"
+        ],
+        "is_breaking_event": true,
+        "index": 5,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "yt:xkxoZ4mJ0O8",
+        "source_type": "youtube_clip",
+        "broadcaster": "Tec",
+        "title": "Gran Turismo Edit - BabyDoll",
+        "source_url": "https://www.youtube.com/watch?v=xkxoZ4mJ0O8",
+        "hype_score": 472.05,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 137436,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Real Life / YouTube Viral",
+        "niche": "irl",
+        "views_per_hour": 0.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: summit1g (8,531 live): Gran Turismo World Finals Watch Party #GTW",
+          "Gran Turismo",
+          "Gran"
+        ],
+        "is_breaking_event": true,
+        "index": 6,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "yt:rLK4l-tvgBg",
+        "source_type": "youtube_clip",
+        "broadcaster": "GT Shorts",
+        "title": "greatest corner in Gran Turismo history",
+        "source_url": "https://www.youtube.com/watch?v=rLK4l-tvgBg",
+        "hype_score": 343.94,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5540,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Real Life / YouTube Viral",
+        "niche": "irl",
+        "views_per_hour": 0.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: summit1g (8,531 live): Gran Turismo World Finals Watch Party #GTW",
+          "Gran Turismo",
+          "Gran"
+        ],
+        "is_breaking_event": true,
+        "index": 7,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "my bad",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+        "hype_score": 2874.81,
+        "peak_mps": 15.2,
+        "unique_chatters": 178,
+        "hype_ratio": 0.48,
+        "sample_messages": [
+          "What happen?",
+          "These thunderstorms outside my house are going crazy caseohHamster caseohHamster caseohHamster",
+          "Ayo",
+          "WHAT UP DOE CASEOH!!!!",
+          "PEEEEAAAAK",
+          "W caseoh nice music",
+          "YEAAAA",
+          "BRO*"
+        ],
+        "view_count": 5186,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 5.0,
+        "category_name": "Evil Among Shadows: Hollow Creek",
+        "niche": "gaming",
+        "views_per_hour": 278.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 8,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.1,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.10); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:WimpySpookyCockroachBrokeBack-xRb7gmFCLc1CtfC0",
+        "source_type": "clip",
+        "broadcaster": "HasanAbi",
+        "title": "The most annoying chatters are the AI obsessed ones",
+        "source_url": "https://www.twitch.tv/hasanabi/clip/WimpySpookyCockroachBrokeBack-xRb7gmFCLc1CtfC0",
+        "hype_score": 1747.93,
+        "peak_mps": 13.6,
+        "unique_chatters": 91,
+        "hype_ratio": 0.39,
+        "sample_messages": [
+          "@HasanAbi People need to read the Player Piano!!!!",
+          "the irony of people giving their opinion statements in the chat right now lmao",
+          "OMEGALUL",
+          "@HasanAbi chatters are pretty fucking stupid sometimes, what can you do",
+          "Dawg this is a great summary of what its like taling about ai with anyone ever",
+          "lmfao",
+          "SADGE",
+          "KEKW"
+        ],
+        "view_count": 5014,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 82.5,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 9,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.33,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.33); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:AbrasivePlacidZucchiniFreakinStinkin-75EKoptH9cMrPM6V",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "just chillin",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/AbrasivePlacidZucchiniFreakinStinkin-75EKoptH9cMrPM6V",
+        "hype_score": 1632.65,
+        "peak_mps": 12.0,
+        "unique_chatters": 165,
+        "hype_ratio": 0.35,
+        "sample_messages": [
+          "MY HEARTTT DROPEED T",
+          "LORDDDD",
+          "WAIT HEAR ME OUT NOW",
+          "PERFECT TIMING",
+          "wtf",
+          "LMAF",
+          "LUL LUL LUL",
+          "OMG"
+        ],
+        "view_count": 3693,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Evil Among Shadows: Hollow Creek",
+        "niche": "gaming",
+        "views_per_hour": 131.6,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 10,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1117,7 +1419,7 @@
         "broadcaster": "xQc",
         "title": "Wholesome dad momento",
         "source_url": "https://www.twitch.tv/xqc/clip/StormyVenomousPuppyImGlitch-8VnA48CiGTwRPvIL",
-        "hype_score": 4118.04,
+        "hype_score": 1628.63,
         "peak_mps": 14.0,
         "unique_chatters": 141,
         "hype_ratio": 0.35,
@@ -1131,309 +1433,15 @@
           "W",
           "WW"
         ],
-        "view_count": 1147,
+        "view_count": 1400,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 181.9,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (19,310 live): \ud83e\udd21LIVE\ud83e\udd21CLICK\ud83e\udd21HERE\ud83e\udd21LOCK IN\ud83e\udd21DRAMA\ud83e\udd21NEWS\ud83e\udd21VIDEOS\ud83e\udd21RAG"
-        ],
-        "is_breaking_event": true,
-        "index": 3,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": ".",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/CoyImpartialWeaselAsianGlow-WfSlzXJCDoOTatKq",
-        "hype_score": 3208.65,
-        "peak_mps": 8.4,
-        "unique_chatters": 121,
-        "hype_ratio": 0.27,
-        "sample_messages": [
-          "SEIGE",
-          "NO ITS NOT HANDBALL",
-          "MIKE",
-          "IT WAS TUCKED TO THE BODY",
-          "BALRIGHT \u034f",
-          "CHECK GABRIEL FOUL",
-          "what is mingos contract jynxz",
-          "EXACTLYLY"
-        ],
-        "view_count": 22776,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 147.6,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (35,866 live): [696/730] \u2b50\ufe0f LAS VEGAS IRL STREAM \u2b50\ufe0f DAY 2 "
-        ],
-        "is_breaking_event": true,
-        "index": 4,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "liar",
-        "source_url": "https://www.twitch.tv/xqc/clip/EmpathicOilyAnteaterFUNgineer-P71qHsy1neFuniYL",
-        "hype_score": 3025.05,
-        "peak_mps": 8.8,
-        "unique_chatters": 96,
-        "hype_ratio": 0.19,
-        "sample_messages": [
-          "PLACE",
-          "PLACE",
-          "PLACE",
-          "PLACE SIT",
-          "PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN PLACE MY ZYNN",
-          "TRUEING",
-          "tf you mean could he did that shit live lmfao",
-          "PLACE MAO ZAPDOG"
-        ],
-        "view_count": 24821,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 17.7,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 195.9,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (19,310 live): \ud83e\udd21LIVE\ud83e\udd21CLICK\ud83e\udd21HERE\ud83e\udd21LOCK IN\ud83e\udd21DRAMA\ud83e\udd21NEWS\ud83e\udd21VIDEOS\ud83e\udd21RAG"
-        ],
-        "is_breaking_event": true,
-        "index": 5,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "hasan gamba warlord",
-        "source_url": "https://www.twitch.tv/xqc/clip/NurturingExpensiveCroissantTebowing-T7-Sv_jkNlRFlKL6",
-        "hype_score": 2577.93,
-        "peak_mps": 8.8,
-        "unique_chatters": 44,
-        "hype_ratio": 0.32,
-        "sample_messages": [
-          "????????",
-          "????",
-          "SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL SUE HIM XQC LOL",
-          "????",
-          "\ud83d\ude2domg so insufferable",
-          "XQC OP",
-          "SHEEESH CAUGHT 4K",
-          "PLACE ZAPPER OF HEAVENS"
-        ],
-        "view_count": 11418,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 0.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 90.0,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (19,310 live): \ud83e\udd21LIVE\ud83e\udd21CLICK\ud83e\udd21HERE\ud83e\udd21LOCK IN\ud83e\udd21DRAMA\ud83e\udd21NEWS\ud83e\udd21VIDEOS\ud83e\udd21RAG"
-        ],
-        "is_breaking_event": true,
-        "index": 6,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:RelatedCrepuscularKoupreyUWot-JznudD8v70RL6ETH",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "evil nick",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/RelatedCrepuscularKoupreyUWot-JznudD8v70RL6ETH",
-        "hype_score": 1709.67,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 11597,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.38,
-        "category_name": "Rainbow Six Siege",
-        "niche": "gaming",
-        "views_per_hour": 74.5,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (35,866 live): [696/730] \u2b50\ufe0f LAS VEGAS IRL STREAM \u2b50\ufe0f DAY 2 "
-        ],
-        "is_breaking_event": true,
-        "index": 7,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:TrustworthyBombasticLlamaRlyTho-88pX9buTLoefxZMn",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "props from ron",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/TrustworthyBombasticLlamaRlyTho-88pX9buTLoefxZMn",
-        "hype_score": 1529.93,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 3456,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Fortnite",
-        "niche": "gaming",
-        "views_per_hour": 62.7,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: stableronaldo (39,612 live): \ud83d\udfe9 VEGAS DAY 2 \ud83d\udfe9 JOE BART JYNXZI LOS ",
-          "Vegas Joe",
-          "Joe Bart",
-          "Bart Jynxzi"
-        ],
-        "is_breaking_event": true,
-        "index": 8,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "viewbottahs",
-        "source_url": "https://www.twitch.tv/xqc/clip/HardRelatedMarrowVoHiYo-038Bt8snhcmL7_JY",
-        "hype_score": 1470.55,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 4191,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 76.8,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (19,310 live): \ud83e\udd21LIVE\ud83e\udd21CLICK\ud83e\udd21HERE\ud83e\udd21LOCK IN\ud83e\udd21DRAMA\ud83e\udd21NEWS\ud83e\udd21VIDEOS\ud83e\udd21RAG"
-        ],
-        "is_breaking_event": true,
-        "index": 9,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:WonderfulBigSparrowOhMyDog-3oE4q3BV1_HDej4p",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "LMAOOOO",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/WonderfulBigSparrowOhMyDog-3oE4q3BV1_HDej4p",
-        "hype_score": 1418.13,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 1957,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 75.0,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: stableronaldo (39,612 live): \ud83d\udfe9 VEGAS DAY 2 \ud83d\udfe9 JOE BART JYNXZI LOS ",
-          "Vegas Joe",
-          "Joe Bart",
-          "Bart Jynxzi"
-        ],
-        "is_breaking_event": true,
-        "index": 10,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.18,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.18); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:DullNiceMangoHassaanChop-hndBnHn35-y1YO-O",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "junko \ud83e\udd2e\ud83e\udd2e",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/DullNiceMangoHassaanChop-hndBnHn35-y1YO-O",
-        "hype_score": 1350.21,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 1589,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 66.6,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: stableronaldo (39,612 live): \ud83d\udfe9 VEGAS DAY 2 \ud83d\udfe9 JOE BART JYNXZI LOS ",
-          "Vegas Joe",
-          "Joe Bart",
-          "Bart Jynxzi"
-        ],
-        "is_breaking_event": true,
+        "views_per_hour": 138.7,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 11,
         "mood": "neutral_hype",
         "is_funny": false,
@@ -1450,7 +1458,7 @@
         "broadcaster": "KaiCenat",
         "title": "HES SO CONFUSED LMAOOOOO",
         "source_url": "https://www.twitch.tv/kaicenat/clip/DeterminedDullHerringHotPokket-gCi5YpFG15rz0Za5",
-        "hype_score": 3112.53,
+        "hype_score": 1556.97,
         "peak_mps": 11.0,
         "unique_chatters": 160,
         "hype_ratio": 0.45,
@@ -1464,16 +1472,14 @@
           "W",
           "Bro 2k"
         ],
-        "view_count": 2549,
+        "view_count": 2993,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Fortnite",
         "niche": "gaming",
-        "views_per_hour": 271.6,
-        "matched_trends": [
-          "Kai Cenat"
-        ],
+        "views_per_hour": 227.2,
+        "matched_trends": [],
         "is_breaking_event": false,
         "index": 12,
         "mood": "neutral_hype",
@@ -1486,78 +1492,37 @@
         "rendered": false
       },
       {
-        "source_key": "clip:JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
+        "source_key": "clip:ColdbloodedLuckyTubersSMOrc-wL3hTS2mUkKVh5b4",
         "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "my bad",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/JollySourRavenPJSalt-n0WB98cqQOq7Ja7Z",
-        "hype_score": 2790.0,
-        "peak_mps": 15.2,
-        "unique_chatters": 163,
-        "hype_ratio": 0.49,
+        "broadcaster": "stableronaldo",
+        "title": "settings",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/ColdbloodedLuckyTubersSMOrc-wL3hTS2mUkKVh5b4",
+        "hype_score": 1552.82,
+        "peak_mps": 10.2,
+        "unique_chatters": 142,
+        "hype_ratio": 0.37,
         "sample_messages": [
-          "What happen?",
-          "These thunderstorms outside my house are going crazy caseohHamster caseohHamster caseohHamster",
-          "Ayo",
-          "WHAT UP DOE CASEOH!!!!",
-          "PEEEEAAAAK",
-          "W caseoh nice music",
-          "YEAAAA",
-          "BRO*"
+          "DROOL LAIYS",
+          "LMFAO",
+          "???????????",
+          "\ud83d\udfe5 SUB TO MY CAR CHANNEL https://www.youtube.com/@TheStableYT \ud83d\udfe5",
+          "????",
+          "HAHAH",
+          "LOL TRUE",
+          "PARDON?"
         ],
-        "view_count": 4390,
+        "view_count": 11264,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 5.0,
-        "category_name": "Evil Among Shadows: Hollow Creek",
-        "niche": "gaming",
-        "views_per_hour": 295.9,
+        "clip_trim_start_sec": 3.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 108.6,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 13,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.1,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.10); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
-        "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "Kai reacts to Emily as a Tone ambassador",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/PoorFaithfulAlpacaStrawBeary-gFll7IRweCQwkLVU",
-        "hype_score": 1706.67,
-        "peak_mps": 8.2,
-        "unique_chatters": 61,
-        "hype_ratio": 0.31,
-        "sample_messages": [
-          "W TONE",
-          "Www",
-          "WWWW",
-          "i need emily x kai collab!!!!",
-          "WW Emily",
-          "You\u2019re so insufferable lmfao so jealous of other streamers making motion u suck gang ngl",
-          "T PAIN",
-          "LACY"
-        ],
-        "view_count": 12521,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 0.4,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 101.4,
-        "matched_trends": [
-          "Kai Cenat"
-        ],
-        "is_breaking_event": false,
-        "index": 14,
-        "mood": "neutral_hype",
-        "is_funny": false,
         "comedy_score": 0.08,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
@@ -1566,40 +1531,79 @@
         "rendered": false
       },
       {
-        "source_key": "clip:AbrasivePlacidZucchiniFreakinStinkin-75EKoptH9cMrPM6V",
+        "source_key": "clip:LitigiousImpartialZucchiniTTours-RQJyODCCRDgHm9I5",
         "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "just chillin",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/AbrasivePlacidZucchiniFreakinStinkin-75EKoptH9cMrPM6V",
-        "hype_score": 1628.19,
-        "peak_mps": 12.0,
-        "unique_chatters": 165,
+        "broadcaster": "Lacy",
+        "title": "a",
+        "source_url": "https://www.twitch.tv/lacy/clip/LitigiousImpartialZucchiniTTours-RQJyODCCRDgHm9I5",
+        "hype_score": 1506.25,
+        "peak_mps": 11.4,
+        "unique_chatters": 116,
         "hype_ratio": 0.35,
         "sample_messages": [
-          "MY HEARTTT DROPEED T",
-          "LORDDDD",
-          "WAIT HEAR ME OUT NOW",
-          "PERFECT TIMING",
-          "wtf",
-          "LMAF",
-          "LUL LUL LUL",
-          "OMG"
+          "LMFAO",
+          "YUGI BLACKBALLED BRO",
+          "WBU WOOOO?",
+          "YO JD FUCK YOU",
+          "???",
+          "jason",
+          "You\u2019re actually the goat",
+          "rt what about kyne ? fly high"
         ],
-        "view_count": 3611,
+        "view_count": 5235,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 9.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 178.7,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 14,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.03,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.03); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+        "source_type": "clip",
+        "broadcaster": "IShowSpeed",
+        "title": "Speed\u2019s New Sportswear Brand",
+        "source_url": "https://www.twitch.tv/ishowspeed/clip/TrustworthyCooperativeWoodpeckerANELE-2xW2ttRXp9Uo3Nhp",
+        "hype_score": 1490.74,
+        "peak_mps": 10.8,
+        "unique_chatters": 49,
+        "hype_ratio": 0.66,
+        "sample_messages": [
+          "I www here",
+          "miss you bro",
+          "DAMNN SPEED",
+          "www",
+          "WOOOOAAAHHH",
+          "WW",
+          "OOOOHHH",
+          "BROOOOOOOOOOOO"
+        ],
+        "view_count": 7018,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
-        "category_name": "Evil Among Shadows: Hollow Creek",
-        "niche": "gaming",
-        "views_per_hour": 148.8,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 79.3,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 15,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.08,
+        "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
