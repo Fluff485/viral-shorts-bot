@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-11T05:26:05.084883+00:00",
+  "server_time_utc": "2026-12-11T09:41:17.302868+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 2,
     "recent_uploads": [
+      {
+        "source_key": "clip:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "KaiCenat: KAI CENAT WATCHING EVERY MARVEL! #MovieNight #Gaming #Shorts",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+        "hype_score": 3732.63,
+        "peak_mps": 7.6,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7717978482273470482",
+        "instagram_media_id": null,
+        "created_at": "2026-12-11T09:41:13.163661+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_RichVenomousTaroBCouch-Qgg_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "KAI CENAT WATCHING EVERY MARVEL!\n\nTwitch chat exploded at 7.6 msgs/sec watching @KaiCenat in Movie Night! Follow for daily viral clips.\n\n#MovieNight #KaiCenat #TwitchClips #Gaming #TwitchMoments #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:BadHelpfulThymeKlappa-eEK5zh_gipfyNNOG",
         "source_type": "clip",
@@ -541,24 +559,6 @@
         "video_url": null,
         "social_video_url": null,
         "caption_text": "CASEOH COMPLETELY MESSED UP LIVE!\n\nChat went crazy at 15.0 msgs/sec watching @caseoh_! Follow for the biggest viral moments & breaking drops.\n\n#IRL #caseoh #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
-      },
-      {
-        "source_key": "clip:ExpensiveCloudyMouseDxCat-Q3Xee2Gh6AsSuLhM",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "STABLERONALDO DROPS INSANE AURA TIP! #IRL #Viral #Shorts",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/ExpensiveCloudyMouseDxCat-Q3Xee2Gh6AsSuLhM",
-        "hype_score": 4056.99,
-        "peak_mps": 13.6,
-        "youtube_video_id": null,
-        "tiktok_publish_id": "v_inbox_file~v2.7715738070348072961",
-        "instagram_media_id": null,
-        "created_at": "2026-12-05T08:45:38.348847+00:00",
-        "youtube_url": null,
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_ExpensiveCloudyMouseD_short_preview.jpg",
-        "video_url": null,
-        "social_video_url": null,
-        "caption_text": "STABLERONALDO DROPS INSANE AURA TIP!\n\nChat went crazy at 13.6 msgs/sec watching @stableronaldo! Follow for the biggest viral moments & breaking drops.\n\n#IRL #stableronaldo #VegasJoe #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
       }
     ],
     "tiktok_is_sandbox": true
@@ -572,8 +572,14 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
-      "v_inbox_file~v2.7717912909627820040": {
+      "v_inbox_file~v2.7717978482273470482": {
         "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
+      "v_inbox_file~v2.7717912909627820040": {
+        "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
@@ -613,18 +619,23 @@
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7717292614554470408": {
-        "status": "SEND_TO_USER_INBOX",
-        "post_ids": [],
-        "post_url": null,
-        "fail_reason": null
       }
     },
     "pending_inbox_count": 7,
-    "checked_at": "2026-12-11T05:26:05.084274+00:00"
+    "checked_at": "2026-12-11T09:41:17.301979+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 48,
+      "created_at": "2026-12-11T09:40:52.999132+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+      "auto_recovered": false
+    },
     {
       "incident_id": 47,
       "created_at": "2026-12-11T05:25:43.730174+00:00",
@@ -778,17 +789,6 @@
       "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
       "source_key": "clip:ObliviousAthleticDragonKappaWealth-pbWQitKAtN4nncuE",
       "auto_recovered": false
-    },
-    {
-      "incident_id": 33,
-      "created_at": "2026-12-09T13:18:41.906295+00:00",
-      "stage": "youtube",
-      "category": "auth_expired",
-      "error_type": "RefreshError",
-      "message": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
-      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
-      "source_key": "clip:IronicCoyWeaselDansGame-vSbQHomd0j-HLAJd",
-      "auto_recovered": false
     }
   ],
   "quarantined": [
@@ -909,14 +909,14 @@
   ],
   "candidates_cache": {
     "game": "Trending (IRL, Events & Gaming)",
-    "breaking_drop_mode": true,
+    "breaking_drop_mode": false,
     "active_events": [
       {
         "id": "major-sports-combat-events",
         "name": "Major Fight Nights, Knockouts & Championship Finals",
-        "status": "WATCHING",
-        "boost_multiplier": 1.5,
-        "recommended_lookback_hours": 48,
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.4,
+        "recommended_lookback_hours": 12,
         "keywords": [
           "ufc",
           "knockout",
@@ -942,11 +942,33 @@
           "xqc"
         ],
         "niche": "sports",
-        "reason": "Live signals matched watchlist keywords: ['super bowl']"
+        "reason": "Live signals matched watchlist keywords: ['boxing', 'super bowl', 'pgl']"
+      },
+      {
+        "id": "live-surge-pgl",
+        "name": "Live Stream Surge: PGL (43,894 live): Team Vitality vs. The One - PGL Major Singapor",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "pgl",
+          "team vitality",
+          "vitality one",
+          "one pgl",
+          "pgl major"
+        ],
+        "categories": [
+          "Counter-Strike"
+        ],
+        "creators": [
+          "pgl"
+        ],
+        "niche": "gaming",
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
         "id": "live-surge-kaicenat",
-        "name": "Live Stream Surge: KaiCenat (98,118 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: A",
+        "name": "Live Stream Surge: KaiCenat (32,480 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: B",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -955,7 +977,7 @@
           "watching every",
           "every marvel",
           "marvel movie",
-          "movie avengers"
+          "movie black"
         ],
         "categories": [
           "Movie Night"
@@ -965,251 +987,105 @@
         ],
         "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-caseoh_",
-        "name": "Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "caseoh_",
-          "spooky merch",
-          "merch giveaway",
-          "giveaway discord",
-          "discord join"
-        ],
-        "categories": [
-          "Games + Demos"
-        ],
-        "creators": [
-          "caseoh_"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-thegameawards",
-        "name": "Live Stream Surge: thegameawards (43,835 live): The Game Awards 2026 (Official Lives",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "thegameawards",
-          "awards livestream",
-          "livestream drops",
-          "awards",
-          "livestream"
-        ],
-        "categories": [
-          "The Game Awards"
-        ],
-        "creators": [
-          "thegameawards"
-        ],
-        "niche": "event",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-theburntpeanut",
-        "name": "Live Stream Surge: TheBurntPeanut (43,156 live): NEW ROB RUN UPDATE | ROB RUN CHALLE",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "theburntpeanut",
-          "rob run",
-          "run update",
-          "update rob",
-          "run challenge"
-        ],
-        "categories": [
-          "ROB RUN"
-        ],
-        "creators": [
-          "theburntpeanut"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-xqc",
-        "name": "Live Stream Surge: xQc (25,579 live): \ud83d\udcf8LIVE\ud83d\udcf8ALERT\ud83d\udcf8THE GAME AWARDS\ud83d\udcf8ARE HERE\ud83d\udcf8IMPORTANT",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "xqc",
-          "alert awards",
-          "awards here",
-          "here important",
-          "important trailers"
-        ],
-        "categories": [
-          "Just Chatting"
-        ],
-        "creators": [
-          "xqc"
-        ],
-        "niche": "event",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
       }
     ],
     "top_themes": [
       {
-        "theme": "Awards",
+        "theme": "Eddie Hearn",
         "keywords": [
-          "awards",
-          "the game awards",
-          "thegameawards",
-          "awards livestream",
-          "livestream drops",
-          "maximilian_dood",
-          "awards get",
-          "get here"
-        ],
-        "sources": [
-          "twitch_category",
-          "twitch_live"
-        ],
-        "niche": "event",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "The Game Awards",
-          "thegameawards (43,835 live): The Game Awards 2026 (Official Livestream) with 5 Drops!",
-          "Maximilian_DOOD (13,338 live): THE GAME AWARDS 2026 LIVE! GET IN HERE"
-        ],
-        "is_breaking_drop": true
-      },
-      {
-        "theme": "Rob Run",
-        "keywords": [
-          "rob run",
-          "rob",
-          "run",
-          "theburntpeanut",
-          "run update",
-          "update rob"
-        ],
-        "sources": [
-          "twitch_category",
-          "twitch_live"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "ROB RUN",
-          "TheBurntPeanut (43,156 live): NEW ROB RUN UPDATE | ROB RUN CHALLENGE (NO CLAN/LIGHT GAMBLING) | + NEW CLIP QUE"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Justin Timberlake",
-        "keywords": [
-          "justin timberlake",
-          "timberlake justin",
-          "timberlake finding",
-          "finding britney",
-          "britney spears",
-          "timberlake admits",
-          "admits janet",
-          "janet jackson's"
+          "eddie hearn",
+          "terence crawford",
+          "crawford terence",
+          "crawford eddie",
+          "dana white",
+          "white rips",
+          "rips eddie",
+          "hearn context"
         ],
         "sources": [
           "breaking_news",
-          "google_trends"
+          "google_trends",
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "justin timberlake",
-          "Justin Timberlake Says Finding Out Britney Spears Cheated \u2018Stunted\u2019 Him",
-          "Justin Timberlake Admits Janet Jackson's Super Bowl Wardrobe Mishap Was Planned"
+          "terence crawford",
+          "Dana White rips Eddie Hearn over Piers Morgan fiasco: \u2018That guy has sort of lost his f*cking mind\u2019",
+          "Eddie Hearn No Context Compilation"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Timberlake Finding",
+        "theme": "Team Vitality",
         "keywords": [
-          "timberlake finding",
-          "justin timberlake",
-          "timberlake justin",
-          "finding britney",
-          "britney spears"
+          "team vitality",
+          "pgl",
+          "vitality one",
+          "one pgl",
+          "back back",
+          "back team",
+          "vitality rocket",
+          "vous dit"
         ],
         "sources": [
-          "breaking_news",
-          "google_trends"
+          "twitch_live",
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "justin timberlake",
-          "Justin Timberlake Says Finding Out Britney Spears Cheated \u2018Stunted\u2019 Him"
+          "PGL (43,894 live): Team Vitality vs. The One - PGL Major Singapore 2026 - Playoffs - Quarter-Final ",
+          "BACK TO BACK TO BACK \ud83c\udfc6 | Team Vitality Rocket League",
+          "ON VOUS DIT TOUT   | Team Vitality Rocket League"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Finding Britney",
+        "theme": "Eddie",
         "keywords": [
-          "finding britney",
-          "justin timberlake",
-          "timberlake justin",
-          "timberlake finding",
-          "britney spears"
+          "eddie",
+          "eddie hearn",
+          "hearn context",
+          "context compilation",
+          "hearn funniest",
+          "funniest moments",
+          "hearn doesn't",
+          "doesn't realise"
         ],
         "sources": [
-          "breaking_news",
-          "google_trends"
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "justin timberlake",
-          "Justin Timberlake Says Finding Out Britney Spears Cheated \u2018Stunted\u2019 Him"
+          "Eddie Hearn No Context Compilation",
+          "Eddie Hearn\u2019s Funniest Moments\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+          "Eddie Hearn Doesn't Realise He's On Live TV"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Britney Spears",
+        "theme": "Hearn",
         "keywords": [
-          "britney spears",
-          "justin timberlake",
-          "timberlake justin",
-          "timberlake finding",
-          "finding britney"
+          "hearn",
+          "eddie hearn",
+          "hearn context",
+          "context compilation",
+          "eddie",
+          "hearn funniest",
+          "funniest moments",
+          "hearn doesn't"
         ],
         "sources": [
-          "breaking_news",
-          "google_trends"
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "justin timberlake",
-          "Justin Timberlake Says Finding Out Britney Spears Cheated \u2018Stunted\u2019 Him"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Spears Cheated",
-        "keywords": [
-          "spears cheated",
-          "justin timberlake",
-          "timberlake justin",
-          "timberlake finding",
-          "finding britney",
-          "britney spears"
-        ],
-        "sources": [
-          "breaking_news",
-          "google_trends"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "justin timberlake",
-          "Justin Timberlake Says Finding Out Britney Spears Cheated \u2018Stunted\u2019 Him"
+          "Eddie Hearn No Context Compilation",
+          "Eddie Hearn\u2019s Funniest Moments\ud83d\ude02\ud83d\ude02\ud83d\ude02",
+          "Eddie Hearn Doesn't Realise He's On Live TV"
         ],
         "is_breaking_drop": false
       },
@@ -1220,10 +1096,10 @@
           "cenat ishowspeed",
           "kai",
           "cenat",
-          "peace lapis",
-          "lapis ishowspeed",
-          "ishowspeed kai",
-          "cenat recreate"
+          "ishowspeed crashes",
+          "crashes kai",
+          "cenat while",
+          "peace lapis"
         ],
         "sources": [
           "youtube_viral"
@@ -1232,8 +1108,62 @@
         "heat_score": 100.0,
         "sample_headlines": [
           "KAI CENAT vs ISHOWSPEED",
-          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02"
+          "IShowSpeed Crashes Out on Kai Cenat While Playing Rocket League \ud83d\ude02\ud83d\udc80\ud83d\udd25",
+          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Vitality One",
+        "keywords": [
+          "vitality one",
+          "pgl",
+          "team vitality",
+          "one pgl"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "PGL (43,894 live): Team Vitality vs. The One - PGL Major Singapore 2026 - Playoffs - Quarter-Final "
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "One Pgl",
+        "keywords": [
+          "one pgl",
+          "pgl",
+          "team vitality",
+          "vitality one"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "PGL (43,894 live): Team Vitality vs. The One - PGL Major Singapore 2026 - Playoffs - Quarter-Final "
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Watching Every",
+        "keywords": [
+          "watching every",
+          "kaicenat",
+          "every marvel",
+          "marvel movie"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "KaiCenat (32,480 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: Black Panther: Wakanda Forever (2022)\ud83c\udf7f"
         ],
         "is_breaking_drop": false
       }
@@ -1244,56 +1174,12 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:BadHelpfulThymeKlappa-eEK5zh_gipfyNNOG",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "132465",
-        "source_url": "https://www.twitch.tv/xqc/clip/BadHelpfulThymeKlappa-eEK5zh_gipfyNNOG",
-        "hype_score": 14786.2,
-        "peak_mps": 14.0,
-        "unique_chatters": 190,
-        "hype_ratio": 0.41,
-        "sample_messages": [
-          "dead from heart attack o7",
-          "Bro just ended his career... \ud83d\ude2c",
-          "WTF did Xbox do omE",
-          "NOT HIS PLATFORM LOL @xQc",
-          "BAND",
-          "GOATED",
-          "GIGACHAD",
-          "lmao"
-        ],
-        "view_count": 32484,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 12.0,
-        "category_name": "The Game Awards",
-        "niche": "event",
-        "views_per_hour": 10886.4,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: thegameawards (43,835 live): The Game Awards 2026 (Official Lives",
-          "EVENT:Live Stream Surge: xQc (25,579 live): \ud83d\udcf8LIVE\ud83d\udcf8ALERT\ud83d\udcf8THE GAME AWARDS\ud83d\udcf8ARE HERE\ud83d\udcf8IMPORTANT",
-          "EVENT:Live Stream Surge: Maximilian_DOOD (13,338 live): THE GAME AWARDS 2026 LIVE! GET IN ",
-          "Awards"
-        ],
-        "is_breaking_event": true,
-        "index": 1,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.16,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_BadHelpfulThymeKlappa-eEK5zh_gi_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_BadHelpfulThymeKlappa-eEK5zh_gi_short_raw_grid.jpg",
-        "rendered": true
-      },
-      {
         "source_key": "clip:CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
         "source_type": "clip",
         "broadcaster": "KaiCenat",
         "title": "THUMB 2",
         "source_url": "https://www.twitch.tv/kaicenat/clip/CarelessCogentSpaghettiArsonNoSexy-xUvE6asb92NnAyn_",
-        "hype_score": 7131.85,
+        "hype_score": 7534.91,
         "peak_mps": 14.0,
         "unique_chatters": 144,
         "hype_ratio": 0.65,
@@ -1307,15 +1193,59 @@
           "Www",
           "FKN WWWW"
         ],
-        "view_count": 1915,
+        "view_count": 2936,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Movie Night",
         "niche": "gaming",
-        "views_per_hour": 276.3,
+        "views_per_hour": 263.3,
         "matched_trends": [
-          "EVENT:Live Stream Surge: KaiCenat (98,118 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: A",
+          "EVENT:Live Stream Surge: KaiCenat (32,480 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: B",
+          "Kai Cenat",
+          "Watching Every",
+          "Every Marvel"
+        ],
+        "is_breaking_event": true,
+        "index": 1,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "THUMB",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+        "hype_score": 3732.63,
+        "peak_mps": 7.6,
+        "unique_chatters": 111,
+        "hype_ratio": 0.44,
+        "sample_messages": [
+          "WWWWWW",
+          "w",
+          "WW",
+          "W CT",
+          "!!!!",
+          "WWWWWWW",
+          "IS THAT MAGNETIC BRO CMON THIS IS GOOD",
+          "WWWWW"
+        ],
+        "view_count": 6676,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 10.0,
+        "category_name": "Movie Night",
+        "niche": "gaming",
+        "views_per_hour": 596.9,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: KaiCenat (32,480 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: B",
           "Kai Cenat",
           "Watching Every",
           "Every Marvel"
@@ -1327,83 +1257,36 @@
         "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_RichVenomousTaroBCouch-Qgg_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_RichVenomousTaroBCouch-Qgg_short_raw_grid.jpg",
+        "rendered": true
       },
       {
-        "source_key": "clip:BlitheLazyAirGuitarCoolCat-UrgfBD8QC9KCelvL",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "nerd out",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BlitheLazyAirGuitarCoolCat-UrgfBD8QC9KCelvL",
-        "hype_score": 6406.6,
-        "peak_mps": 15.0,
-        "unique_chatters": 234,
-        "hype_ratio": 0.47,
-        "sample_messages": [
-          "Howww????????",
-          "BRUHHHHH",
-          "LMAO",
-          "HOLY NERDDDD",
-          "HELLO",
-          "???",
-          "jesus bro",
-          "NERD!!!!!!"
-        ],
-        "view_count": 5056,
+        "source_key": "yt:JZI8UWC56KE",
+        "source_type": "youtube_clip",
+        "broadcaster": "Team Vitality",
+        "title": "BACK TO BACK TO BACK \ud83c\udfc6 | Team Vitality Rocket League",
+        "source_url": "https://www.youtube.com/watch?v=JZI8UWC56KE",
+        "hype_score": 367.94,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 10111,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 14.0,
-        "category_name": "Games + Demos",
-        "niche": "gaming",
-        "views_per_hour": 131.6,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Real Life / YouTube Viral",
+        "niche": "irl",
+        "views_per_hour": 0.0,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
+          "EVENT:Live Stream Surge: PGL (43,894 live): Team Vitality vs. The One - PGL Major Singapor",
+          "Team Vitality",
+          "Vitality One",
+          "One Pgl"
         ],
         "is_breaking_event": true,
         "index": 3,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:RockyAffluentPizzaPrimeMe-tCsOX2jsAT3x-82Q",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "\ud83d\udd25\ud83c\udfb6W VOCALS\ud83c\udfb6\ud83d\udd25",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/RockyAffluentPizzaPrimeMe-tCsOX2jsAT3x-82Q",
-        "hype_score": 4889.89,
-        "peak_mps": 12.8,
-        "unique_chatters": 221,
-        "hype_ratio": 0.4,
-        "sample_messages": [
-          "caseohDailydoodlestwerk caseohDailydoodlestwerk caseohDailydoodlestwerk caseohDailydoodlestwerk WWWW",
-          "W vocals",
-          "W",
-          "W VOCALS",
-          "WWWWWWWWWWWWW",
-          "W VOCALSSS",
-          "W vocals",
-          "W BEATTT"
-        ],
-        "view_count": 3274,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 21.0,
-        "category_name": "Games + Demos",
-        "niche": "gaming",
-        "views_per_hour": 142.3,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
-        "index": 4,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1419,7 +1302,7 @@
         "broadcaster": "xQc",
         "title": "xqc rakai",
         "source_url": "https://www.twitch.tv/xqc/clip/SuccessfulFunReubenHassaanChop-lRmspw7Jf0Valhqu",
-        "hype_score": 4300.45,
+        "hype_score": 2826.86,
         "peak_mps": 13.0,
         "unique_chatters": 180,
         "hype_ratio": 0.22,
@@ -1433,18 +1316,56 @@
           "SO TRUE",
           "@xQc IF DAN WASNT CEO THIS EMOTE WOULDNT EXIST TwitchConHYPE"
         ],
-        "view_count": 4267,
+        "view_count": 4462,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 12.3,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 148.2,
+        "views_per_hour": 135.2,
         "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (25,579 live): \ud83d\udcf8LIVE\ud83d\udcf8ALERT\ud83d\udcf8THE GAME AWARDS\ud83d\udcf8ARE HERE\ud83d\udcf8IMPORTANT",
           "Kai Cenat"
         ],
-        "is_breaking_event": true,
+        "is_breaking_event": false,
+        "index": 4,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.08,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:BlitheLazyAirGuitarCoolCat-UrgfBD8QC9KCelvL",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "nerd out",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/BlitheLazyAirGuitarCoolCat-UrgfBD8QC9KCelvL",
+        "hype_score": 2468.5,
+        "peak_mps": 15.0,
+        "unique_chatters": 234,
+        "hype_ratio": 0.47,
+        "sample_messages": [
+          "Howww????????",
+          "BRUHHHHH",
+          "LMAO",
+          "HOLY NERDDDD",
+          "HELLO",
+          "???",
+          "jesus bro",
+          "NERD!!!!!!"
+        ],
+        "view_count": 5134,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 14.0,
+        "category_name": "Games + Demos",
+        "niche": "gaming",
+        "views_per_hour": 120.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 5,
         "mood": "neutral_hype",
         "is_funny": false,
@@ -1456,55 +1377,14 @@
         "rendered": false
       },
       {
-        "source_key": "clip:TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "knew it",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
-        "hype_score": 4142.3,
-        "peak_mps": 11.2,
-        "unique_chatters": 191,
-        "hype_ratio": 0.39,
-        "sample_messages": [
-          "jumped so hard i almost broke a tooth omg",
-          "THATS NOT IT",
-          "LMAOOOO",
-          "LOLLLLL",
-          "MY HEART",
-          "LITERALLY GASPED",
-          "that did nothing to me lmfaoooo",
-          "omg my neck hurtd"
-        ],
-        "view_count": 3328,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 23.0,
-        "category_name": "Silent Still III",
-        "niche": "gaming",
-        "views_per_hour": 229.8,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
-        "index": 6,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.16,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:ComfortableHyperHareArgieB8-T70b81Rue6lDaEK9",
         "source_type": "clip",
         "broadcaster": "caseoh_",
         "title": "gotta yield",
         "source_url": "https://www.twitch.tv/caseoh_/clip/ComfortableHyperHareArgieB8-T70b81Rue6lDaEK9",
-        "hype_score": 4073.46,
-        "peak_mps": 10.6,
-        "unique_chatters": 86,
+        "hype_score": 2068.75,
+        "peak_mps": 13.2,
+        "unique_chatters": 112,
         "hype_ratio": 0.61,
         "sample_messages": [
           "W SONG",
@@ -1516,18 +1396,16 @@
           "ANOTHER GOOD SONG",
           "MY SONGGGG"
         ],
-        "view_count": 5245,
+        "view_count": 5322,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 6.0,
+        "clip_trim_start_sec": 8.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 83.7,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
-        "index": 7,
+        "views_per_hour": 79.6,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 6,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1538,39 +1416,73 @@
         "rendered": false
       },
       {
-        "source_key": "clip:RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
+        "source_key": "clip:SecretiveAbstemiousDurianMingLee-gEY0-SvEFDhaIHWV",
         "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "THUMB",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/RichVenomousTaroBCouch-QggMHMJqbO1bVWvV",
-        "hype_score": 3574.97,
-        "peak_mps": 7.6,
-        "unique_chatters": 111,
-        "hype_ratio": 0.44,
+        "broadcaster": "xQc",
+        "title": "TIMING",
+        "source_url": "https://www.twitch.tv/xqc/clip/SecretiveAbstemiousDurianMingLee-gEY0-SvEFDhaIHWV",
+        "hype_score": 1848.01,
+        "peak_mps": 15.2,
+        "unique_chatters": 157,
+        "hype_ratio": 0.51,
         "sample_messages": [
-          "WWWWWW",
-          "w",
-          "WW",
-          "W CT",
-          "!!!!",
-          "WWWWWWW",
-          "IS THAT MAGNETIC BRO CMON THIS IS GOOD",
-          "WWWWW"
+          "OMG IM GETTING IT",
+          "PRE WATCHED LO",
+          "LMAO",
+          "lul",
+          "Cinema holy",
+          "LOL LOL",
+          "LOL  CLIP IT",
+          "xqcK BOUGHT 10 COPIES"
         ],
-        "view_count": 4602,
+        "view_count": 754,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 10.0,
-        "category_name": "Movie Night",
-        "niche": "gaming",
-        "views_per_hour": 660.7,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: KaiCenat (98,118 live): \ud83c\udf7fWATCHING EVERY MARVEL MOVIE ON STREAM: A",
-          "Kai Cenat",
-          "Watching Every",
-          "Every Marvel"
+        "clip_trim_start_sec": 8.7,
+        "category_name": "The Game Awards",
+        "niche": "event",
+        "views_per_hour": 102.2,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 7,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.12,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.12); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:SoftHedonisticVelociraptorFloof-0zi9y1OeeKVdAyRl",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "react andy",
+        "source_url": "https://www.twitch.tv/xqc/clip/SoftHedonisticVelociraptorFloof-0zi9y1OeeKVdAyRl",
+        "hype_score": 1841.69,
+        "peak_mps": 14.4,
+        "unique_chatters": 74,
+        "hype_ratio": 0.48,
+        "sample_messages": [
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW",
+          "WW"
         ],
-        "is_breaking_event": true,
+        "view_count": 4186,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 69.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 8,
         "mood": "neutral_hype",
         "is_funny": false,
@@ -1587,9 +1499,9 @@
         "broadcaster": "xQc",
         "title": "hasan selfglazing",
         "source_url": "https://www.twitch.tv/xqc/clip/AgileThirstyShallotPJSalt-wqoQOqslj1zeNEgQ",
-        "hype_score": 3180.91,
-        "peak_mps": 11.0,
-        "unique_chatters": 55,
+        "hype_score": 1771.91,
+        "peak_mps": 13.0,
+        "unique_chatters": 136,
         "hype_ratio": 0.25,
         "sample_messages": [
           "YOU LO YOU LO YOU LO",
@@ -1601,17 +1513,15 @@
           "YOU LO YOU LO YOU LO",
           "PogChamp PogChamp PogChamp"
         ],
-        "view_count": 9995,
+        "view_count": 10243,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
+        "clip_trim_start_sec": 6.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 116.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (25,579 live): \ud83d\udcf8LIVE\ud83d\udcf8ALERT\ud83d\udcf8THE GAME AWARDS\ud83d\udcf8ARE HERE\ud83d\udcf8IMPORTANT"
-        ],
-        "is_breaking_event": true,
+        "views_per_hour": 113.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 9,
         "mood": "neutral_hype",
         "is_funny": false,
@@ -1623,42 +1533,157 @@
         "rendered": false
       },
       {
-        "source_key": "clip:BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
+        "source_key": "clip:LitigiousImpartialZucchiniTTours-RQJyODCCRDgHm9I5",
         "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "Dont Go To Bed Ill make a cup of coffee for yo head",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
-        "hype_score": 2786.28,
-        "peak_mps": 7.2,
-        "unique_chatters": 70,
-        "hype_ratio": 0.4,
+        "broadcaster": "Lacy",
+        "title": "a",
+        "source_url": "https://www.twitch.tv/lacy/clip/LitigiousImpartialZucchiniTTours-RQJyODCCRDgHm9I5",
+        "hype_score": 1553.16,
+        "peak_mps": 11.4,
+        "unique_chatters": 80,
+        "hype_ratio": 0.37,
         "sample_messages": [
-          "BRO STILL SINGING THAT SONG",
-          "YESSSS",
-          "PILLS",
-          "LUL",
-          "MAKE A CUP OF COFFEE FOR YO HEAD",
-          "W STUFFED ANIMAL",
-          "FO YO HEA",
-          "FO YO HEA"
+          "LMFAO",
+          "YUGI BLACKBALLED BRO",
+          "WBU WOOOO?",
+          "YO JD FUCK YOU",
+          "???",
+          "jason",
+          "You\u2019re actually the goat",
+          "rt what about kyne ? fly high"
         ],
-        "view_count": 5766,
+        "view_count": 12445,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Games + Demos",
-        "niche": "gaming",
-        "views_per_hour": 254.2,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
+        "clip_trim_start_sec": 9.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 82.8,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 10,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.08,
+        "comedy_score": 0.03,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.03); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "knew it",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
+        "hype_score": 1498.63,
+        "peak_mps": 10.8,
+        "unique_chatters": 157,
+        "hype_ratio": 0.37,
+        "sample_messages": [
+          "jumped so hard i almost broke a tooth omg",
+          "THATS NOT IT",
+          "LMAOOOO",
+          "LOLLLLL",
+          "MY HEART",
+          "LITERALLY GASPED",
+          "that did nothing to me lmfaoooo",
+          "omg my neck hurtd"
+        ],
+        "view_count": 4171,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Silent Still III",
+        "niche": "gaming",
+        "views_per_hour": 223.0,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 11,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.16,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:SincereAdorableOysterLitFam-LixJQt3MqLuaCMjD",
+        "source_type": "clip",
+        "broadcaster": "jasontheween",
+        "title": "Creepy doll opens eyes",
+        "source_url": "https://www.twitch.tv/jasontheween/clip/SincereAdorableOysterLitFam-LixJQt3MqLuaCMjD",
+        "hype_score": 1407.71,
+        "peak_mps": 12.2,
+        "unique_chatters": 142,
+        "hype_ratio": 0.4,
+        "sample_messages": [
+          "ONG I JUMPED TOO",
+          "nahh that fucked me up LMFAO",
+          "BROOO",
+          "BURN ITTTT",
+          "I SAW THAT",
+          "LMAO",
+          "THAT DEADASS WAS SCARY",
+          "OH HELLLL NAHHHHHH"
+        ],
+        "view_count": 1011,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 105.5,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 12,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.16,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "pfft",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
+        "hype_score": 1170.68,
+        "peak_mps": 9.4,
+        "unique_chatters": 78,
+        "hype_ratio": 0.43,
+        "sample_messages": [
+          "WHAT THE FUUUUCKKKK",
+          "LOLLLLL",
+          "LMAOOOOOOOOO",
+          "WW print",
+          "Lmao",
+          "LOOOOL",
+          "lmao",
+          "SO BLATANT WTF"
+        ],
+        "view_count": 4043,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Rainbow Six Siege",
+        "niche": "gaming",
+        "views_per_hour": 71.1,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 13,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.25,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.25); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1669,7 +1694,7 @@
         "broadcaster": "caseoh_",
         "title": "\ud83c\udf85\ud83c\udf84W Christmas Caseoh Vocals\ud83c\udfa4\ud83d\ude02",
         "source_url": "https://www.twitch.tv/caseoh_/clip/TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
-        "hype_score": 2685.17,
+        "hype_score": 1033.96,
         "peak_mps": 8.6,
         "unique_chatters": 100,
         "hype_ratio": 0.2,
@@ -1683,18 +1708,16 @@
           "YOOOOOOO",
           "SLEEP IN HEAVENLY PEACEEEE"
         ],
-        "view_count": 8390,
+        "view_count": 8479,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Games + Demos",
         "niche": "gaming",
-        "views_per_hour": 179.9,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
-        "index": 11,
+        "views_per_hour": 166.7,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 14,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.34,
@@ -1710,7 +1733,7 @@
         "broadcaster": "Emiru",
         "title": "oh my lord",
         "source_url": "https://www.twitch.tv/emiru/clip/ElegantChillyWaffleStinkyCheese-rvHVBdxeTJ5CoFhL",
-        "hype_score": 2487.83,
+        "hype_score": 961.54,
         "peak_mps": 7.4,
         "unique_chatters": 111,
         "hype_ratio": 0.25,
@@ -1724,122 +1747,15 @@
           "WW Rivals",
           "WW amano"
         ],
-        "view_count": 9270,
+        "view_count": 9694,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 14.5,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 86.8,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Emiru (11,673 live): THE GAME AWARDS :D \u2728\ud83c\udf3f PLAYING EXODUS DEMO #E"
-        ],
-        "is_breaking_event": true,
-        "index": 12,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:SoftHedonisticVelociraptorFloof-0zi9y1OeeKVdAyRl",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "react andy",
-        "source_url": "https://www.twitch.tv/xqc/clip/SoftHedonisticVelociraptorFloof-0zi9y1OeeKVdAyRl",
-        "hype_score": 2206.56,
-        "peak_mps": 8.0,
-        "unique_chatters": 38,
-        "hype_ratio": 0.45,
-        "sample_messages": [
-          "WW",
-          "WW",
-          "WW",
-          "WW",
-          "WW",
-          "WW",
-          "WW",
-          "WW"
-        ],
-        "view_count": 4108,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 0.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 73.2,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (25,579 live): \ud83d\udcf8LIVE\ud83d\udcf8ALERT\ud83d\udcf8THE GAME AWARDS\ud83d\udcf8ARE HERE\ud83d\udcf8IMPORTANT"
-        ],
-        "is_breaking_event": true,
-        "index": 13,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:SuspiciousGrotesqueMetalDatSheffy-2wAahzHUSqpXUxZQ",
-        "source_type": "clip",
-        "broadcaster": "Emiru",
-        "title": "emiru 2",
-        "source_url": "https://www.twitch.tv/emiru/clip/SuspiciousGrotesqueMetalDatSheffy-2wAahzHUSqpXUxZQ",
-        "hype_score": 1499.32,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5905,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 55.3,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Emiru (11,673 live): THE GAME AWARDS :D \u2728\ud83c\udf3f PLAYING EXODUS DEMO #E"
-        ],
-        "is_breaking_event": true,
-        "index": 14,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "help lol",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/TemperedSullenDiamondPartyTime-VfTWGAU1di7fEfrF",
-        "hype_score": 1470.32,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 4717,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 64.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (56,316 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8MERCH GIVEAWAY !discord to jo"
-        ],
-        "is_breaking_event": true,
+        "views_per_hour": 87.3,
+        "matched_trends": [],
+        "is_breaking_event": false,
         "index": 15,
         "mood": "neutral_hype",
         "is_funny": false,
