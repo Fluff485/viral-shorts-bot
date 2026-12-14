@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-14T10:22:04.229237+00:00",
+  "server_time_utc": "2026-12-14T13:38:07.370717+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 2,
     "recent_uploads": [
+      {
+        "source_key": "clip:EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "KaiCenat: KAI AND SPEED HAVE AURA! #MovieNight #Gaming #Shorts",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+        "hype_score": 5258.39,
+        "peak_mps": 13.6,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7719153164804605970",
+        "instagram_media_id": null,
+        "created_at": "2026-12-14T13:38:03.320050+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_EvilPunchyLardTakeNRG-CJ9Q_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "KAI AND SPEED HAVE AURA!\n\nTwitch chat exploded at 13.6 msgs/sec watching @KaiCenat in Movie Night! Follow for daily viral clips.\n\n#MovieNight #KaiCenat #KaiSpeed #SpeedShow #TwitchClips #Gaming #TwitchMoments #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
         "source_type": "clip",
@@ -541,24 +559,6 @@
         "video_url": null,
         "social_video_url": null,
         "caption_text": "KAI CENAT JOINED MARVEL MOVIE!\n\nChat went crazy at 14.2 msgs/sec watching @KaiCenat! Follow for the biggest viral moments & breaking drops.\n\n#IRL #KaiCenat #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
-      },
-      {
-        "source_key": "clip:ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
-        "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "KaiCenat: KAI CENAT JOINED MARVEL MOVIE! #IRL #Viral #Shorts",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/ModernChillyBoarFeelsBadMan-JMPZdfAJlX_1sWjT",
-        "hype_score": 11462.43,
-        "peak_mps": 13.8,
-        "youtube_video_id": null,
-        "tiktok_publish_id": "v_inbox_file~v2.7716792160259950598",
-        "instagram_media_id": null,
-        "created_at": "2026-12-08T04:56:52.025906+00:00",
-        "youtube_url": null,
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_ModernChillyBoarFeelsBadMa_short_preview.jpg",
-        "video_url": null,
-        "social_video_url": null,
-        "caption_text": "KAI CENAT JOINED MARVEL MOVIE!\n\nChat went crazy at 13.8 msgs/sec watching @KaiCenat! Follow for the biggest viral moments & breaking drops.\n\n#IRL #KaiCenat #KaiSpeed #SpeedShow #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
       }
     ],
     "tiktok_is_sandbox": true
@@ -572,8 +572,14 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
-      "v_inbox_file~v2.7719102684531361800": {
+      "v_inbox_file~v2.7719153164804605970": {
         "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
+      "v_inbox_file~v2.7719102684531361800": {
+        "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
@@ -613,18 +619,23 @@
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7718523631298431028": {
-        "status": "SEND_TO_USER_INBOX",
-        "post_ids": [],
-        "post_url": null,
-        "fail_reason": null
       }
     },
     "pending_inbox_count": 7,
-    "checked_at": "2026-12-14T10:22:04.228406+00:00"
+    "checked_at": "2026-12-14T13:38:07.369882+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 72,
+      "created_at": "2026-12-14T13:37:42.468490+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+      "auto_recovered": false
+    },
     {
       "incident_id": 71,
       "created_at": "2026-12-14T10:21:42.825740+00:00",
@@ -778,17 +789,6 @@
       "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
       "source_key": "clip:RelentlessCalmRaccoonSuperVinlin-TuRbnifPDMP26a2d",
       "auto_recovered": false
-    },
-    {
-      "incident_id": 57,
-      "created_at": "2026-12-12T09:13:38.525683+00:00",
-      "stage": "youtube",
-      "category": "auth_expired",
-      "error_type": "RefreshError",
-      "message": "('invalid_grant: Token has been expired or revoked.', {'error': 'invalid_grant', 'error_description': 'Token has been expired or revoked.'})",
-      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
-      "source_key": "clip:SuccessfulFunReubenHassaanChop-lRmspw7Jf0Valhqu",
-      "auto_recovered": false
     }
   ],
   "quarantined": [
@@ -914,9 +914,9 @@
       {
         "id": "major-sports-combat-events",
         "name": "Major Fight Nights, Knockouts & Championship Finals",
-        "status": "WATCHING",
-        "boost_multiplier": 1.5,
-        "recommended_lookback_hours": 48,
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.4,
+        "recommended_lookback_hours": 12,
         "keywords": [
           "ufc",
           "knockout",
@@ -942,106 +942,10 @@
           "xqc"
         ],
         "niche": "sports",
-        "reason": "Live signals matched watchlist keywords: ['ufc']"
+        "reason": "Live signals matched watchlist keywords: ['world cup', 'esports world cup']"
       }
     ],
     "top_themes": [
-      {
-        "theme": "Rogue Heroes",
-        "keywords": [
-          "rogue heroes",
-          "difference between",
-          "between imperial",
-          "imperial metric",
-          "metric sas",
-          "boss plan",
-          "plan holes",
-          "holes sas"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "The difference between imperial and metric \ud83d\ude2c  SAS Rogue Heroes \u2013 BBC",
-          "When the boss\u2019 plan has holes | SAS Rogue Heroes - BBC",
-          "Rogue Heroes S02 E06 Exclusive Sneak Peek | 'Meeting'"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Wow Forever",
-        "keywords": [
-          "wow forever",
-          "rogue worst",
-          "worst class",
-          "class wow",
-          "crits finally",
-          "finally starting",
-          "starting hurt",
-          "hurt wow"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Is Rogue the Worst Class in WoW Forever, or Secretly the Best? | WoW Forever Moments #113",
-          "Crits Are Finally Starting to HURT in WoW Forever as Rogue",
-          "The Ambush Clip Is Unreal WoW Forever Rogue Deletes Everyone"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Kai Cenat",
-        "keywords": [
-          "kai cenat",
-          "peace lapis",
-          "lapis ishowspeed",
-          "ishowspeed kai",
-          "cenat recreate",
-          "recreate peace",
-          "cenat ishowspeed",
-          "ishowspeed peace"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
-          "Kai Cenat and IShowSpeed that\u2019s La Peace (Original)"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Sas Rogue",
-        "keywords": [
-          "sas rogue",
-          "difference between",
-          "between imperial",
-          "imperial metric",
-          "metric sas",
-          "boss plan",
-          "plan holes",
-          "holes sas"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "The difference between imperial and metric \ud83d\ude2c  SAS Rogue Heroes \u2013 BBC",
-          "When the boss\u2019 plan has holes | SAS Rogue Heroes - BBC",
-          "The Funniest Craic from the Rogue Heroes | SAS Rogue Heroes | Series 2"
-        ],
-        "is_breaking_drop": false
-      },
       {
         "theme": "Ishowspeed Kai",
         "keywords": [
@@ -1063,6 +967,85 @@
           "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
           "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
           "How IShowSpeed & Kai Cenat Pulled 1.6 BILLION Views Without Uploading (Oct 2026) | StreamLore"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Kai Cenat",
+        "keywords": [
+          "kai cenat",
+          "peace lapis",
+          "lapis ishowspeed",
+          "ishowspeed kai",
+          "cenat recreate",
+          "recreate peace",
+          "cenat pulled",
+          "pulled billion"
+        ],
+        "sources": [
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
+          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
+          "How IShowSpeed & Kai Cenat Pulled 1.6 BILLION Views Without Uploading (Oct 2026) | StreamLore"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "God League",
+        "keywords": [
+          "god league",
+          "caedrel",
+          "league god",
+          "god chess"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Caedrel (17,437 live): \ud83d\udd34GOD AT LEAGUE GOD AT CHESS GOD AT POE ITS DECEMBER MONTH OF THE GOD GAMER SALLY"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "God Chess",
+        "keywords": [
+          "god chess",
+          "caedrel",
+          "god league",
+          "league god"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Caedrel (17,437 live): \ud83d\udd34GOD AT LEAGUE GOD AT CHESS GOD AT POE ITS DECEMBER MONTH OF THE GOD GAMER SALLY"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "God Poe",
+        "keywords": [
+          "god poe",
+          "caedrel",
+          "god league",
+          "league god",
+          "god chess"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Caedrel (17,437 live): \ud83d\udd34GOD AT LEAGUE GOD AT CHESS GOD AT POE ITS DECEMBER MONTH OF THE GOD GAMER SALLY"
         ],
         "is_breaking_drop": false
       },
@@ -1127,32 +1110,32 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
+        "source_key": "clip:EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
         "source_type": "clip",
         "broadcaster": "KaiCenat",
-        "title": "kai makes history",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/SquareDependableKittenFunRun-D7EMvypm6Bhye1hN",
-        "hype_score": 5249.46,
-        "peak_mps": 15.6,
-        "unique_chatters": 170,
-        "hype_ratio": 0.51,
+        "title": "Auraaaaa\ud83d\udd25",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
+        "hype_score": 5258.39,
+        "peak_mps": 13.6,
+        "unique_chatters": 178,
+        "hype_ratio": 0.7,
         "sample_messages": [
-          "ABSOLUTE W",
-          "W",
-          "WWWW",
-          "TEMURACK",
-          "SPONSORED BY MARVEL \ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25\ud83d\udd25",
-          "WACK",
-          "Wwwww",
-          "WW WW WW"
+          "AURA",
+          "AURAAAAAAAAAAAA",
+          "AURA",
+          "AURA",
+          "AURA",
+          "Cinema",
+          "WWWWWW",
+          "AURA \u034f"
         ],
-        "view_count": 10520,
+        "view_count": 11713,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
+        "clip_trim_start_sec": 9.0,
         "category_name": "Movie Night",
         "niche": "gaming",
-        "views_per_hour": 98.4,
+        "views_per_hour": 111.3,
         "matched_trends": [
           "Kai Speed",
           "Speed Show",
@@ -1165,52 +1148,9 @@
         "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_SquareDependableKittenFunR_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_SquareDependableKittenFunR_short_raw_grid.jpg",
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_EvilPunchyLardTakeNRG-CJ9Q_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_EvilPunchyLardTakeNRG-CJ9Q_short_raw_grid.jpg",
         "rendered": true
-      },
-      {
-        "source_key": "clip:EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
-        "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "Auraaaaa\ud83d\udd25",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/EvilPunchyLardTakeNRG-CJ9QP8t7t1tFLq2Q",
-        "hype_score": 4918.67,
-        "peak_mps": 13.6,
-        "unique_chatters": 124,
-        "hype_ratio": 0.72,
-        "sample_messages": [
-          "AURA",
-          "AURAAAAAAAAAAAA",
-          "AURA",
-          "AURA",
-          "AURA",
-          "Cinema",
-          "WWWWWW",
-          "AURA \u034f"
-        ],
-        "view_count": 10997,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 9.0,
-        "category_name": "Movie Night",
-        "niche": "gaming",
-        "views_per_hour": 107.9,
-        "matched_trends": [
-          "Kai Speed",
-          "Speed Show",
-          "Show Trailer"
-        ],
-        "is_breaking_event": true,
-        "index": 2,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
       },
       {
         "source_key": "yt:9nnYdKJ_pgs",
@@ -1223,7 +1163,7 @@
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 276125,
+        "view_count": 276131,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
@@ -1231,13 +1171,13 @@
         "niche": "irl",
         "views_per_hour": 0.0,
         "matched_trends": [
-          "Kai Cenat",
           "Ishowspeed Kai",
+          "Kai Cenat",
           "Kai Speed",
           "Speed Show"
         ],
         "is_breaking_event": true,
-        "index": 3,
+        "index": 2,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.18,
@@ -1248,17 +1188,17 @@
         "rendered": false
       },
       {
-        "source_key": "yt:EwXCgGv6zy0",
+        "source_key": "yt:Q83pQ7AuU8Y",
         "source_type": "youtube_clip",
-        "broadcaster": "unbasedsavage",
-        "title": "Kai Cenat and IShowSpeed that\u2019s La Peace (Original)",
-        "source_url": "https://www.youtube.com/watch?v=EwXCgGv6zy0",
-        "hype_score": 257.81,
+        "broadcaster": "Speed gaming Hub",
+        "title": "Speed became IshowDiddy when Kai scared him #ishowspeed #kaicenat #funnmoments",
+        "source_url": "https://www.youtube.com/watch?v=Q83pQ7AuU8Y",
+        "hype_score": 245.68,
         "peak_mps": 0.0,
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 12624,
+        "view_count": 8095,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 0.0,
@@ -1266,13 +1206,12 @@
         "niche": "irl",
         "views_per_hour": 0.0,
         "matched_trends": [
-          "Kai Cenat",
-          "Ishowspeed Kai",
           "Kai Speed",
-          "Speed Show"
+          "Speed Show",
+          "Show Trailer"
         ],
         "is_breaking_event": true,
-        "index": 4,
+        "index": 3,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1283,12 +1222,51 @@
         "rendered": false
       },
       {
+        "source_key": "clip:FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "The Timing Is Crazy\ud83d\ude2d\ud83d\ude2d",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/FamousTemperedShrewDatBoi-skjSmo7xrjtaGnXl",
+        "hype_score": 2721.23,
+        "peak_mps": 15.4,
+        "unique_chatters": 188,
+        "hype_ratio": 0.41,
+        "sample_messages": [
+          "JUKE EM",
+          "LMAOOOOOO",
+          "OH NAHHHH",
+          "Cooked",
+          "OMG",
+          "TIMMY DEAD",
+          "THA WAS ME AT #AM LAST NIGHT",
+          "ABOUT THAT"
+        ],
+        "view_count": 4029,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Not My Dad",
+        "niche": "gaming",
+        "views_per_hour": 588.6,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 4,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.26,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.26); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
         "source_key": "clip:GrossPricklyPhonePanicBasket-SHzCvTvs4WXGNBkL",
         "source_type": "clip",
         "broadcaster": "xQc",
         "title": "how to roll frfr",
         "source_url": "https://www.twitch.tv/xqc/clip/GrossPricklyPhonePanicBasket-SHzCvTvs4WXGNBkL",
-        "hype_score": 2318.25,
+        "hype_score": 2419.97,
         "peak_mps": 14.0,
         "unique_chatters": 173,
         "hype_ratio": 0.46,
@@ -1302,13 +1280,13 @@
           "OOOO",
           "OOOO"
         ],
-        "view_count": 2065,
+        "view_count": 2887,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.6,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 326.8,
+        "views_per_hour": 299.6,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 5,
@@ -1327,10 +1305,10 @@
         "broadcaster": "xQc",
         "title": "hasan selfglazing",
         "source_url": "https://www.twitch.tv/xqc/clip/AgileThirstyShallotPJSalt-wqoQOqslj1zeNEgQ",
-        "hype_score": 1830.44,
+        "hype_score": 1778.09,
         "peak_mps": 13.0,
-        "unique_chatters": 136,
-        "hype_ratio": 0.25,
+        "unique_chatters": 113,
+        "hype_ratio": 0.26,
         "sample_messages": [
           "YOU LO YOU LO YOU LO",
           "HUH what",
@@ -1341,13 +1319,13 @@
           "YOU LO YOU LO YOU LO",
           "PogChamp PogChamp PogChamp"
         ],
-        "view_count": 13897,
+        "view_count": 14042,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 6.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 85.3,
+        "views_per_hour": 84.5,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 6,
@@ -1361,12 +1339,51 @@
         "rendered": false
       },
       {
+        "source_key": "clip:TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "knew it",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
+        "hype_score": 1336.59,
+        "peak_mps": 10.8,
+        "unique_chatters": 91,
+        "hype_ratio": 0.33,
+        "sample_messages": [
+          "jumped so hard i almost broke a tooth omg",
+          "THATS NOT IT",
+          "LMAOOOO",
+          "LOLLLLL",
+          "MY HEART",
+          "LITERALLY GASPED",
+          "that did nothing to me lmfaoooo",
+          "omg my neck hurtd"
+        ],
+        "view_count": 5293,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "Silent Still III",
+        "niche": "gaming",
+        "views_per_hour": 55.9,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 7,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.16,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
         "source_key": "clip:AgitatedDullGrassPeteZarollTie-R3swtgcAMA9M4S1h",
         "source_type": "clip",
         "broadcaster": "Lacy",
         "title": "a",
         "source_url": "https://www.twitch.tv/lacy/clip/AgitatedDullGrassPeteZarollTie-R3swtgcAMA9M4S1h",
-        "hype_score": 1277.72,
+        "hype_score": 1278.78,
         "peak_mps": 9.4,
         "unique_chatters": 90,
         "hype_ratio": 0.53,
@@ -1380,16 +1397,16 @@
           "AYO",
           "IM ACTUALLY BEING DEADASS I WEIGH 140 PURE MUSCLE IT'S NOT GOIN DOWN HOW TOY'D IMAGINE N IM 22"
         ],
-        "view_count": 3663,
+        "view_count": 3688,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 63.9,
+        "views_per_hour": 60.8,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 7,
+        "index": 8,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.1,
@@ -1400,51 +1417,12 @@
         "rendered": false
       },
       {
-        "source_key": "clip:TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "knew it",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/TangibleTubularGarageBudStar-OHa_-Oe3klK9TRst",
-        "hype_score": 1208.9,
-        "peak_mps": 10.8,
-        "unique_chatters": 57,
-        "hype_ratio": 0.34,
-        "sample_messages": [
-          "jumped so hard i almost broke a tooth omg",
-          "THATS NOT IT",
-          "LMAOOOO",
-          "LOLLLLL",
-          "MY HEART",
-          "LITERALLY GASPED",
-          "that did nothing to me lmfaoooo",
-          "omg my neck hurtd"
-        ],
-        "view_count": 5280,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Silent Still III",
-        "niche": "gaming",
-        "views_per_hour": 57.8,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 8,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.16,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:YummyYawningHamFeelsBadMan-U7GWXINQbJyNvqvy",
         "source_type": "clip",
         "broadcaster": "xQc",
         "title": "looks playable forsen",
         "source_url": "https://www.twitch.tv/xqc/clip/YummyYawningHamFeelsBadMan-U7GWXINQbJyNvqvy",
-        "hype_score": 1193.55,
+        "hype_score": 1197.25,
         "peak_mps": 13.0,
         "unique_chatters": 64,
         "hype_ratio": 0.14,
@@ -1458,13 +1436,13 @@
           "PaceMan \"I WILL PREPARE MC TOMORROW\" DAY 6 PaceMan \"I WILL PREPARE MC TOMORROW\" DAY 6 PaceMan \"I WILL PREPARE MC TOMORROW\" DAY 6 PaceMan \"I WILL PREPARE MC TOMORROW\" DAY 6",
           "OMEGALUL looks playable"
         ],
-        "view_count": 3098,
+        "view_count": 3176,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 53.4,
+        "views_per_hour": 51.8,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 9,
@@ -1483,7 +1461,7 @@
         "broadcaster": "caseoh_",
         "title": "\ud83c\udf85\ud83c\udf84W Christmas Caseoh Vocals\ud83c\udfa4\ud83d\ude02",
         "source_url": "https://www.twitch.tv/caseoh_/clip/TsundereBoringSharkLitFam-zAuT17cAO8tbnjGh",
-        "hype_score": 1071.78,
+        "hype_score": 1072.96,
         "peak_mps": 8.6,
         "unique_chatters": 100,
         "hype_ratio": 0.2,
@@ -1497,13 +1475,13 @@
           "YOOOOOOO",
           "SLEEP IN HEAVENLY PEACEEEE"
         ],
-        "view_count": 11804,
+        "view_count": 11927,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Games + Demos",
         "niche": "gaming",
-        "views_per_hour": 95.6,
+        "views_per_hour": 94.1,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 10,
@@ -1517,51 +1495,12 @@
         "rendered": false
       },
       {
-        "source_key": "clip:ComfortableHyperHareArgieB8-T70b81Rue6lDaEK9",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "gotta yield",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/ComfortableHyperHareArgieB8-T70b81Rue6lDaEK9",
-        "hype_score": 1035.76,
-        "peak_mps": 8.8,
-        "unique_chatters": 41,
-        "hype_ratio": 0.5,
-        "sample_messages": [
-          "W SONG",
-          "w case",
-          "BRUHHHH",
-          "W song",
-          "lmao",
-          "E SONG",
-          "ANOTHER GOOD SONG",
-          "MY SONGGGG"
-        ],
-        "view_count": 6293,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 45.1,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 11,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
         "source_type": "clip",
         "broadcaster": "Jynxzi",
         "title": "pfft",
         "source_url": "https://www.twitch.tv/jynxzi/clip/GoodSullenHorseradishBigBrother-1J2KQ2_uQXlOCCFS",
-        "hype_score": 1023.0,
+        "hype_score": 1024.3,
         "peak_mps": 9.4,
         "unique_chatters": 46,
         "hype_ratio": 0.34,
@@ -1575,16 +1514,16 @@
           "lmao",
           "SO BLATANT WTF"
         ],
-        "view_count": 6563,
+        "view_count": 6637,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Rainbow Six Siege",
         "niche": "gaming",
-        "views_per_hour": 50.7,
+        "views_per_hour": 50.0,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 12,
+        "index": 11,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.25,
@@ -1600,7 +1539,7 @@
         "broadcaster": "Jynxzi",
         "title": "ahh almost almost",
         "source_url": "https://www.twitch.tv/jynxzi/clip/SuaveBlazingPandaShazBotstix-fdv-kj_RW9nJLux7",
-        "hype_score": 978.1,
+        "hype_score": 982.17,
         "peak_mps": 9.0,
         "unique_chatters": 102,
         "hype_ratio": 0.13,
@@ -1614,16 +1553,16 @@
           "THANK YOU FOR THE AD",
           "TODAY??"
         ],
-        "view_count": 5688,
+        "view_count": 5896,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Fortnite",
         "niche": "gaming",
-        "views_per_hour": 97.7,
+        "views_per_hour": 95.8,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 13,
+        "index": 12,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.03,
@@ -1639,7 +1578,7 @@
         "broadcaster": "caseoh_",
         "title": "Dont Go To Bed Ill make a cup of coffee for yo head",
         "source_url": "https://www.twitch.tv/caseoh_/clip/BusyCooperativePrariedogTheTarFu-ceuhBXyd6byX_v3X",
-        "hype_score": 950.2,
+        "hype_score": 950.68,
         "peak_mps": 7.2,
         "unique_chatters": 70,
         "hype_ratio": 0.4,
@@ -1653,16 +1592,16 @@
           "FO YO HEA",
           "FO YO HEA"
         ],
-        "view_count": 10038,
+        "view_count": 10085,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Games + Demos",
         "niche": "gaming",
-        "views_per_hour": 100.9,
+        "views_per_hour": 98.1,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 14,
+        "index": 13,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1673,33 +1612,78 @@
         "rendered": false
       },
       {
-        "source_key": "clip:FaithfulModernPlumageEagleEye-upWABmArXWX4ewZ_",
+        "source_key": "clip:DeadRelatedWrenSSSsss-kKRb_9aPF9rB8lnU",
         "source_type": "clip",
-        "broadcaster": "NickEh30",
-        "title": "hmmmmm",
-        "source_url": "https://www.twitch.tv/nickeh30/clip/FaithfulModernPlumageEagleEye-upWABmArXWX4ewZ_",
-        "hype_score": 806.75,
-        "peak_mps": 1.0,
-        "unique_chatters": 6,
-        "hype_ratio": 0.11,
+        "broadcaster": "Agent00",
+        "title": "You're Johnny Who??",
+        "source_url": "https://www.twitch.tv/agent00/clip/DeadRelatedWrenSSSsss-kKRb_9aPF9rB8lnU",
+        "hype_score": 820.79,
+        "peak_mps": 1.4,
+        "unique_chatters": 14,
+        "hype_ratio": 0.39,
         "sample_messages": [
-          "HAHAHAHAH"
+          "wwwwww",
+          "DBL DOWN CRAZY WORK",
+          "wwwww",
+          "Only in USA????",
+          "wwwww again",
+          "What did I get?",
+          "THE  BOX ITSELF"
         ],
-        "view_count": 28726,
+        "view_count": 5749,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Grand Theft Auto VI",
-        "niche": "gaming",
-        "views_per_hour": 173.2,
+        "clip_trim_start_sec": 13.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 333.4,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 15,
+        "index": 14,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:BlueCrazyVultureDxAbomb-XGw3QnjfImrmSocj",
+        "source_type": "clip",
+        "broadcaster": "IShowSpeed",
+        "title": "IShowSpeed Crashes out on Cole palmer",
+        "source_url": "https://www.twitch.tv/ishowspeed/clip/BlueCrazyVultureDxAbomb-XGw3QnjfImrmSocj",
+        "hype_score": 662.6,
+        "peak_mps": 6.6,
+        "unique_chatters": 30,
+        "hype_ratio": 0.36,
+        "sample_messages": [
+          "HAHAHAHHAHA",
+          "PRIME SPEED",
+          "LMFAO",
+          "LUL LUL LUL LUL LUL LUL LUL LUL krazew1Rave krazew1Rave",
+          "AHHAHAHAHAHAHAAH",
+          "HHHAHAHAAHAAH",
+          "LOOOL",
+          "Lmfao"
+        ],
+        "view_count": 7761,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "EA Sports FC 27",
+        "niche": "gaming",
+        "views_per_hour": 51.9,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 15,
+        "mood": "comedy_slapstick",
+        "is_funny": true,
+        "comedy_score": 0.53,
+        "recommended_meme_sfx": "cartoon_boing",
+        "mood_reason": "Slapstick/crash/ragdoll comedy (comedy_score=0.53) -> cartoon_boing.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
