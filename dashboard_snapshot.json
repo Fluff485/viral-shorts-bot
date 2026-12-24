@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-23T20:40:47.109789+00:00",
+  "server_time_utc": "2026-12-24T00:38:11.305334+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 3,
     "recent_uploads": [
+      {
+        "source_key": "clip:SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
+        "source_type": "clip",
+        "broadcaster": "stableronaldo",
+        "title": "STABLERONALDO ICON CONFIRMED LIVE! #IRL #Viral #Shorts",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
+        "hype_score": 4556.74,
+        "peak_mps": 11.6,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7722662578417272838",
+        "instagram_media_id": null,
+        "created_at": "2026-12-24T00:38:07.130759+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_SplendidSucculentAnac_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "STABLERONALDO ICON CONFIRMED LIVE!\n\nChat went crazy at 11.6 msgs/sec watching @stableronaldo! Follow for the biggest viral moments & breaking drops.\n\n#IRL #stableronaldo #BuildingMassage #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
         "source_type": "clip",
@@ -541,24 +559,6 @@
         "video_url": null,
         "social_video_url": null,
         "caption_text": "JYNXZI LOST HIS MIND AT CHESS!\n\nTwitch chat exploded at 4.0 msgs/sec watching @Jynxzi in Chess! Follow for daily viral clips.\n\n#Chess #Jynxzi #SpeedChess #TwitchClips #Gaming #FunnyMoments #GamingMemes #Trending #Viral #FYP"
-      },
-      {
-        "source_key": "clip:ImportantBovineLaptopFunRun-F4QdblZDBdcjOonE",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "caseoh_: CASEOH DISCOVERS A DOOKIE EXPLOSION #ShiftAtMidnight #Gaming #Shorts",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/ImportantBovineLaptopFunRun-F4QdblZDBdcjOonE",
-        "hype_score": 2178.83,
-        "peak_mps": 13.2,
-        "youtube_video_id": null,
-        "tiktok_publish_id": "v_inbox_file~v2.7720191611120060434",
-        "instagram_media_id": null,
-        "created_at": "2026-12-17T08:48:14.022689+00:00",
-        "youtube_url": null,
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_ImportantBovineLaptopFunRun_short_preview.jpg",
-        "video_url": null,
-        "social_video_url": null,
-        "caption_text": "CASEOH DISCOVERS A DOOKIE EXPLOSION\n\nTwitch chat exploded at 13.2 msgs/sec watching @caseoh_ in Shift at Midnight! Follow for daily viral clips.\n\n#ShiftAtMidnight #caseoh #TwitchClips #Gaming #TwitchMoments #Trending #Viral #FYP"
       }
     ],
     "tiktok_is_sandbox": true
@@ -572,8 +572,14 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
-      "v_inbox_file~v2.7722601793524107316": {
+      "v_inbox_file~v2.7722662578417272838": {
         "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
+      "v_inbox_file~v2.7722601793524107316": {
+        "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
@@ -613,18 +619,23 @@
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7722046834813716487": {
-        "status": "SEND_TO_USER_INBOX",
-        "post_ids": [],
-        "post_url": null,
-        "fail_reason": null
       }
     },
     "pending_inbox_count": 7,
-    "checked_at": "2026-12-23T20:40:47.108953+00:00"
+    "checked_at": "2026-12-24T00:38:11.304499+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 145,
+      "created_at": "2026-12-24T00:37:48.087354+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
+      "auto_recovered": false
+    },
     {
       "incident_id": 144,
       "created_at": "2026-12-23T20:40:26.359508+00:00",
@@ -778,17 +789,6 @@
       "remediation": "Skip tiktok for the remainder of the quota window (e.g. --skip-tiktok) and continue publishing to healthy platforms.",
       "source_key": "clip:ScrumptiousQuaintPrariedogSSSsss-G576vTKwFcGKytvr",
       "auto_recovered": false
-    },
-    {
-      "incident_id": 130,
-      "created_at": "2026-12-22T00:34:02.807090+00:00",
-      "stage": "youtube",
-      "category": "auth_expired",
-      "error_type": "RefreshError",
-      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
-      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
-      "source_key": "clip:ScrumptiousQuaintPrariedogSSSsss-G576vTKwFcGKytvr",
-      "auto_recovered": false
     }
   ],
   "quarantined": [
@@ -916,7 +916,7 @@
   ],
   "candidates_cache": {
     "game": "Trending (IRL, Events & Gaming)",
-    "breaking_drop_mode": false,
+    "breaking_drop_mode": true,
     "active_events": [
       {
         "id": "gta6-drops",
@@ -948,9 +948,9 @@
       {
         "id": "major-sports-combat-events",
         "name": "Major Fight Nights, Knockouts & Championship Finals",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.4,
-        "recommended_lookback_hours": 12,
+        "status": "WATCHING",
+        "boost_multiplier": 1.5,
+        "recommended_lookback_hours": 48,
         "keywords": [
           "ufc",
           "knockout",
@@ -976,45 +976,23 @@
           "xqc"
         ],
         "niche": "sports",
-        "reason": "Live signals matched watchlist keywords: ['ufc', 'world cup', 'esports world cup']"
-      },
-      {
-        "id": "live-surge-hasanabi",
-        "name": "Live Stream Surge: HasanAbi (23,155 live): 2026 BESTS AND WORSTS\ud83d\uddfdUS ISRAEL RELATIONS",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "hasanabi",
-          "bests worsts",
-          "worsts israel",
-          "israel relations",
-          "relations anthropic"
-        ],
-        "categories": [
-          "Just Chatting"
-        ],
-        "creators": [
-          "hasanabi"
-        ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
+        "reason": "Live signals matched watchlist keywords: ['ufc']"
       },
       {
         "id": "live-surge-jynxzi",
-        "name": "Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
+        "name": "Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
         "keywords": [
           "jynxzi",
-          "chess rank",
-          "rank deserve",
-          "deserve xgs",
-          "xgs grand"
+          "jynxzi esports",
+          "esports xgs",
+          "xgs grand",
+          "grand finals"
         ],
         "categories": [
-          "Chess"
+          "Rainbow Six Siege"
         ],
         "creators": [
           "jynxzi"
@@ -1023,23 +1001,67 @@
         "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
-        "id": "live-surge-quin69",
-        "name": "Live Stream Surge: Quin69 (13,489 live): [DROPS]\ud83d\udea8PoE 1.0 LAUNCH\ud83d\udea8HCSSF ACTS 5/6 BLIND",
+        "id": "live-surge-stableronaldo",
+        "name": "Live Stream Surge: stableronaldo (36,724 live): \ud83c\udf84BUILDING MASSAGE CHAIR w/ @YUGI2X \ud83c\udf84",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
         "keywords": [
-          "quin69",
-          "drops poe",
-          "poe launch",
-          "launch hcssf",
-          "hcssf acts"
+          "stableronaldo",
+          "building massage",
+          "massage chair",
+          "chair yugi2x",
+          "yugi2x vibes"
         ],
         "categories": [
-          "Path of Exile 2"
+          "Just Chatting"
         ],
         "creators": [
-          "quin69"
+          "stableronaldo"
+        ],
+        "niche": "irl",
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
+      },
+      {
+        "id": "live-surge-kaicenat",
+        "name": "Live Stream Surge: KaiCenat (31,799 live): \ud83c\udf85\ud83c\udffdTHROWING THE BIGGEST CHRISTMAS PARTY EV",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "kaicenat",
+          "throwing biggest",
+          "biggest christmas",
+          "christmas party",
+          "party ever"
+        ],
+        "categories": [
+          "Just Chatting"
+        ],
+        "creators": [
+          "kaicenat"
+        ],
+        "niche": "irl",
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
+      },
+      {
+        "id": "live-surge-theburntpeanut",
+        "name": "Live Stream Surge: TheBurntPeanut (28,408 live): VEIN STREAMER SERVER | cloakzy, Jay",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "theburntpeanut",
+          "vein streamer",
+          "streamer server",
+          "server cloakzy",
+          "cloakzy jay3"
+        ],
+        "categories": [
+          "VEIN"
+        ],
+        "creators": [
+          "theburntpeanut"
         ],
         "niche": "gaming",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
@@ -1047,42 +1069,40 @@
     ],
     "top_themes": [
       {
-        "theme": "Avengers Doomsday",
+        "theme": "Jynxzi",
         "keywords": [
-          "avengers doomsday",
-          "russo brothers avengers doomsday interview",
-          "russo brothers",
-          "brothers avengers",
-          "doomsday feature",
-          "feature post-credits",
-          "post-credits scene",
-          "doomsday continues"
+          "jynxzi",
+          "jynxzi esports",
+          "esports xgs",
+          "xgs grand",
+          "funniest jynxzi",
+          "jynxzi all",
+          "funniest",
+          "best jynxzi"
         ],
         "sources": [
-          "breaking_news",
-          "google_trends",
+          "twitch_live",
           "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "russo brothers avengers doomsday interview",
-          "\u2018Avengers: Doomsday\u2019 to feature post-credits scene at all screenings after fan frustration - WGN-TV",
-          "\u2018Avengers: Doomsday\u2019 Continues To Conquer Records With $43M+ Tuesday; \u2018Dune 3\u2019 Nears $100M \u2013 Box Office"
+          "Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINALS  \ud83d\udfe1",
+          "funniest Jynxzi clips of all time",
+          "BEST OF JYNXZI 2024! (FUNNIEST MOMENTS)"
         ],
-        "is_breaking_drop": false
+        "is_breaking_drop": true
       },
       {
-        "theme": "Chess",
+        "theme": "League Legends",
         "keywords": [
-          "chess",
-          "chess memes",
-          "memes horsey",
-          "horsey forks",
-          "forks everyone",
-          "chess cheaters",
-          "cheaters get",
-          "get caught"
+          "league legends",
+          "league of legends",
+          "league",
+          "legends",
+          "best jynxzi",
+          "jynxzi league",
+          "legends tournament"
         ],
         "sources": [
           "twitch_category",
@@ -1091,23 +1111,22 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Chess",
-          "Chess Memes #77 | When Horsey Forks Everyone",
-          "When Chess Cheaters Get Caught"
+          "League of Legends",
+          "Best of Jynxzi League of Legends Tournament \ud83d\udd25"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Kai Cenat",
+        "theme": "Funniest",
         "keywords": [
-          "kai cenat",
-          "ishowspeed kai",
-          "cenat recreate",
-          "recreate peace",
-          "peace lapis",
-          "lapis ishowspeed",
-          "cenat reacts",
-          "reacts ishowspeed"
+          "funniest",
+          "funniest jynxzi",
+          "jynxzi all",
+          "jynxzi",
+          "best jynxzi",
+          "jynxzi funniest",
+          "funniest moments",
+          "best"
         ],
         "sources": [
           "youtube_viral"
@@ -1115,57 +1134,9 @@
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
-          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "Kai Cenat reacts to IShowSpeed - Headshot / Gas in The Truck (Full Reaction)"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Avengers",
-        "keywords": [
-          "avengers",
-          "avengers doomsday",
-          "doomsday should",
-          "should open",
-          "open like",
-          "doomsday we've",
-          "we've trust",
-          "trust issues"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Avengers: Doomsday should open like this",
-          "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
-          "Avengers: Doomsday | Official Clip: \u201cThor & Steve\u201d"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Doomsday",
-        "keywords": [
-          "doomsday",
-          "avengers doomsday",
-          "doomsday should",
-          "should open",
-          "open like",
-          "doomsday we've",
-          "we've trust",
-          "trust issues"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Avengers: Doomsday should open like this",
-          "Avengers: Doomsday | Official Clip \"We've Got Trust Issues\"",
-          "Avengers: Doomsday | Official Clip: \u201cThor & Steve\u201d"
+          "funniest Jynxzi clips of all time",
+          "BEST OF JYNXZI 2024! (FUNNIEST MOMENTS)",
+          "Jynxzi\u2019s Funniest R6 Moments Of All Time..."
         ],
         "is_breaking_drop": false
       },
@@ -1194,12 +1165,36 @@
         "is_breaking_drop": false
       },
       {
-        "theme": "Chess Rank",
+        "theme": "Kai Cenat",
         "keywords": [
-          "chess rank",
+          "kai cenat",
+          "ishowspeed kai",
+          "cenat recreate",
+          "recreate peace",
+          "peace lapis",
+          "lapis ishowspeed",
+          "cenat gta",
+          "gta buck"
+        ],
+        "sources": [
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
+          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
+          "IShowSpeed vs Kai Cenat | GTA 6 Buck Me | FK Viral Clips"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Jynxzi Esports",
+        "keywords": [
+          "jynxzi esports",
           "jynxzi",
-          "rank deserve",
-          "deserve xgs"
+          "esports xgs",
+          "xgs grand"
         ],
         "sources": [
           "twitch_live"
@@ -1207,17 +1202,17 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserve -> XGS GRAND FINALS @ 7PM ET \ud83d\udfe1"
+          "Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINALS  \ud83d\udfe1"
         ],
         "is_breaking_drop": true
       },
       {
-        "theme": "Rank Deserve",
+        "theme": "Esports Xgs",
         "keywords": [
-          "rank deserve",
+          "esports xgs",
           "jynxzi",
-          "chess rank",
-          "deserve xgs"
+          "jynxzi esports",
+          "xgs grand"
         ],
         "sources": [
           "twitch_live"
@@ -1225,7 +1220,25 @@
         "niche": "gaming",
         "heat_score": 100.0,
         "sample_headlines": [
-          "Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserve -> XGS GRAND FINALS @ 7PM ET \ud83d\udfe1"
+          "Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINALS  \ud83d\udfe1"
+        ],
+        "is_breaking_drop": true
+      },
+      {
+        "theme": "Xgs Grand",
+        "keywords": [
+          "xgs grand",
+          "jynxzi",
+          "jynxzi esports",
+          "esports xgs"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINALS  \ud83d\udfe1"
         ],
         "is_breaking_drop": true
       }
@@ -1241,7 +1254,7 @@
         "broadcaster": "Jynxzi",
         "title": "thats my what???",
         "source_url": "https://www.twitch.tv/jynxzi/clip/RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
-        "hype_score": 6511.45,
+        "hype_score": 6597.6,
         "peak_mps": 15.0,
         "unique_chatters": 138,
         "hype_ratio": 0.54,
@@ -1255,18 +1268,18 @@
           "PARDON?",
           "PARDON?"
         ],
-        "view_count": 4236,
+        "view_count": 4731,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Rainbow Six Siege",
         "niche": "gaming",
-        "views_per_hour": 93.7,
+        "views_per_hour": 96.2,
         "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess Rank",
-          "Rank Deserve",
-          "Deserve Xgs"
+          "EVENT:Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
+          "Jynxzi",
+          "Funniest",
+          "Jynxzi Esports"
         ],
         "is_breaking_event": true,
         "index": 1,
@@ -1280,393 +1293,48 @@
         "rendered": false
       },
       {
-        "source_key": "clip:ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
+        "source_key": "clip:SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
         "source_type": "clip",
-        "broadcaster": "HasanAbi",
-        "title": "HE TRYNA IGNORE IT",
-        "source_url": "https://www.twitch.tv/hasanabi/clip/ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
-        "hype_score": 3221.55,
-        "peak_mps": 11.8,
-        "unique_chatters": 71,
-        "hype_ratio": 0.38,
+        "broadcaster": "stableronaldo",
+        "title": "STABLERONALDO ICON CONFIRMED",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
+        "hype_score": 4556.74,
+        "peak_mps": 11.6,
+        "unique_chatters": 137,
+        "hype_ratio": 0.33,
         "sample_messages": [
-          "KEKW",
-          "I CAN'T WAIT TO GO SEE WERWULF ON CRIMBUS WOOO",
-          "HAPY",
-          "CAUGHT \u034f",
-          "COME BACCK",
-          "LUL",
-          "KEKL",
-          "KEKW"
+          "DIDN'T SAY NO THO",
+          "ROFL \u034f",
+          "LOLLL",
+          "HAH FUCK NOOOOO",
+          "AHHHH ALMOST ALMOST",
+          "HAHA",
+          "W SHOT LOL",
+          "LMAOOO"
         ],
-        "view_count": 1657,
+        "view_count": 6396,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
+        "clip_trim_start_sec": 2.9,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 64.6,
+        "views_per_hour": 81.2,
         "matched_trends": [
-          "EVENT:Live Stream Surge: HasanAbi (23,155 live): 2026 BESTS AND WORSTS\ud83d\uddfdUS ISRAEL RELATIONS"
+          "EVENT:Live Stream Surge: stableronaldo (36,724 live): \ud83c\udf84BUILDING MASSAGE CHAIR w/ @YUGI2X \ud83c\udf84",
+          "Building Massage",
+          "Massage Chair",
+          "Chair Yugi2X"
         ],
         "is_breaking_event": true,
         "index": 2,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.33,
+        "comedy_score": 0.25,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.33); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "Philippians 4:8",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/CarelessCrackyDelicataKippa-imgAUtAIFRUHRZ_s",
-        "hype_score": 3140.48,
-        "peak_mps": 8.0,
-        "unique_chatters": 128,
-        "hype_ratio": 0.22,
-        "sample_messages": [
-          "Love you bro",
-          "hesRight w junk",
-          "YOU ARE WORSE THAN YESTERDAY",
-          "L ads",
-          "LISTEN TO THE MAN",
-          "COPE COPE COPE",
-          "PREACH",
-          "@ppjma WW aga TAKING ACCOUNTABILITY WW"
-        ],
-        "view_count": 15991,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Rainbow Six Siege",
-        "niche": "gaming",
-        "views_per_hour": 165.4,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess Rank",
-          "Rank Deserve",
-          "Deserve Xgs"
-        ],
-        "is_breaking_event": true,
-        "index": 3,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Jynxzi_clip_CarelessCrackyDelicataKippa-_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Jynxzi_clip_CarelessCrackyDelicataKippa-_short_raw_grid.jpg",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.25); skipping meme SFX.",
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_SplendidSucculentAnac_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_SplendidSucculentAnac_short_raw_grid.jpg",
         "rendered": true
-      },
-      {
-        "source_key": "clip:DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "CANCELLED",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/DarlingEntertainingTaroArsonNoSexy-MXOAFITZ6Mc8ahbK",
-        "hype_score": 1715.71,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 8384,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Chess",
-        "niche": "gaming",
-        "views_per_hour": 50.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess",
-          "Chess Rank",
-          "Rank Deserve"
-        ],
-        "is_breaking_event": true,
-        "index": 4,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "window massacre",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
-        "hype_score": 1696.5,
-        "peak_mps": 5.6,
-        "unique_chatters": 85,
-        "hype_ratio": 0.17,
-        "sample_messages": [
-          "LOVE U DOOD GIMME",
-          "LL BAITER",
-          "Mic farming is crazy",
-          "SEZ UUUUUUU",
-          "TRY NUT PIZZA ROLLS",
-          "Mic farming is crazy y",
-          "LUL",
-          "WHENS PC CLIPS!!!"
-        ],
-        "view_count": 4906,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 6.0,
-        "category_name": "Rainbow Six Siege",
-        "niche": "gaming",
-        "views_per_hour": 70.3,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess Rank",
-          "Rank Deserve",
-          "Deserve Xgs"
-        ],
-        "is_breaking_event": true,
-        "index": 5,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": ".",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
-        "hype_score": 1600.33,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5601,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 46.5,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess Rank",
-          "Rank Deserve",
-          "Deserve Xgs"
-        ],
-        "is_breaking_event": true,
-        "index": 6,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "holy rare one",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
-        "hype_score": 1581.07,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5294,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Chess",
-        "niche": "gaming",
-        "views_per_hour": 45.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess",
-          "Chess Rank",
-          "Rank Deserve"
-        ],
-        "is_breaking_event": true,
-        "index": 7,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
-        "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "jynxzi cooks at chess",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
-        "hype_score": 1416.47,
-        "peak_mps": 1.0,
-        "unique_chatters": 16,
-        "hype_ratio": 0.12,
-        "sample_messages": [
-          "LUL LUL",
-          "PogChamp"
-        ],
-        "view_count": 1866,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 0.0,
-        "category_name": "Chess",
-        "niche": "gaming",
-        "views_per_hour": 80.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: Jynxzi (22,771 live): [723/730] \ud83d\udfe1 CHESS -> YOU vs RANK You Deserv",
-          "Chess",
-          "Chess Rank",
-          "Rank Deserve"
-        ],
-        "is_breaking_event": true,
-        "index": 8,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.15,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.15); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "frogan legal fund",
-        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
-        "hype_score": 2198.11,
-        "peak_mps": 15.6,
-        "unique_chatters": 195,
-        "hype_ratio": 0.24,
-        "sample_messages": [
-          "what are you saying",
-          "LITERALLY SEZ U LOL",
-          "SEZ UUUUUU",
-          "JIGACHAD",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "DRAMA"
-        ],
-        "view_count": 7866,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 22.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 178.5,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 9,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "weird car accident",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
-        "hype_score": 1966.21,
-        "peak_mps": 13.4,
-        "unique_chatters": 133,
-        "hype_ratio": 0.49,
-        "sample_messages": [
-          "Case, I'm going to shower real quick I'll be back",
-          "LLLLL",
-          "OUUU SHI",
-          "What's his name?",
-          "THATS A CLASSIC",
-          "CASE THROW CHEEKS ON MEEEEEEEEEEEE",
-          "T-BONED",
-          "OMG"
-        ],
-        "view_count": 4348,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 105.9,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 10,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.2,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.20); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "cute",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "hype_score": 1580.76,
-        "peak_mps": 11.2,
-        "unique_chatters": 170,
-        "hype_ratio": 0.33,
-        "sample_messages": [
-          "HE IS STALKING YOU",
-          "Can I go make food rq? I\u2019ll leave the stream on",
-          "What???",
-          "CASE CAN I DLEEP OFF STREAM",
-          "Nahhh",
-          "NO GO BACK",
-          "MONSTER PERMIT",
-          "HE VERY CUTE"
-        ],
-        "view_count": 5429,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "The Backrooms: Threshold",
-        "niche": "gaming",
-        "views_per_hour": 182.6,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 11,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
       },
       {
         "source_key": "clip:CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
@@ -1674,7 +1342,7 @@
         "broadcaster": "stableronaldo",
         "title": "This is helping me be creative",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
-        "hype_score": 1511.7,
+        "hype_score": 4320.58,
         "peak_mps": 13.6,
         "unique_chatters": 127,
         "hype_ratio": 0.15,
@@ -1688,16 +1356,21 @@
           "FAKE CREATIVE",
           "get the employee in call bro holy fuck"
         ],
-        "view_count": 4024,
+        "view_count": 4120,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 89.3,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 12,
+        "views_per_hour": 84.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (36,724 live): \ud83c\udf84BUILDING MASSAGE CHAIR w/ @YUGI2X \ud83c\udf84",
+          "Building Massage",
+          "Massage Chair",
+          "Chair Yugi2X"
+        ],
+        "is_breaking_event": true,
+        "index": 3,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1713,7 +1386,7 @@
         "broadcaster": "stableronaldo",
         "title": "WOAHHHHH",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/GiantObliqueGarlicAliens-NIgDfmrvcSK45t7c",
-        "hype_score": 1270.75,
+        "hype_score": 3654.41,
         "peak_mps": 9.2,
         "unique_chatters": 105,
         "hype_ratio": 0.52,
@@ -1727,16 +1400,21 @@
           "did he just hit that??????????",
           "NO WAAAYYY"
         ],
-        "view_count": 3357,
+        "view_count": 3613,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 155.4,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 13,
+        "views_per_hour": 141.3,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (36,724 live): \ud83c\udf84BUILDING MASSAGE CHAIR w/ @YUGI2X \ud83c\udf84",
+          "Building Massage",
+          "Massage Chair",
+          "Chair Yugi2X"
+        ],
+        "is_breaking_event": true,
+        "index": 4,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1747,79 +1425,419 @@
         "rendered": false
       },
       {
-        "source_key": "clip:SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
+        "source_key": "clip:LittleOriginalPicklesDxAbomb-iauiBKr-ESMhlSBH",
         "source_type": "clip",
         "broadcaster": "stableronaldo",
-        "title": "STABLERONALDO ICON CONFIRMED",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/SplendidSucculentAnacondaFUNgineer-3cTyaapquj_B3wCB",
-        "hype_score": 1236.08,
-        "peak_mps": 10.0,
-        "unique_chatters": 86,
-        "hype_ratio": 0.32,
+        "title": "excuse me sir?!?",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/LittleOriginalPicklesDxAbomb-iauiBKr-ESMhlSBH",
+        "hype_score": 2860.28,
+        "peak_mps": 8.0,
+        "unique_chatters": 62,
+        "hype_ratio": 0.42,
         "sample_messages": [
-          "DIDN'T SAY NO THO",
-          "ROFL \u034f",
-          "LOLLL",
-          "HAH FUCK NOOOOO",
-          "AHHHH ALMOST ALMOST",
-          "HAH BITCHED",
-          "LMFAO",
-          "HAHA"
+          "WIHAT THAECUCK",
+          "DROOL",
+          "FREAKY ASS TEAM",
+          "GYATT",
+          "WTF",
+          ")???????",
+          "Lmao",
+          "LLMAOOOOOOOOOO"
         ],
-        "view_count": 6227,
+        "view_count": 7220,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.9,
+        "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 83.3,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 14,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.25,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.25); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-        "source_type": "clip",
-        "broadcaster": "Lacy",
-        "title": "LMFAO LACY X CLIX",
-        "source_url": "https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-        "hype_score": 1136.99,
-        "peak_mps": 9.0,
-        "unique_chatters": 102,
-        "hype_ratio": 0.41,
-        "sample_messages": [
-          "L CLIX",
-          "WW frankie",
-          "OOOO",
-          "WHAT",
-          "What do you need for the PS5 chat",
-          "IVE BEEN WAITING SINCE 3 AM IM AT THE0 FRONT LET ME IN",
-          "OOOO",
-          "OOOO"
+        "views_per_hour": 60.4,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (36,724 live): \ud83c\udf84BUILDING MASSAGE CHAIR w/ @YUGI2X \ud83c\udf84",
+          "Building Massage",
+          "Massage Chair",
+          "Chair Yugi2X"
         ],
-        "view_count": 3148,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 10.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 138.5,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 15,
+        "is_breaking_event": true,
+        "index": 5,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.18,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.18); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
+        "source_type": "clip",
+        "broadcaster": "HasanAbi",
+        "title": "HE TRYNA IGNORE IT",
+        "source_url": "https://www.twitch.tv/hasanabi/clip/ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
+        "hype_score": 1980.16,
+        "peak_mps": 8.0,
+        "unique_chatters": 39,
+        "hype_ratio": 0.44,
+        "sample_messages": [
+          "KEKW",
+          "I CAN'T WAIT TO GO SEE WERWULF ON CRIMBUS WOOO",
+          "HAPY",
+          "CAUGHT \u034f",
+          "COME BACCK",
+          "LUL",
+          "KEKL",
+          "KEKW"
+        ],
+        "view_count": 1749,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 59.1,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: HasanAbi (25,329 live): 2026 BESTS AND WORSTS\ud83d\uddfdUS ISRAEL RELATIONS"
+        ],
+        "is_breaking_event": true,
+        "index": 6,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.33,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.33); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "window massacre",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
+        "hype_score": 1707.15,
+        "peak_mps": 5.6,
+        "unique_chatters": 85,
+        "hype_ratio": 0.17,
+        "sample_messages": [
+          "LOVE U DOOD GIMME",
+          "LL BAITER",
+          "Mic farming is crazy",
+          "SEZ UUUUUUU",
+          "TRY NUT PIZZA ROLLS",
+          "Mic farming is crazy y",
+          "LUL",
+          "WHENS PC CLIPS!!!"
+        ],
+        "view_count": 5175,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 6.0,
+        "category_name": "Rainbow Six Siege",
+        "niche": "gaming",
+        "views_per_hour": 70.2,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
+          "Jynxzi",
+          "Funniest",
+          "Jynxzi Esports"
+        ],
+        "is_breaking_event": true,
+        "index": 7,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.08,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": ".",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
+        "hype_score": 1623.72,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5999,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 48.2,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
+          "Jynxzi",
+          "Funniest",
+          "Jynxzi Esports"
+        ],
+        "is_breaking_event": true,
+        "index": 8,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "holy rare one",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+        "hype_score": 1588.55,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5464,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Chess",
+        "niche": "gaming",
+        "views_per_hour": 45.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
+          "Jynxzi",
+          "Funniest",
+          "Jynxzi Esports"
+        ],
+        "is_breaking_event": true,
+        "index": 9,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "jynxzi cooks at chess",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
+        "hype_score": 1440.24,
+        "peak_mps": 1.0,
+        "unique_chatters": 16,
+        "hype_ratio": 0.12,
+        "sample_messages": [
+          "LUL LUL",
+          "PogChamp"
+        ],
+        "view_count": 2104,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Chess",
+        "niche": "gaming",
+        "views_per_hour": 77.2,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (40,945 live): [723/730] \ud83d\udfe1 JYNXZI ESPORTS \ud83d\udfe1 XGS GRAND FINA",
+          "Jynxzi",
+          "Funniest",
+          "Jynxzi Esports"
+        ],
+        "is_breaking_event": true,
+        "index": 10,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.15,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.15); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "ron mail",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "hype_score": 1428.99,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 4646,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 50.1,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: KaiCenat (31,799 live): \ud83c\udf85\ud83c\udffdTHROWING THE BIGGEST CHRISTMAS PARTY EV"
+        ],
+        "is_breaking_event": true,
+        "index": 11,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "yt:Q83pQ7AuU8Y",
+        "source_type": "youtube_clip",
+        "broadcaster": "Speed gaming Hub",
+        "title": "Speed became IshowDiddy when Kai scared him #ishowspeed #kaicenat #funnmoments",
+        "source_url": "https://www.youtube.com/watch?v=Q83pQ7AuU8Y",
+        "hype_score": 329.43,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 8521,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Real Life / YouTube Viral",
+        "niche": "irl",
+        "views_per_hour": 0.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: KaiCenat (31,799 live): \ud83c\udf85\ud83c\udffdTHROWING THE BIGGEST CHRISTMAS PARTY EV"
+        ],
+        "is_breaking_event": true,
+        "index": 12,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "frogan legal fund",
+        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "hype_score": 2206.18,
+        "peak_mps": 15.6,
+        "unique_chatters": 188,
+        "hype_ratio": 0.25,
+        "sample_messages": [
+          "what are you saying",
+          "LITERALLY SEZ U LOL",
+          "SEZ UUUUUU",
+          "JIGACHAD",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "DRAMA"
+        ],
+        "view_count": 8048,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 22.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 167.6,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 13,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "weird car accident",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/TenuousPlayfulCasetteCeilingCat-mw5ntUYsEjSqr8-8",
+        "hype_score": 1976.66,
+        "peak_mps": 13.4,
+        "unique_chatters": 133,
+        "hype_ratio": 0.49,
+        "sample_messages": [
+          "Case, I'm going to shower real quick I'll be back",
+          "LLLLL",
+          "OUUU SHI",
+          "What's his name?",
+          "THATS A CLASSIC",
+          "CASE THROW CHEEKS ON MEEEEEEEEEEEE",
+          "T-BONED",
+          "OMG"
+        ],
+        "view_count": 4546,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 101.0,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 14,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.2,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.20); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
+        "source_type": "clip",
+        "broadcaster": "caseoh_",
+        "title": "cute",
+        "source_url": "https://www.twitch.tv/caseoh_/clip/BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
+        "hype_score": 1600.85,
+        "peak_mps": 11.2,
+        "unique_chatters": 170,
+        "hype_ratio": 0.33,
+        "sample_messages": [
+          "HE IS STALKING YOU",
+          "Can I go make food rq? I\u2019ll leave the stream on",
+          "What???",
+          "CASE CAN I DLEEP OFF STREAM",
+          "Nahhh",
+          "NO GO BACK",
+          "MONSTER PERMIT",
+          "HE VERY CUTE"
+        ],
+        "view_count": 6056,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "The Backrooms: Threshold",
+        "niche": "gaming",
+        "views_per_hour": 179.7,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 15,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
