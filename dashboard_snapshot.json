@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-25T04:45:25.149947+00:00",
+  "server_time_utc": "2026-12-25T08:48:53.626535+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -622,9 +622,31 @@
       }
     },
     "pending_inbox_count": 8,
-    "checked_at": "2026-12-25T04:45:25.149113+00:00"
+    "checked_at": "2026-12-25T08:48:53.625639+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 156,
+      "created_at": "2026-12-25T08:48:49.519193+00:00",
+      "stage": "tiktok",
+      "category": "quota_exceeded",
+      "error_type": "RuntimeError",
+      "message": "TikTok init failed (400): spam_risk_too_many_pending_share \u2014 TikTok limits accounts to 5 pending Inbox shares per rolling 24h window. Open the TikTok mobile app -> Inbox -> System Notifications to post/clear pending drafts (and ensure local + GitHub Actions aren't double-uploading), or wait for the 24h window to reset.",
+      "remediation": "Skip tiktok for the remainder of the quota window (e.g. --skip-tiktok) and continue publishing to healthy platforms.",
+      "source_key": "clip:BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
+      "auto_recovered": false
+    },
+    {
+      "incident_id": 155,
+      "created_at": "2026-12-25T08:48:48.251101+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
+      "auto_recovered": false
+    },
     {
       "incident_id": 154,
       "created_at": "2026-12-25T04:45:01.850683+00:00",
@@ -767,28 +789,6 @@
       "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
       "source_key": "clip:PowerfulEndearingGuanacoLitty-fumB1J3uzWgpoCBM",
       "auto_recovered": false
-    },
-    {
-      "incident_id": 141,
-      "created_at": "2026-12-23T08:45:59.252898+00:00",
-      "stage": "youtube",
-      "category": "auth_expired",
-      "error_type": "RefreshError",
-      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
-      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
-      "source_key": "clip:AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6",
-      "auto_recovered": false
-    },
-    {
-      "incident_id": 140,
-      "created_at": "2026-12-23T04:42:04.460420+00:00",
-      "stage": "tiktok",
-      "category": "quota_exceeded",
-      "error_type": "RuntimeError",
-      "message": "TikTok init failed (400): spam_risk_too_many_pending_share \u2014 TikTok limits accounts to 5 pending Inbox shares per rolling 24h window. Open the TikTok mobile app -> Inbox -> System Notifications to post/clear pending drafts (and ensure local + GitHub Actions aren't double-uploading), or wait for the 24h window to reset.",
-      "remediation": "Skip tiktok for the remainder of the quota window (e.g. --skip-tiktok) and continue publishing to healthy platforms.",
-      "source_key": "clip:AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6",
-      "auto_recovered": false
     }
   ],
   "quarantined": [
@@ -917,266 +917,8 @@
   "candidates_cache": {
     "game": "Trending (IRL, Events & Gaming)",
     "breaking_drop_mode": false,
-    "active_events": [
-      {
-        "id": "gta6-drops",
-        "name": "GTA 6 Trailers, Leaks & Creator Marathons",
-        "status": "WATCHING",
-        "boost_multiplier": 1.5,
-        "recommended_lookback_hours": 48,
-        "keywords": [
-          "gta 6",
-          "gta vi",
-          "rockstar games",
-          "vice city",
-          "lucia",
-          "jason gta"
-        ],
-        "categories": [
-          "Grand Theft Auto VI"
-        ],
-        "creators": [
-          "kaicenat",
-          "ishowspeed",
-          "xqc",
-          "jynxzi",
-          "caseoh_"
-        ],
-        "niche": "gaming",
-        "reason": "Live signals matched watchlist keywords: ['gta 6']"
-      },
-      {
-        "id": "mega-streamer-irl-collabs",
-        "name": "Mega-Streamer IRL Tours, Subathons & Celebrity Collabs",
-        "status": "WATCHING",
-        "boost_multiplier": 1.5,
-        "recommended_lookback_hours": 48,
-        "keywords": [
-          "world tour",
-          "in real life",
-          "subathon",
-          "mafiathon",
-          "streamer awards",
-          "celebrity",
-          "collab",
-          "mrbeast",
-          "drake",
-          "kevin hart",
-          "lebron"
-        ],
-        "categories": [
-          "Just Chatting",
-          "IRL",
-          "Special Events"
-        ],
-        "creators": [
-          "kaicenat",
-          "ishowspeed",
-          "plaqueboymax",
-          "jasontheween",
-          "stableronaldo",
-          "lacy",
-          "fanum",
-          "agent00",
-          "extraemily"
-        ],
-        "niche": "irl",
-        "reason": "Live signals matched watchlist keywords: ['lebron']"
-      },
-      {
-        "id": "live-surge-theburntpeanut",
-        "name": "Live Stream Surge: TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOO",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "theburntpeanut",
-          "christmas party",
-          "party games",
-          "games special",
-          "special goose"
-        ],
-        "categories": [
-          "Goose Goose Duck"
-        ],
-        "creators": [
-          "theburntpeanut"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-xqc",
-        "name": "Live Stream Surge: xQc (47,853 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "xqc",
-          "drama click",
-          "click vibedev",
-          "vibedev here",
-          "here lock"
-        ],
-        "categories": [
-          "Just Chatting"
-        ],
-        "creators": [
-          "xqc"
-        ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      }
-    ],
+    "active_events": [],
     "top_themes": [
-      {
-        "theme": "Goose Goose",
-        "keywords": [
-          "goose goose",
-          "goose goose duck",
-          "goose duck",
-          "goose",
-          "theburntpeanut",
-          "christmas party",
-          "party games",
-          "games special"
-        ],
-        "sources": [
-          "twitch_category",
-          "twitch_live",
-          "youtube_viral"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Goose Goose Duck",
-          "TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | HO HO HO M",
-          "I'M BEING TARGETED! | Goose Goose Duck"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Christmas Party",
-        "keywords": [
-          "christmas party",
-          "theburntpeanut",
-          "party games",
-          "games special",
-          "inside kardashians",
-          "kardashians christmas",
-          "party luxury",
-          "easy low"
-        ],
-        "sources": [
-          "twitch_live",
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | HO HO HO M",
-          "Inside the Kardashians\u2019 Christmas Party 2025  Luxury, Drama & Viral Moments Everyone\u2019s Talking About",
-          "5 Easy LOW PREP Christmas Party Games"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Goose Duck",
-        "keywords": [
-          "goose duck",
-          "goose goose duck",
-          "goose goose",
-          "goose",
-          "i'm being",
-          "being targeted",
-          "targeted goose",
-          "it's always"
-        ],
-        "sources": [
-          "twitch_category",
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Goose Goose Duck",
-          "I'M BEING TARGETED! | Goose Goose Duck",
-          "IT'S ALWAYS HIM   Goose Goose Duck"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Party Games",
-        "keywords": [
-          "party games",
-          "theburntpeanut",
-          "christmas party",
-          "games special",
-          "easy low",
-          "low prep",
-          "prep christmas"
-        ],
-        "sources": [
-          "twitch_live",
-          "youtube_viral"
-        ],
-        "niche": "gaming",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | HO HO HO M",
-          "5 Easy LOW PREP Christmas Party Games"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Goose",
-        "keywords": [
-          "goose",
-          "goose goose duck",
-          "goose goose",
-          "goose duck",
-          "goose decides",
-          "decides fight",
-          "fight back",
-          "back funny"
-        ],
-        "sources": [
-          "twitch_category",
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "Goose Goose Duck",
-          "When the goose decides to fight back! \ud83e\udebf | Funny Animals | #shorts |",
-          "Goose introductions. Baby geese meet their parents for the first time."
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Ishowspeed Kai",
-        "keywords": [
-          "ishowspeed kai",
-          "kai cenat",
-          "cenat recreate",
-          "recreate peace",
-          "peace lapis",
-          "lapis ishowspeed",
-          "cenat crazy",
-          "crazy winning"
-        ],
-        "sources": [
-          "youtube_viral"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
-          "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "IShowSpeed & Kai Cenat Go CRAZY After Winning Fortnite Finale! \ud83c\udfae\ud83d\udd25\ud83d\ude02"
-        ],
-        "is_breaking_drop": false
-      },
       {
         "theme": "Kai Cenat",
         "keywords": [
@@ -1186,8 +928,8 @@
           "recreate peace",
           "peace lapis",
           "lapis ishowspeed",
-          "cenat crazy",
-          "crazy winning"
+          "cenat reacts",
+          "reacts ishowspeed"
         ],
         "sources": [
           "youtube_viral"
@@ -1197,27 +939,136 @@
         "sample_headlines": [
           "iShowSpeed & Kai Cenat Recreate The \u201cLa Peace\u201d Meme \ud83d\ude2d\ud83d\ude02",
           "LA Peace (LAPIS) IShowSpeed and Kai Cenat Original Clip - 4K Clip",
-          "IShowSpeed & Kai Cenat Go CRAZY After Winning Fortnite Finale! \ud83c\udfae\ud83d\udd25\ud83d\ude02"
+          "Kai Cenat Reacts To Clips That Made iShowSpeed Famous!"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Games Special",
+        "theme": "Chillin Journey",
         "keywords": [
-          "games special",
-          "theburntpeanut",
-          "christmas party",
-          "party games"
+          "chillin journey",
+          "summit1g",
+          "journey off",
+          "off starforge"
         ],
         "sources": [
           "twitch_live"
         ],
-        "niche": "gaming",
+        "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOOSE GOOSE DUCK | Peanut & Friends | HO HO HO M"
+          "summit1g (15,267 live): chillin - !journey for %10 off - !starforge @StarforgeSystems"
         ],
         "is_breaking_drop": false
+      },
+      {
+        "theme": "Journey Off",
+        "keywords": [
+          "journey off",
+          "summit1g",
+          "chillin journey",
+          "off starforge"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "summit1g (15,267 live): chillin - !journey for %10 off - !starforge @StarforgeSystems"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Off Starforge",
+        "keywords": [
+          "off starforge",
+          "summit1g",
+          "chillin journey",
+          "journey off"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "summit1g (15,267 live): chillin - !journey for %10 off - !starforge @StarforgeSystems"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Starforge Starforgesystems",
+        "keywords": [
+          "starforge starforgesystems",
+          "summit1g",
+          "chillin journey",
+          "journey off",
+          "off starforge"
+        ],
+        "sources": [
+          "twitch_live"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "summit1g (15,267 live): chillin - !journey for %10 off - !starforge @StarforgeSystems"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Kai Speed",
+        "keywords": [
+          "kai speed",
+          "speed show",
+          "show trailer",
+          "kai"
+        ],
+        "sources": [
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "The Kai N' Speed Show | Official Trailer"
+        ],
+        "is_breaking_drop": true
+      },
+      {
+        "theme": "Speed Show",
+        "keywords": [
+          "speed show",
+          "kai speed",
+          "show trailer",
+          "kai"
+        ],
+        "sources": [
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "The Kai N' Speed Show | Official Trailer"
+        ],
+        "is_breaking_drop": true
+      },
+      {
+        "theme": "Show Trailer",
+        "keywords": [
+          "show trailer",
+          "kai speed",
+          "speed show",
+          "kai"
+        ],
+        "sources": [
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "The Kai N' Speed Show | Official Trailer"
+        ],
+        "is_breaking_drop": true
       }
     ],
     "youtube_uploads_today_pt": 0,
@@ -1226,37 +1077,27 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "source_key": "clip:SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
         "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "frogan legal fund",
-        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
-        "hype_score": 6358.67,
-        "peak_mps": 15.6,
-        "unique_chatters": 195,
-        "hype_ratio": 0.24,
-        "sample_messages": [
-          "what are you saying",
-          "LITERALLY SEZ U LOL",
-          "SEZ UUUUUU",
-          "JIGACHAD",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "DRAMA"
-        ],
-        "view_count": 9000,
+        "broadcaster": "KaiCenat",
+        "title": "ron mail",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "hype_score": 1079.89,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5392,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 22.0,
+        "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 118.2,
+        "views_per_hour": 43.2,
         "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (47,853 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
-          "Drama Click",
-          "Click Vibedev",
-          "Vibedev Here"
+          "Kai Speed",
+          "Speed Show",
+          "Show Trailer"
         ],
         "is_breaking_event": true,
         "index": 1,
@@ -1270,96 +1111,17 @@
         "rendered": false
       },
       {
-        "source_key": "clip:InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "xqc gets what he ask for",
-        "source_url": "https://www.twitch.tv/xqc/clip/InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
-        "hype_score": 4842.7,
-        "peak_mps": 13.6,
-        "unique_chatters": 113,
-        "hype_ratio": 0.21,
-        "sample_messages": [
-          "omg",
-          "WHAHA",
-          "THATS CUTE AF HOLY SHIT",
-          "CINEMA",
-          "LMAOO",
-          "NICE LUL",
-          "NICE ONE OMEGALUL",
-          "THEY HAVE ARMS HAHA"
-        ],
-        "view_count": 8812,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 70.5,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (47,853 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
-          "Drama Click",
-          "Click Vibedev",
-          "Vibedev Here"
-        ],
-        "is_breaking_event": true,
-        "index": 2,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.28,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.28); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_InventiveTrustworthyNigiriStink_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_InventiveTrustworthyNigiriStink_short_raw_grid.jpg",
-        "rendered": true
-      },
-      {
-        "source_key": "clip:VictoriousAbnegateLampBIRB-brhVSp0HjRLRdkQW",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "Xqc wants affirmation from AI",
-        "source_url": "https://www.twitch.tv/xqc/clip/VictoriousAbnegateLampBIRB-brhVSp0HjRLRdkQW",
-        "hype_score": 1560.45,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5106,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 42.1,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (47,853 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
-          "Drama Click",
-          "Click Vibedev",
-          "Vibedev Here"
-        ],
-        "is_breaking_event": true,
-        "index": 3,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "yt:dBkNUGjhZxU",
+        "source_key": "yt:Q83pQ7AuU8Y",
         "source_type": "youtube_clip",
-        "broadcaster": "Guardian News",
-        "title": "'No social distancing': Downing Street staff joke about Christmas party in leaked footage",
-        "source_url": "https://www.youtube.com/watch?v=dBkNUGjhZxU",
-        "hype_score": 521.76,
+        "broadcaster": "Speed gaming Hub",
+        "title": "Speed became IshowDiddy when Kai scared him #ishowspeed #kaicenat #funnmoments",
+        "source_url": "https://www.youtube.com/watch?v=Q83pQ7AuU8Y",
+        "hype_score": 247.26,
         "peak_mps": 0.0,
         "unique_chatters": 0,
         "hype_ratio": 0.0,
         "sample_messages": [],
-        "view_count": 477619,
+        "view_count": 8579,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 0.0,
@@ -1367,13 +1129,12 @@
         "niche": "irl",
         "views_per_hour": 0.0,
         "matched_trends": [
-          "EVENT:Live Stream Surge: TheBurntPeanut (48,245 live): CHRISTMAS PARTY GAMES SPECIAL | GOO",
-          "Christmas Party",
-          "Party Games",
-          "Games Special"
+          "Kai Speed",
+          "Speed Show",
+          "Show Trailer"
         ],
         "is_breaking_event": true,
-        "index": 4,
+        "index": 2,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1389,10 +1150,10 @@
         "broadcaster": "Jynxzi",
         "title": "thats my what???",
         "source_url": "https://www.twitch.tv/jynxzi/clip/RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
-        "hype_score": 2454.7,
+        "hype_score": 2381.23,
         "peak_mps": 15.0,
-        "unique_chatters": 143,
-        "hype_ratio": 0.53,
+        "unique_chatters": 132,
+        "hype_ratio": 0.5,
         "sample_messages": [
           "PARDON?",
           "W nip slip",
@@ -1403,13 +1164,91 @@
           "PARDON?",
           "PARDON?"
         ],
-        "view_count": 7842,
+        "view_count": 8242,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Rainbow Six Siege",
         "niche": "gaming",
         "views_per_hour": 101.4,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 3,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "frogan legal fund",
+        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "hype_score": 2271.92,
+        "peak_mps": 15.6,
+        "unique_chatters": 188,
+        "hype_ratio": 0.27,
+        "sample_messages": [
+          "what are you saying",
+          "LITERALLY SEZ U LOL",
+          "SEZ UUUUUU",
+          "JIGACHAD",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "DRAMA"
+        ],
+        "view_count": 9094,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 22.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 113.5,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 4,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "1",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/BlushingCuriousCardPeteZaroll-AXu2Ptd-aXUW89rl",
+        "hype_score": 2011.7,
+        "peak_mps": 15.0,
+        "unique_chatters": 228,
+        "hype_ratio": 0.34,
+        "sample_messages": [
+          "RON OR LOS",
+          "CASEOH DADDYY",
+          "JOE BARTTTT5",
+          "CALL ME",
+          "JOEE",
+          "CASE",
+          "JOE BART",
+          "STOMPN"
+        ],
+        "view_count": 2152,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 19.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 218.3,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 5,
@@ -1423,40 +1262,40 @@
         "rendered": false
       },
       {
-        "source_key": "clip:AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
+        "source_key": "clip:ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
         "source_type": "clip",
-        "broadcaster": "HasanAbi",
-        "title": "me too hasan",
-        "source_url": "https://www.twitch.tv/hasanabi/clip/AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
-        "hype_score": 1745.49,
-        "peak_mps": 14.0,
-        "unique_chatters": 131,
-        "hype_ratio": 0.4,
+        "broadcaster": "Jynxzi",
+        "title": ".",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
+        "hype_score": 1829.56,
+        "peak_mps": 13.4,
+        "unique_chatters": 97,
+        "hype_ratio": 0.34,
         "sample_messages": [
-          "I JUST JOINED STREAM",
-          "now is sometimes KEKW",
-          "i literally cringed ,my body just cringed Cooked hasanabi",
-          "HAPY",
-          "Cooked me too man",
-          "w! ROFL w! ROFL w! ROFL",
-          "STOP THE SLOP",
-          "Genuinely zero reason to play that wtf"
+          "W HIVISEE",
+          "ME TOO",
+          "LOLOLOLOLOL",
+          "IM DEAD",
+          "SON SON SON LOL",
+          "LMAO",
+          "W",
+          "Hivise W"
         ],
-        "view_count": 1996,
+        "view_count": 10503,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
+        "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 67.2,
+        "views_per_hour": 67.1,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 6,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.36,
+        "comedy_score": 0.16,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.36); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1467,7 +1306,7 @@
         "broadcaster": "HasanAbi",
         "title": "Weird..",
         "source_url": "https://www.twitch.tv/hasanabi/clip/ArborealWrongPoultryThunBeast-ARzGbg8weRDZrJ4B",
-        "hype_score": 1669.4,
+        "hype_score": 1698.17,
         "peak_mps": 14.6,
         "unique_chatters": 84,
         "hype_ratio": 0.55,
@@ -1481,13 +1320,13 @@
           "HUHH",
           "?????"
         ],
-        "view_count": 1010,
+        "view_count": 1138,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 137.4,
+        "views_per_hour": 100.3,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 7,
@@ -1506,7 +1345,7 @@
         "broadcaster": "caseoh_",
         "title": "cute",
         "source_url": "https://www.twitch.tv/caseoh_/clip/BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "hype_score": 1665.8,
+        "hype_score": 1670.8,
         "peak_mps": 11.2,
         "unique_chatters": 170,
         "hype_ratio": 0.33,
@@ -1520,13 +1359,13 @@
           "MONSTER PERMIT",
           "HE VERY CUTE"
         ],
-        "view_count": 8623,
+        "view_count": 8861,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 2.0,
         "category_name": "The Backrooms: Threshold",
         "niche": "gaming",
-        "views_per_hour": 139.5,
+        "views_per_hour": 134.6,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 8,
@@ -1540,12 +1379,51 @@
         "rendered": false
       },
       {
+        "source_key": "clip:BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
+        "source_type": "clip",
+        "broadcaster": "stableronaldo",
+        "title": "Ron FaceTimes Deji! \ud83d\ude02",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/BillowingHonestHabaneroPlanking-TKo95IFWhTTwgwxd",
+        "hype_score": 1636.63,
+        "peak_mps": 12.4,
+        "unique_chatters": 153,
+        "hype_ratio": 0.48,
+        "sample_messages": [
+          "LMAOOO",
+          "OOOO",
+          "LMAOOOOO",
+          "OOOO",
+          "OOOO",
+          "Omg",
+          "OOOO",
+          "LMFAOOO"
+        ],
+        "view_count": 1598,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 14.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 163.7,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 9,
+        "mood": "comedy_slapstick",
+        "is_funny": true,
+        "comedy_score": 0.43,
+        "recommended_meme_sfx": "cartoon_boing",
+        "mood_reason": "High chat laughter (38%, score=0.43) -> cartoon_boing.",
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_BillowingHonestHabane_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/stableronaldo_clip_BillowingHonestHabane_short_raw_grid.jpg",
+        "rendered": true
+      },
+      {
         "source_key": "clip:ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
         "source_type": "clip",
         "broadcaster": "HasanAbi",
         "title": "oh god.",
         "source_url": "https://www.twitch.tv/hasanabi/clip/ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
-        "hype_score": 1470.85,
+        "hype_score": 1496.81,
         "peak_mps": 8.8,
         "unique_chatters": 160,
         "hype_ratio": 0.38,
@@ -1559,16 +1437,16 @@
           "MONKA",
           "ICANT STUPID"
         ],
-        "view_count": 3928,
+        "view_count": 4546,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 534.2,
+        "views_per_hour": 400.6,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 9,
+        "index": 10,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.16,
@@ -1584,7 +1462,7 @@
         "broadcaster": "stableronaldo",
         "title": "WOAHHHHH",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/GiantObliqueGarlicAliens-NIgDfmrvcSK45t7c",
-        "hype_score": 1314.75,
+        "hype_score": 1317.5,
         "peak_mps": 9.2,
         "unique_chatters": 105,
         "hype_ratio": 0.52,
@@ -1598,16 +1476,16 @@
           "did he just hit that??????????",
           "NO WAAAYYY"
         ],
-        "view_count": 4447,
+        "view_count": 4526,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 82.8,
+        "views_per_hour": 78.5,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 10,
+        "index": 11,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1618,51 +1496,12 @@
         "rendered": false
       },
       {
-        "source_key": "clip:PhilanthropicAliveFungusOSfrog-GUL76lu03rNJSvl0",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "out of context\ud83d\ude29\ud83d\ude4f",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/PhilanthropicAliveFungusOSfrog-GUL76lu03rNJSvl0",
-        "hype_score": 1288.2,
-        "peak_mps": 13.0,
-        "unique_chatters": 93,
-        "hype_ratio": 0.19,
-        "sample_messages": [
-          "LMFAO \u034f",
-          "STFU",
-          "WWWW",
-          "HESRIGHT",
-          "RT RT",
-          "BALRIGHT",
-          "LOL LOL",
-          "LMAO"
-        ],
-        "view_count": 2072,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 70.5,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 11,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.16,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
         "source_type": "clip",
         "broadcaster": "Lacy",
         "title": "LMFAO LACY X CLIX",
         "source_url": "https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-        "hype_score": 1217.24,
+        "hype_score": 1222.28,
         "peak_mps": 9.0,
         "unique_chatters": 102,
         "hype_ratio": 0.41,
@@ -1676,13 +1515,13 @@
           "OOOO",
           "OOOO"
         ],
-        "view_count": 5559,
+        "view_count": 5761,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 101.4,
+        "views_per_hour": 98.0,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 12,
@@ -1701,10 +1540,10 @@
         "broadcaster": "stableronaldo",
         "title": "excuse me sir?!?",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/LittleOriginalPicklesDxAbomb-iauiBKr-ESMhlSBH",
-        "hype_score": 1033.95,
+        "hype_score": 1067.92,
         "peak_mps": 8.0,
-        "unique_chatters": 62,
-        "hype_ratio": 0.42,
+        "unique_chatters": 75,
+        "hype_ratio": 0.4,
         "sample_messages": [
           "WIHAT THAECUCK",
           "DROOL",
@@ -1715,13 +1554,13 @@
           "Lmao",
           "LLMAOOOOOOOOOO"
         ],
-        "view_count": 9445,
+        "view_count": 9640,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 63.9,
+        "views_per_hour": 63.5,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 13,
@@ -1735,74 +1574,75 @@
         "rendered": false
       },
       {
-        "source_key": "clip:CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
+        "source_key": "clip:KitschySneakyLarkTinyFace-M1nhc6MCw5XSXvWG",
         "source_type": "clip",
-        "broadcaster": "NickEh30",
-        "title": "he wasnt playing",
-        "source_url": "https://www.twitch.tv/nickeh30/clip/CoyAntediluvianPeppermintJKanStyle-p5OZ9l-53wlU2AuD",
-        "hype_score": 634.24,
-        "peak_mps": 1.2,
-        "unique_chatters": 7,
-        "hype_ratio": 0.38,
-        "sample_messages": [
-          "Omg lol",
-          "Omg",
-          "whyyyy LUL"
-        ],
-        "view_count": 10299,
+        "broadcaster": "summit1g",
+        "title": "SUMMIT YOINK",
+        "source_url": "https://www.twitch.tv/summit1g/clip/KitschySneakyLarkTinyFace-M1nhc6MCw5XSXvWG",
+        "hype_score": 1006.59,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 3416,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Grand Theft Auto VI",
+        "clip_trim_start_sec": 2.0,
+        "category_name": "ROB RUN",
         "niche": "gaming",
-        "views_per_hour": 61.8,
-        "matched_trends": [],
+        "views_per_hour": 44.4,
+        "matched_trends": [
+          "Chillin Journey",
+          "Journey Off",
+          "Off Starforge",
+          "Starforge Starforgesystems"
+        ],
         "is_breaking_event": false,
         "index": 14,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.21,
+        "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.21); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
       },
       {
-        "source_key": "clip:PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
+        "source_key": "clip:PhilanthropicAliveFungusOSfrog-GUL76lu03rNJSvl0",
         "source_type": "clip",
-        "broadcaster": "Jynxzi",
-        "title": "window massacre",
-        "source_url": "https://www.twitch.tv/jynxzi/clip/PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
-        "hype_score": 616.57,
-        "peak_mps": 5.6,
-        "unique_chatters": 85,
-        "hype_ratio": 0.17,
+        "broadcaster": "stableronaldo",
+        "title": "out of context\ud83d\ude29\ud83d\ude4f",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/PhilanthropicAliveFungusOSfrog-GUL76lu03rNJSvl0",
+        "hype_score": 668.26,
+        "peak_mps": 8.4,
+        "unique_chatters": 37,
+        "hype_ratio": 0.19,
         "sample_messages": [
-          "LOVE U DOOD GIMME",
-          "LL BAITER",
-          "Mic farming is crazy",
-          "SEZ UUUUUUU",
-          "TRY NUT PIZZA ROLLS",
-          "Mic farming is crazy y",
-          "LUL",
-          "WHENS PC CLIPS!!!"
+          "LMFAO \u034f",
+          "STFU",
+          "WWWW",
+          "HESRIGHT",
+          "RT RT",
+          "BALRIGHT",
+          "LOL LOL",
+          "LMAO"
         ],
-        "view_count": 6651,
+        "view_count": 2116,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 6.0,
-        "category_name": "Rainbow Six Siege",
-        "niche": "gaming",
-        "views_per_hour": 65.3,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 63.4,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 15,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.08,
+        "comedy_score": 0.16,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
