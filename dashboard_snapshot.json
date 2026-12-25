@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-24T20:30:44.256130+00:00",
+  "server_time_utc": "2026-12-25T00:33:49.263478+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 3,
     "recent_uploads": [
+      {
+        "source_key": "clip:AnimatedClearTofuGOWSkull-CIFLVEdDZvLPkJAt",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "XQC GOT CAUGHT ON STREAM! #IRL #Viral #Shorts",
+        "source_url": "https://www.twitch.tv/xqc/clip/AnimatedClearTofuGOWSkull-CIFLVEdDZvLPkJAt",
+        "hype_score": 11055.73,
+        "peak_mps": 13.4,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7723032925939353618",
+        "instagram_media_id": null,
+        "created_at": "2026-12-25T00:33:45.918245+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_AnimatedClearTofuGOWSkull-CIFLV_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "XQC GOT CAUGHT ON STREAM!\n\nChat went crazy at 13.4 msgs/sec watching @xQc! Follow for the biggest viral moments & breaking drops.\n\n#IRL #xQc #DramaClick #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:PricklyViscousFiddleheadsNerfRedBlaster-tvDudSvdTcSpwQ9m",
         "source_type": "clip",
@@ -541,24 +559,6 @@
         "video_url": null,
         "social_video_url": null,
         "caption_text": "KAI CENAT MET THE AVENGERS!\n\nChat went crazy at 13.4 msgs/sec watching @KaiCenat! Follow for the biggest viral moments & breaking drops.\n\n#IRL #KaiCenat #KaiSpeed #SpeedShow #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
-      },
-      {
-        "source_key": "clip:VainSpeedyStapleKeepo-lm2V0JZkHJerg7pH",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "caseoh_: CASEOH MET HIS VOICE ACTOR! #GamesDemos #Gaming #Shorts",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/VainSpeedyStapleKeepo-lm2V0JZkHJerg7pH",
-        "hype_score": 6948.34,
-        "peak_mps": 11.8,
-        "youtube_video_id": null,
-        "tiktok_publish_id": "v_inbox_file~v2.7720498844589459477",
-        "instagram_media_id": null,
-        "created_at": "2026-12-18T04:40:53.322232+00:00",
-        "youtube_url": null,
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_VainSpeedyStapleKeepo-lm2V0_short_preview.jpg",
-        "video_url": null,
-        "social_video_url": null,
-        "caption_text": "CASEOH MET HIS VOICE ACTOR!\n\nTwitch chat exploded at 11.8 msgs/sec watching @caseoh_ in Games + Demos! Follow for daily viral clips.\n\n#GamesDemos #caseoh #TwitchClips #Gaming #TwitchMoments #Trending #Viral #FYP"
       }
     ],
     "tiktok_is_sandbox": true
@@ -572,6 +572,12 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
+      "v_inbox_file~v2.7723032925939353618": {
+        "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
       "v_inbox_file~v2.7722910942510467080": {
         "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
@@ -613,18 +619,23 @@
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7722417794768062485": {
-        "status": "SEND_TO_USER_INBOX",
-        "post_ids": [],
-        "post_url": null,
-        "fail_reason": null
       }
     },
-    "pending_inbox_count": 8,
-    "checked_at": "2026-12-24T20:30:44.255289+00:00"
+    "pending_inbox_count": 7,
+    "checked_at": "2026-12-25T00:33:49.262625+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 153,
+      "created_at": "2026-12-25T00:33:27.969241+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:AnimatedClearTofuGOWSkull-CIFLVEdDZvLPkJAt",
+      "auto_recovered": false
+    },
     {
       "incident_id": 152,
       "created_at": "2026-12-24T20:30:40.780111+00:00",
@@ -776,17 +787,6 @@
       "error_type": "RefreshError",
       "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
       "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
-      "source_key": "clip:AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6",
-      "auto_recovered": false
-    },
-    {
-      "incident_id": 138,
-      "created_at": "2026-12-23T00:28:45.313715+00:00",
-      "stage": "tiktok",
-      "category": "quota_exceeded",
-      "error_type": "RuntimeError",
-      "message": "TikTok init failed (400): spam_risk_too_many_pending_share \u2014 TikTok limits accounts to 5 pending Inbox shares per rolling 24h window. Open the TikTok mobile app -> Inbox -> System Notifications to post/clear pending drafts (and ensure local + GitHub Actions aren't double-uploading), or wait for the 24h window to reset.",
-      "remediation": "Skip tiktok for the remainder of the quota window (e.g. --skip-tiktok) and continue publishing to healthy platforms.",
       "source_key": "clip:AgileTallMacaroniAllenHuhu-227f0gUhB825vpe6",
       "auto_recovered": false
     }
@@ -946,46 +946,63 @@
         "reason": "Live signals matched watchlist keywords: ['gta 6']"
       },
       {
-        "id": "mega-streamer-irl-collabs",
-        "name": "Mega-Streamer IRL Tours, Subathons & Celebrity Collabs",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.4,
-        "recommended_lookback_hours": 12,
+        "id": "major-sports-combat-events",
+        "name": "Major Fight Nights, Knockouts & Championship Finals",
+        "status": "WATCHING",
+        "boost_multiplier": 1.5,
+        "recommended_lookback_hours": 48,
         "keywords": [
-          "world tour",
-          "in real life",
-          "subathon",
-          "mafiathon",
-          "streamer awards",
-          "celebrity",
-          "collab",
-          "mrbeast",
-          "drake",
-          "kevin hart",
-          "lebron"
+          "ufc",
+          "knockout",
+          "boxing",
+          "championship",
+          "super bowl",
+          "world cup",
+          "champions league",
+          "nba finals",
+          "pgl",
+          "esports world cup"
         ],
         "categories": [
-          "Just Chatting",
-          "IRL",
-          "Special Events"
+          "Sports",
+          "Special Events",
+          "Just Chatting"
         ],
         "creators": [
-          "kaicenat",
           "ishowspeed",
-          "plaqueboymax",
-          "jasontheween",
-          "stableronaldo",
-          "lacy",
-          "fanum",
-          "agent00",
-          "extraemily"
+          "kaicenat",
+          "jynxzi",
+          "hasanabi",
+          "xqc"
+        ],
+        "niche": "sports",
+        "reason": "Live signals matched watchlist keywords: ['knockout']"
+      },
+      {
+        "id": "live-surge-xqc",
+        "name": "Live Stream Surge: xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "xqc",
+          "drama click",
+          "click vibedev",
+          "vibedev here",
+          "here lock"
+        ],
+        "categories": [
+          "Just Chatting"
+        ],
+        "creators": [
+          "xqc"
         ],
         "niche": "irl",
-        "reason": "Live signals matched watchlist keywords: ['celebrity', 'lebron']"
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
         "id": "live-surge-kaicenat",
-        "name": "Live Stream Surge: KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIEND",
+        "name": "Live Stream Surge: KaiCenat (37,493 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIEND",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
@@ -1006,23 +1023,45 @@
         "reason": "High-concurrency live broadcast surge detected on Twitch."
       },
       {
-        "id": "live-surge-hasanabi",
-        "name": "Live Stream Surge: HasanAbi (22,973 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LA",
+        "id": "live-surge-jynxzi",
+        "name": "Live Stream Surge: Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84",
         "status": "LIVE_SURGE",
         "boost_multiplier": 2.6,
         "recommended_lookback_hours": 6,
         "keywords": [
-          "hasanabi",
-          "socialistmas bests",
-          "bests worsts",
-          "worsts van",
-          "van lathan"
+          "jynxzi",
+          "merry christmas",
+          "christmas eve",
+          "merry",
+          "christmas"
+        ],
+        "categories": [
+          "Chess"
+        ],
+        "creators": [
+          "jynxzi"
+        ],
+        "niche": "gaming",
+        "reason": "High-concurrency live broadcast surge detected on Twitch."
+      },
+      {
+        "id": "live-surge-stableronaldo",
+        "name": "Live Stream Surge: stableronaldo (25,371 live): \ud83c\udf84 PO BOX \ud83c\udf84 JOIN NOW \ud83c\udf84 MERRY CHRISTMA",
+        "status": "LIVE_SURGE",
+        "boost_multiplier": 2.6,
+        "recommended_lookback_hours": 6,
+        "keywords": [
+          "stableronaldo",
+          "box join",
+          "join merry",
+          "merry christmas",
+          "christmas eve"
         ],
         "categories": [
           "Just Chatting"
         ],
         "creators": [
-          "hasanabi"
+          "stableronaldo"
         ],
         "niche": "irl",
         "reason": "High-concurrency live broadcast surge detected on Twitch."
@@ -1030,27 +1069,100 @@
     ],
     "top_themes": [
       {
-        "theme": "Secret Santa",
+        "theme": "Christmas Eve",
         "keywords": [
-          "secret santa",
-          "kaicenat",
-          "amp secret",
-          "santa buying",
-          "kids inspired",
-          "inspired secret",
-          "santa give",
-          "seriously buying"
+          "christmas eve",
+          "epic games december 24 freebie",
+          "epic games",
+          "games december",
+          "december freebie",
+          "savannah guthrie",
+          "guthrie shares",
+          "shares emotional"
         ],
         "sources": [
+          "breaking_news",
+          "google_trends",
           "twitch_live",
           "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIENDS\ud83c\udf81DAY 7/7\ud83c\udf81",
-          "Kids inspired by Secret Santa give out total of $10,000 to strangers",
-          "You\u2019re Seriously Buying All This For Secret Santa?!"
+          "epic games december 24 freebie",
+          "Savannah Guthrie shares emotional Christmas Eve tribute to missing mother Nancy",
+          "Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Christmas Party",
+        "keywords": [
+          "christmas party",
+          "theburntpeanut",
+          "party games",
+          "games special",
+          "inside kardashians",
+          "kardashians christmas",
+          "party luxury"
+        ],
+        "sources": [
+          "twitch_live",
+          "youtube_viral"
+        ],
+        "niche": "gaming",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "TheBurntPeanut (22,194 live): CHRISTMAS PARTY GAMES SPECIAL | Peanut & Friends | HO HO HO MERRY CHRISTMAS | #B",
+          "Inside the Kardashians\u2019 Christmas Party 2025  Luxury, Drama & Viral Moments Everyone\u2019s Talking About"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Knicks Lock",
+        "keywords": [
+          "knicks lock",
+          "karl anthony towns",
+          "karl anthony",
+          "anthony towns",
+          "towns knicks",
+          "lock karl-anthony",
+          "karl-anthony towns",
+          "towns four-year"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "karl anthony towns",
+          "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Lock Karl-Anthony",
+        "keywords": [
+          "lock karl-anthony",
+          "karl anthony towns",
+          "karl anthony",
+          "anthony towns",
+          "towns knicks",
+          "knicks lock",
+          "karl-anthony towns",
+          "towns four-year"
+        ],
+        "sources": [
+          "breaking_news",
+          "google_trends"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "karl anthony towns",
+          "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension"
         ],
         "is_breaking_drop": false
       },
@@ -1103,30 +1215,36 @@
         "is_breaking_drop": false
       },
       {
-        "theme": "Amp Secret",
+        "theme": "Liv Morgan",
         "keywords": [
-          "amp secret",
-          "kaicenat",
-          "secret santa",
-          "santa buying"
+          "liv morgan",
+          "wwe star",
+          "star liv",
+          "morgan reacts",
+          "never forget",
+          "forget liv",
+          "morgan appearance",
+          "morgan reveals"
         ],
         "sources": [
-          "twitch_live"
+          "youtube_viral"
         ],
-        "niche": "irl",
+        "niche": "sports",
         "heat_score": 100.0,
         "sample_headlines": [
-          "KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIENDS\ud83c\udf81DAY 7/7\ud83c\udf81"
+          "WWE Star Liv Morgan REACTS to Awkward Viral Moment From Knicks Game",
+          "Never forget when Liv Morgan made an appearance at a Knicks game and went viral for ignoring the guy",
+          "WWE star Liv Morgan reveals what was happening in viral Knicks moment"
         ],
         "is_breaking_drop": false
       },
       {
-        "theme": "Santa Buying",
+        "theme": "Drama Click",
         "keywords": [
-          "santa buying",
-          "kaicenat",
-          "amp secret",
-          "secret santa"
+          "drama click",
+          "xqc",
+          "click vibedev",
+          "vibedev here"
         ],
         "sources": [
           "twitch_live"
@@ -1134,63 +1252,7 @@
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIENDS\ud83c\udf81DAY 7/7\ud83c\udf81"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Buying Gifts",
-        "keywords": [
-          "buying gifts",
-          "kaicenat",
-          "amp secret",
-          "secret santa",
-          "santa buying"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIENDS\ud83c\udf81DAY 7/7\ud83c\udf81"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Gifts Friends",
-        "keywords": [
-          "gifts friends",
-          "kaicenat",
-          "amp secret",
-          "secret santa",
-          "santa buying"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIENDS\ud83c\udf81DAY 7/7\ud83c\udf81"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Socialistmas Bests",
-        "keywords": [
-          "socialistmas bests",
-          "hasanabi",
-          "bests worsts",
-          "worsts van"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "HasanAbi (22,973 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LATHAN IN THE BUILDING\ud83d\uddfdCHUDWATCH\ud83d\uddfdHOLIDAY "
+          "xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MAKING THE GAMES\ud83c\udf85COME TO LIFE\ud83c\udf85ROAD T"
         ],
         "is_breaking_drop": false
       }
@@ -1201,72 +1263,81 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
+        "source_key": "clip:AnimatedClearTofuGOWSkull-CIFLVEdDZvLPkJAt",
         "source_type": "clip",
-        "broadcaster": "HasanAbi",
-        "title": "me too hasan",
-        "source_url": "https://www.twitch.tv/hasanabi/clip/AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
-        "hype_score": 5240.0,
-        "peak_mps": 14.2,
-        "unique_chatters": 208,
-        "hype_ratio": 0.36,
+        "broadcaster": "xQc",
+        "title": "DEGLOVED",
+        "source_url": "https://www.twitch.tv/xqc/clip/AnimatedClearTofuGOWSkull-CIFLVEdDZvLPkJAt",
+        "hype_score": 11055.73,
+        "peak_mps": 13.4,
+        "unique_chatters": 138,
+        "hype_ratio": 0.28,
         "sample_messages": [
-          "PORN REACTS LETSGO PORN REACTS LETSGO PORN REACTS LETSGO PORN REACTS LETSGO",
-          "bro i thought my phone clicked an ad in my pocket",
-          "ME TOO MAN ME TOO",
-          "I JUST JOINED STREAM",
-          "now is sometimes KEKW",
-          "i literally cringed ,my body just cringed Cooked hasanabi",
-          "HAPY",
-          "Cooked me too man"
+          "OMEGALUL",
+          "SHROUDS COMING MONKA",
+          "CLANKER",
+          "ITS OVER CAUHGT",
+          "Clip it and ship it",
+          "WTF LO",
+          "MONKA \u034f",
+          "MONKA IT'S OVER"
         ],
-        "view_count": 1677,
+        "view_count": 5887,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 11.0,
+        "clip_trim_start_sec": 4.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 78.2,
+        "views_per_hour": 2750.4,
         "matched_trends": [
-          "EVENT:Live Stream Surge: HasanAbi (22,973 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LA",
-          "Socialistmas Bests",
-          "Bests Worsts",
-          "Worsts Van"
+          "EVENT:Live Stream Surge: xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
+          "Drama Click",
+          "Click Vibedev",
+          "Vibedev Here"
         ],
         "is_breaking_event": true,
         "index": 1,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.23,
+        "comedy_score": 0.08,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.23); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
+        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_AnimatedClearTofuGOWSkull-CIFLV_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_AnimatedClearTofuGOWSkull-CIFLV_short_raw_grid.jpg",
+        "rendered": true
       },
       {
-        "source_key": "clip:SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
         "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "ron mail",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
-        "hype_score": 1573.37,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5109,
+        "broadcaster": "xQc",
+        "title": "frogan legal fund",
+        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "hype_score": 6455.9,
+        "peak_mps": 15.6,
+        "unique_chatters": 188,
+        "hype_ratio": 0.27,
+        "sample_messages": [
+          "what are you saying",
+          "LITERALLY SEZ U LOL",
+          "SEZ UUUUUU",
+          "JIGACHAD",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "WAYTOODANK",
+          "DRAMA"
+        ],
+        "view_count": 8853,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
+        "clip_trim_start_sec": 22.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 45.4,
+        "views_per_hour": 123.0,
         "matched_trends": [
-          "EVENT:Live Stream Surge: KaiCenat (37,151 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIEND",
-          "Secret Santa",
-          "Amp Secret",
-          "Santa Buying"
+          "EVENT:Live Stream Surge: xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
+          "Drama Click",
+          "Click Vibedev",
+          "Vibedev Here"
         ],
         "is_breaking_event": true,
         "index": 2,
@@ -1280,36 +1351,42 @@
         "rendered": false
       },
       {
-        "source_key": "clip:ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
+        "source_key": "clip:ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
         "source_type": "clip",
         "broadcaster": "HasanAbi",
-        "title": "HE TRYNA IGNORE IT",
-        "source_url": "https://www.twitch.tv/hasanabi/clip/ApatheticStupidCoyotePipeHype-xXKdGajakgpJzI0D",
-        "hype_score": 1312.36,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 1910,
+        "title": "oh god.",
+        "source_url": "https://www.twitch.tv/hasanabi/clip/ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
+        "hype_score": 5589.27,
+        "peak_mps": 8.8,
+        "unique_chatters": 160,
+        "hype_ratio": 0.38,
+        "sample_messages": [
+          "MOSSAD?",
+          "MONKA",
+          "Bros goon material got leaked lmaoooo",
+          "NIGHTMARE NIGHTMARE  NIGHTMARE",
+          "KEKW HUHH",
+          "MERRY KARLMAS",
+          "MONKA",
+          "ICANT STUPID"
+        ],
+        "view_count": 3005,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": null,
+        "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 38.6,
+        "views_per_hour": 954.4,
         "matched_trends": [
-          "EVENT:Live Stream Surge: HasanAbi (22,973 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LA",
-          "Socialistmas Bests",
-          "Bests Worsts",
-          "Worsts Van"
+          "EVENT:Live Stream Surge: HasanAbi (20,803 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LA"
         ],
         "is_breaking_event": true,
         "index": 3,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.0,
+        "comedy_score": 0.16,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.16); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1320,10 +1397,10 @@
         "broadcaster": "Jynxzi",
         "title": "thats my what???",
         "source_url": "https://www.twitch.tv/jynxzi/clip/RenownedSourLocustFailFish-CIYJWnf2mur6Qxoy",
-        "hype_score": 2403.62,
-        "peak_mps": 15.0,
-        "unique_chatters": 143,
-        "hype_ratio": 0.53,
+        "hype_score": 5151.67,
+        "peak_mps": 12.6,
+        "unique_chatters": 119,
+        "hype_ratio": 0.54,
         "sample_messages": [
           "PARDON?",
           "W nip slip",
@@ -1334,15 +1411,17 @@
           "PARDON?",
           "PARDON?"
         ],
-        "view_count": 6507,
+        "view_count": 7238,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Rainbow Six Siege",
         "niche": "gaming",
-        "views_per_hour": 94.2,
-        "matched_trends": [],
-        "is_breaking_event": false,
+        "views_per_hour": 99.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84"
+        ],
+        "is_breaking_event": true,
         "index": 4,
         "mood": "neutral_hype",
         "is_funny": false,
@@ -1354,196 +1433,42 @@
         "rendered": false
       },
       {
-        "source_key": "clip:DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
+        "source_key": "clip:AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
         "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "frogan legal fund",
-        "source_url": "https://www.twitch.tv/xqc/clip/DeafPhilanthropicPartridgeStoneLightning-brUv2pKMBvLLPSRl",
-        "hype_score": 2223.84,
-        "peak_mps": 15.6,
-        "unique_chatters": 188,
-        "hype_ratio": 0.25,
+        "broadcaster": "HasanAbi",
+        "title": "me too hasan",
+        "source_url": "https://www.twitch.tv/hasanabi/clip/AdorableStupidNightingaleSSSsss-PrGDmctrPNStBILv",
+        "hype_score": 4487.13,
+        "peak_mps": 14.0,
+        "unique_chatters": 130,
+        "hype_ratio": 0.39,
         "sample_messages": [
-          "what are you saying",
-          "LITERALLY SEZ U LOL",
-          "SEZ UUUUUU",
-          "JIGACHAD",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "WAYTOODANK",
-          "DRAMA"
+          "PORN REACTS LETSGO PORN REACTS LETSGO PORN REACTS LETSGO PORN REACTS LETSGO",
+          "bro i thought my phone clicked an ad in my pocket",
+          "ME TOO MAN ME TOO",
+          "w! ROFL w! ROFL w! ROFL",
+          "STOP THE SLOP",
+          "Genuinely zero reason to play that wtf",
+          "ROFL",
+          "POOTERS"
         ],
-        "view_count": 8649,
+        "view_count": 1957,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 22.0,
+        "clip_trim_start_sec": 3.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 127.3,
-        "matched_trends": [],
-        "is_breaking_event": false,
+        "views_per_hour": 76.8,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: HasanAbi (20,803 live): SOCIALISTMAS\ud83d\uddfd2026 BESTS AND WORSTS\ud83d\uddfdVAN LA"
+        ],
+        "is_breaking_event": true,
         "index": 5,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.0,
+        "comedy_score": 0.12,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "xqc gets what he ask for",
-        "source_url": "https://www.twitch.tv/xqc/clip/InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
-        "hype_score": 2077.15,
-        "peak_mps": 15.0,
-        "unique_chatters": 181,
-        "hype_ratio": 0.23,
-        "sample_messages": [
-          "omg",
-          "WHAHA",
-          "THATS CUTE AF HOLY SHIT",
-          "CINEMA",
-          "LMAOO",
-          "NICE LUL",
-          "NICE ONE OMEGALUL",
-          "THEY HAVE ARMS HAHA"
-        ],
-        "view_count": 8217,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 9.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 70.4,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 6,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.28,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.28); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_InventiveTrustworthyNigiriStink_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/xQc_clip_InventiveTrustworthyNigiriStink_short_raw_grid.jpg",
-        "rendered": true
-      },
-      {
-        "source_key": "clip:BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "cute",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "hype_score": 1654.89,
-        "peak_mps": 11.2,
-        "unique_chatters": 170,
-        "hype_ratio": 0.33,
-        "sample_messages": [
-          "HE IS STALKING YOU",
-          "Can I go make food rq? I\u2019ll leave the stream on",
-          "What???",
-          "CASE CAN I DLEEP OFF STREAM",
-          "Nahhh",
-          "NO GO BACK",
-          "MONSTER PERMIT",
-          "HE VERY CUTE"
-        ],
-        "view_count": 8126,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "The Backrooms: Threshold",
-        "niche": "gaming",
-        "views_per_hour": 151.6,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 7,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:FantasticFineTruffleCharlietheUnicorn-0Yvc1YmdKGq7_fEL",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "LOOP",
-        "source_url": "https://www.twitch.tv/xqc/clip/FantasticFineTruffleCharlietheUnicorn-0Yvc1YmdKGq7_fEL",
-        "hype_score": 1583.24,
-        "peak_mps": 11.6,
-        "unique_chatters": 57,
-        "hype_ratio": 0.53,
-        "sample_messages": [
-          "Cinema",
-          "Cinema",
-          "TLB productions Cinema",
-          "STONKS",
-          "TENEDEPI STUDIOS Cinema TENEDEPI STUDIOS Cinema TENEDEPI STUDIOS Cinema TENEDEPI STUDIOS Cinema TENEDEPI STUDIOS Cinema TENEDEPI STUDIOS Cinema",
-          "OOOO",
-          "OOOO",
-          "Cinema"
-        ],
-        "view_count": 9451,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 56.9,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 8,
-        "mood": "hype_clutch",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
-        "source_type": "clip",
-        "broadcaster": "stableronaldo",
-        "title": "This is helping me be creative",
-        "source_url": "https://www.twitch.tv/stableronaldo/clip/CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
-        "hype_score": 1492.0,
-        "peak_mps": 13.6,
-        "unique_chatters": 115,
-        "hype_ratio": 0.14,
-        "sample_messages": [
-          "???",
-          "WW RON",
-          "what",
-          "WW desktop stream aga",
-          "you need to use ultra bro",
-          "its doing all the work for you lmao",
-          "FAKE CREATIVE",
-          "get the employee in call bro holy fuck"
-        ],
-        "view_count": 4605,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 66.8,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 9,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.08,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.12); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1554,7 +1479,7 @@
         "broadcaster": "stableronaldo",
         "title": "WOAHHHHH",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/GiantObliqueGarlicAliens-NIgDfmrvcSK45t7c",
-        "hype_score": 1305.25,
+        "hype_score": 3406.55,
         "peak_mps": 9.2,
         "unique_chatters": 105,
         "hype_ratio": 0.52,
@@ -1568,16 +1493,18 @@
           "did he just hit that??????????",
           "NO WAAAYYY"
         ],
-        "view_count": 4185,
+        "view_count": 4320,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 92.1,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 10,
+        "views_per_hour": 87.3,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (25,371 live): \ud83c\udf84 PO BOX \ud83c\udf84 JOIN NOW \ud83c\udf84 MERRY CHRISTMA"
+        ],
+        "is_breaking_event": true,
+        "index": 6,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1593,7 +1520,7 @@
         "broadcaster": "stableronaldo",
         "title": "out of context\ud83d\ude29\ud83d\ude4f",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/PhilanthropicAliveFungusOSfrog-GUL76lu03rNJSvl0",
-        "hype_score": 1251.02,
+        "hype_score": 3323.16,
         "peak_mps": 13.0,
         "unique_chatters": 93,
         "hype_ratio": 0.19,
@@ -1607,16 +1534,18 @@
           "LOL LOL",
           "LMAO"
         ],
-        "view_count": 1662,
+        "view_count": 1952,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 78.6,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 11,
+        "views_per_hour": 77.5,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (25,371 live): \ud83c\udf84 PO BOX \ud83c\udf84 JOIN NOW \ud83c\udf84 MERRY CHRISTMA"
+        ],
+        "is_breaking_event": true,
+        "index": 7,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.16,
@@ -1627,40 +1556,45 @@
         "rendered": false
       },
       {
-        "source_key": "clip:ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
+        "source_key": "clip:InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
         "source_type": "clip",
-        "broadcaster": "Lacy",
-        "title": "LMFAO LACY X CLIX",
-        "source_url": "https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-        "hype_score": 1198.24,
-        "peak_mps": 9.0,
-        "unique_chatters": 102,
-        "hype_ratio": 0.41,
+        "broadcaster": "xQc",
+        "title": "xqc gets what he ask for",
+        "source_url": "https://www.twitch.tv/xqc/clip/InventiveTrustworthyNigiriStinkyCheese-tRauL5JvNsDjX11i",
+        "hype_score": 2725.84,
+        "peak_mps": 9.4,
+        "unique_chatters": 47,
+        "hype_ratio": 0.21,
         "sample_messages": [
-          "L CLIX",
-          "WW frankie",
-          "OOOO",
-          "WHAT",
-          "What do you need for the PS5 chat",
-          "IVE BEEN WAITING SINCE 3 AM IM AT THE0 FRONT LET ME IN",
-          "OOOO",
-          "OOOO"
+          "omg",
+          "WHAHA",
+          "THATS CUTE AF HOLY SHIT",
+          "CINEMA",
+          "LMAOO",
+          "NICE LUL",
+          "NICE ONE OMEGALUL",
+          "THEY HAVE ARMS HAHA"
         ],
-        "view_count": 4859,
+        "view_count": 8524,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 10.0,
+        "clip_trim_start_sec": 0.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 104.3,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 12,
+        "views_per_hour": 70.6,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
+          "Drama Click",
+          "Click Vibedev",
+          "Vibedev Here"
+        ],
+        "is_breaking_event": true,
+        "index": 8,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.18,
+        "comedy_score": 0.28,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.18); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.28); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1671,7 +1605,7 @@
         "broadcaster": "stableronaldo",
         "title": "excuse me sir?!?",
         "source_url": "https://www.twitch.tv/stableronaldo/clip/LittleOriginalPicklesDxAbomb-iauiBKr-ESMhlSBH",
-        "hype_score": 1026.84,
+        "hype_score": 2678.88,
         "peak_mps": 8.0,
         "unique_chatters": 62,
         "hype_ratio": 0.42,
@@ -1685,16 +1619,18 @@
           "Lmao",
           "LLMAOOOOOOOOOO"
         ],
-        "view_count": 8869,
+        "view_count": 9148,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 63.6,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 13,
+        "views_per_hour": 63.7,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (25,371 live): \ud83c\udf84 PO BOX \ud83c\udf84 JOIN NOW \ud83c\udf84 MERRY CHRISTMA"
+        ],
+        "is_breaking_event": true,
+        "index": 9,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.18,
@@ -1705,40 +1641,33 @@
         "rendered": false
       },
       {
-        "source_key": "clip:ArtisticUgliestPrariedogCoolStoryBro-mBR29NVT2pmhFlyA",
+        "source_key": "clip:ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
         "source_type": "clip",
-        "broadcaster": "jasontheween",
-        "title": "WHATTT",
-        "source_url": "https://www.twitch.tv/jasontheween/clip/ArtisticUgliestPrariedogCoolStoryBro-mBR29NVT2pmhFlyA",
-        "hype_score": 785.87,
-        "peak_mps": 7.8,
-        "unique_chatters": 36,
-        "hype_ratio": 0.51,
-        "sample_messages": [
-          "????",
-          "You said what",
-          "TBANKS MAKE EVERYTHING WEIRD LOL",
-          "JASON BAND COMS",
-          "LMFAOOOOOOOO",
-          "GG PR.",
-          "???????",
-          "?????????????????????????"
-        ],
-        "view_count": 2206,
+        "broadcaster": "Jynxzi",
+        "title": ".",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/ComfortableTenuousClintmullinsArsonNoSexy-Y70q_4BWSi-F2mbn",
+        "hype_score": 1601.77,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 8744,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 0.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 51.1,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 14,
+        "views_per_hour": 58.9,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84"
+        ],
+        "is_breaking_event": true,
+        "index": 10,
         "mood": "neutral_hype",
         "is_funny": false,
-        "comedy_score": 0.08,
+        "comedy_score": 0.0,
         "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
@@ -1749,9 +1678,9 @@
         "broadcaster": "Jynxzi",
         "title": "window massacre",
         "source_url": "https://www.twitch.tv/jynxzi/clip/PeacefulGrossCheesecakeYee-J5l321SD8xbOTo1R",
-        "hype_score": 657.84,
+        "hype_score": 1595.46,
         "peak_mps": 5.6,
-        "unique_chatters": 120,
+        "unique_chatters": 85,
         "hype_ratio": 0.17,
         "sample_messages": [
           "LOVE U DOOD GIMME",
@@ -1763,21 +1692,160 @@
           "LUL",
           "WHENS PC CLIPS!!!"
         ],
-        "view_count": 6143,
+        "view_count": 6378,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 6.0,
         "category_name": "Rainbow Six Siege",
         "niche": "gaming",
-        "views_per_hour": 65.6,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 15,
+        "views_per_hour": 65.3,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84"
+        ],
+        "is_breaking_event": true,
+        "index": 11,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
         "recommended_meme_sfx": "none",
         "mood_reason": "Hype/excitement clip (comedy_score=0.08); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:VictoriousAbnegateLampBIRB-brhVSp0HjRLRdkQW",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "Xqc wants affirmation from AI",
+        "source_url": "https://www.twitch.tv/xqc/clip/VictoriousAbnegateLampBIRB-brhVSp0HjRLRdkQW",
+        "hype_score": 1559.0,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5019,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 42.8,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: xQc (49,219 live): \ud83c\udf85LIVE\ud83c\udf85DRAMA\ud83c\udf85NEWS\ud83c\udf85CLICK\ud83c\udf85VIBEDEV HERE\ud83c\udf85LOCK IN\ud83c\udf85MA",
+          "Drama Click",
+          "Click Vibedev",
+          "Vibedev Here"
+        ],
+        "is_breaking_event": true,
+        "index": 12,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "holy rare one",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/ElegantDistinctRavenSquadGoals-UtEtWi4VfR35qOmq",
+        "hype_score": 1481.49,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 6394,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Chess",
+        "niche": "gaming",
+        "views_per_hour": 44.0,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: Jynxzi (26,136 live): [724/730] \ud83c\udf84 MERRY CHRISTMAS EVE \ud83c\udf84"
+        ],
+        "is_breaking_event": true,
+        "index": 13,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
+        "source_type": "clip",
+        "broadcaster": "stableronaldo",
+        "title": "This is helping me be creative",
+        "source_url": "https://www.twitch.tv/stableronaldo/clip/CogentCogentPepperDogFace-SZvhW2TSTJFxe37S",
+        "hype_score": 1444.96,
+        "peak_mps": 7.0,
+        "unique_chatters": 33,
+        "hype_ratio": 0.11,
+        "sample_messages": [
+          "???",
+          "WW RON",
+          "what",
+          "WW desktop stream aga"
+        ],
+        "view_count": 4680,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 64.1,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: stableronaldo (25,371 live): \ud83c\udf84 PO BOX \ud83c\udf84 JOIN NOW \ud83c\udf84 MERRY CHRISTMA"
+        ],
+        "is_breaking_event": true,
+        "index": 14,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "source_type": "clip",
+        "broadcaster": "KaiCenat",
+        "title": "ron mail",
+        "source_url": "https://www.twitch.tv/kaicenat/clip/SourRenownedHumanRlyTho-x7kZkXPpw8aSH0V_",
+        "hype_score": 1438.9,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 5229,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 44.9,
+        "matched_trends": [
+          "EVENT:Live Stream Surge: KaiCenat (37,493 live): \ud83c\udf81AMP SECRET SANTA\ud83c\udf81BUYING GIFTS FOR FRIEND",
+          "Amp Secret"
+        ],
+        "is_breaking_event": true,
+        "index": 15,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
         "preview_url": null,
         "raw_grid_url": null,
         "rendered": false
