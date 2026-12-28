@@ -1,5 +1,5 @@
 {
-  "server_time_utc": "2026-12-28T05:02:23.839999+00:00",
+  "server_time_utc": "2026-12-28T09:03:17.622794+00:00",
   "cloud_mode": true,
   "cloud_repo": "Fluff485/viral-shorts-bot",
   "snapshot_source": "github_actions",
@@ -20,6 +20,24 @@
     "instagram_authenticated": false,
     "quarantined_count": 3,
     "recent_uploads": [
+      {
+        "source_key": "clip:AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+        "source_type": "clip",
+        "broadcaster": "Jynxzi",
+        "title": "JYNXZI INSTANTLY THREW HIS CHESS GAME! #Chess #Gaming #Shorts",
+        "source_url": "https://www.twitch.tv/jynxzi/clip/AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+        "hype_score": 2381.01,
+        "peak_mps": 15.8,
+        "youtube_video_id": null,
+        "tiktok_publish_id": "v_inbox_file~v2.7724277738407905301",
+        "instagram_media_id": null,
+        "created_at": "2026-12-28T09:03:14.122220+00:00",
+        "youtube_url": null,
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Jynxzi_clip_AggressiveAffluentMarrowTebo_short_preview.jpg",
+        "video_url": null,
+        "social_video_url": null,
+        "caption_text": "JYNXZI INSTANTLY THREW HIS CHESS GAME!\n\nTwitch chat exploded at 15.8 msgs/sec watching @Jynxzi in Chess! Follow for daily viral clips.\n\n#Chess #Jynxzi #TwitchClips #Gaming #FunnyMoments #GamingMemes #Trending #Viral #FYP"
+      },
       {
         "source_key": "clip:BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
         "source_type": "clip",
@@ -541,24 +559,6 @@
         "video_url": null,
         "social_video_url": null,
         "caption_text": "XQC BROKE CHAT OVER CHESS!\n\nChat went crazy at 13.2 msgs/sec watching @xQc! Follow for the biggest viral moments & breaking drops.\n\n#IRL #xQc #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
-      },
-      {
-        "source_key": "clip:BashfulBigGoblinDxAbomb-alMOTqfqp5bp0FS9",
-        "source_type": "clip",
-        "broadcaster": "KaiCenat",
-        "title": "KaiCenat: KAI CENAT EXPOSES A SCAMMER! #IRL #Viral #Shorts",
-        "source_url": "https://www.twitch.tv/kaicenat/clip/BashfulBigGoblinDxAbomb-alMOTqfqp5bp0FS9",
-        "hype_score": 1022.7,
-        "peak_mps": 0.0,
-        "youtube_video_id": null,
-        "tiktok_publish_id": "v_inbox_file~v2.7721737581070862343",
-        "instagram_media_id": null,
-        "created_at": "2026-12-21T12:47:43.174506+00:00",
-        "youtube_url": null,
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/KaiCenat_clip_BashfulBigGoblinDxAbomb-al_short_preview.jpg",
-        "video_url": null,
-        "social_video_url": null,
-        "caption_text": "KAI CENAT EXPOSES A SCAMMER!\n\n@KaiCenat went viral! Follow for daily trending moments & breaking drops.\n\n#IRL #KaiCenat #SpeedShow #ShowTrailer #StreamerClips #ViralMoments #PopCulture #Trending #Viral #FYP"
       }
     ],
     "tiktok_is_sandbox": true
@@ -572,8 +572,14 @@
       "creator_nickname": "Certified Gamer Moments"
     },
     "statuses": {
-      "v_inbox_file~v2.7724215672162682886": {
+      "v_inbox_file~v2.7724277738407905301": {
         "status": "PROCESSING_UPLOAD",
+        "post_ids": [],
+        "post_url": null,
+        "fail_reason": null
+      },
+      "v_inbox_file~v2.7724215672162682886": {
+        "status": "SEND_TO_USER_INBOX",
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
@@ -613,18 +619,23 @@
         "post_ids": [],
         "post_url": null,
         "fail_reason": null
-      },
-      "v_inbox_file~v2.7723651097352767494": {
-        "status": "SEND_TO_USER_INBOX",
-        "post_ids": [],
-        "post_url": null,
-        "fail_reason": null
       }
     },
     "pending_inbox_count": 7,
-    "checked_at": "2026-12-28T05:02:23.839267+00:00"
+    "checked_at": "2026-12-28T09:03:17.621793+00:00"
   },
   "incidents": [
+    {
+      "incident_id": 180,
+      "created_at": "2026-12-28T09:02:55.363210+00:00",
+      "stage": "youtube",
+      "category": "auth_expired",
+      "error_type": "RefreshError",
+      "message": "('invalid_grant: Bad Request', {'error': 'invalid_grant', 'error_description': 'Bad Request'})",
+      "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
+      "source_key": "clip:AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
+      "auto_recovered": false
+    },
     {
       "incident_id": 179,
       "created_at": "2026-12-28T05:02:00.132192+00:00",
@@ -778,17 +789,6 @@
       "remediation": "Authentication token for youtube expired or was revoked. Re-authenticate via 'gta6-shorts auth-youtube' (or skip youtube until refreshed).",
       "source_key": "clip:DeterminedFurtiveEggplantNerfRedBlaster-X_lm5pyXD_cImjIt",
       "auto_recovered": false
-    },
-    {
-      "incident_id": 165,
-      "created_at": "2026-12-26T12:30:49.117903+00:00",
-      "stage": "tiktok",
-      "category": "quota_exceeded",
-      "error_type": "RuntimeError",
-      "message": "TikTok init failed (400): spam_risk_too_many_pending_share \u2014 TikTok limits accounts to 5 pending Inbox shares per rolling 24h window. Open the TikTok mobile app -> Inbox -> System Notifications to post/clear pending drafts (and ensure local + GitHub Actions aren't double-uploading), or wait for the 24h window to reset.",
-      "remediation": "Skip tiktok for the remainder of the quota window (e.g. --skip-tiktok) and continue publishing to healthy platforms.",
-      "source_key": "clip:PopularCleanPresidentSSSsss-CW-62Pn5nRDroP6v",
-      "auto_recovered": false
     }
   ],
   "quarantined": [
@@ -917,141 +917,81 @@
   "candidates_cache": {
     "game": "Trending (IRL, Events & Gaming)",
     "breaking_drop_mode": false,
-    "active_events": [
-      {
-        "id": "gta6-drops",
-        "name": "GTA 6 Trailers, Leaks & Creator Marathons",
-        "status": "WATCHING",
-        "boost_multiplier": 1.5,
-        "recommended_lookback_hours": 48,
-        "keywords": [
-          "gta 6",
-          "gta vi",
-          "rockstar games",
-          "vice city",
-          "lucia",
-          "jason gta"
-        ],
-        "categories": [
-          "Grand Theft Auto VI"
-        ],
-        "creators": [
-          "kaicenat",
-          "ishowspeed",
-          "xqc",
-          "jynxzi",
-          "caseoh_"
-        ],
-        "niche": "gaming",
-        "reason": "Live signals matched watchlist keywords: ['gta 6']"
-      },
-      {
-        "id": "live-surge-caseoh_",
-        "name": "Live Stream Surge: caseoh_ (60,661 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "caseoh_",
-          "spooky"
-        ],
-        "categories": [
-          "Games + Demos"
-        ],
-        "creators": [
-          "caseoh_"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-xqc",
-        "name": "Live Stream Surge: xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTA",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "xqc",
-          "megacook games",
-          "games inc",
-          "inc big",
-          "big updates"
-        ],
-        "categories": [
-          "Just Chatting"
-        ],
-        "creators": [
-          "xqc"
-        ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-lvndmark",
-        "name": "Live Stream Surge: LVNDMARK (21,884 live): [PAID + FREE !DROPS] SEASON 2 IS HERE | !",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "lvndmark",
-          "paid free",
-          "free drops",
-          "drops season",
-          "season here"
-        ],
-        "categories": [
-          "Escape from Tarkov"
-        ],
-        "creators": [
-          "lvndmark"
-        ],
-        "niche": "gaming",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      },
-      {
-        "id": "live-surge-yourragegaming",
-        "name": "Live Stream Surge: yourragegaming (14,166 live): YRG TWITTER COMMS... + YRG MARATHON",
-        "status": "LIVE_SURGE",
-        "boost_multiplier": 2.6,
-        "recommended_lookback_hours": 6,
-        "keywords": [
-          "yourragegaming",
-          "yrg twitter",
-          "twitter comms",
-          "comms yrg",
-          "yrg marathon"
-        ],
-        "categories": [
-          "Just Chatting"
-        ],
-        "creators": [
-          "yourragegaming"
-        ],
-        "niche": "irl",
-        "reason": "High-concurrency live broadcast surge detected on Twitch."
-      }
-    ],
+    "active_events": [],
     "top_themes": [
       {
-        "theme": "Best",
+        "theme": "League Legends",
         "keywords": [
-          "best",
-          "best performances",
-          "performances",
-          "best lethal",
-          "lethal company",
-          "company moments",
-          "moments lethalcompany"
+          "league legends",
+          "lol tencent",
+          "tencent shut",
+          "shut down",
+          "down league",
+          "league of legends",
+          "league",
+          "legends"
         ],
         "sources": [
-          "breaking_news",
+          "google_trends",
+          "twitch_category",
           "youtube_viral"
         ],
         "niche": "irl",
-        "heat_score": 80.6,
+        "heat_score": 100.0,
         "sample_headlines": [
-          "The 26 Best Live Performances of 2026",
-          "The best lethal company moments! \ud83d\ude02 #lethalcompany #gaming #viral #funny #shorts"
+          "lol",
+          "League of Legends",
+          "TOP 30 VIRAL LEAGUE OF LEGENDS SHORTS OF ALL TIME!"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "League",
+        "keywords": [
+          "league",
+          "league of legends",
+          "league legends",
+          "legends",
+          "top league",
+          "legends all",
+          "top",
+          "top satisfying"
+        ],
+        "sources": [
+          "twitch_category",
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "League of Legends",
+          "TOP 30 VIRAL LEAGUE OF LEGENDS SHORTS OF ALL TIME!",
+          "TOP 50 MOST SATISFYING LEAGUE OF LEGENDS CLIPS OF 2024!"
+        ],
+        "is_breaking_drop": false
+      },
+      {
+        "theme": "Legends",
+        "keywords": [
+          "legends",
+          "league of legends",
+          "league legends",
+          "league",
+          "top league",
+          "legends all",
+          "top",
+          "viewed league"
+        ],
+        "sources": [
+          "twitch_category",
+          "youtube_viral"
+        ],
+        "niche": "irl",
+        "heat_score": 100.0,
+        "sample_headlines": [
+          "League of Legends",
+          "TOP 30 VIRAL LEAGUE OF LEGENDS SHORTS OF ALL TIME!",
+          "MOST VIEWED LEAGUE OF LEGENDS CLIPS OF ALL TIME!"
         ],
         "is_breaking_drop": false
       },
@@ -1104,96 +1044,58 @@
         "is_breaking_drop": false
       },
       {
-        "theme": "Megacook Games",
+        "theme": "Kai Speed",
         "keywords": [
-          "megacook games",
-          "xqc",
-          "games inc",
-          "inc big"
+          "kai speed",
+          "speed show",
+          "show trailer",
+          "kai"
         ],
         "sources": [
-          "twitch_live"
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATC"
+          "The Kai N' Speed Show | Official Trailer"
         ],
-        "is_breaking_drop": false
+        "is_breaking_drop": true
       },
       {
-        "theme": "Games Inc",
+        "theme": "Speed Show",
         "keywords": [
-          "games inc",
-          "xqc",
-          "megacook games",
-          "inc big"
+          "speed show",
+          "kai speed",
+          "show trailer",
+          "kai"
         ],
         "sources": [
-          "twitch_live"
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATC"
+          "The Kai N' Speed Show | Official Trailer"
         ],
-        "is_breaking_drop": false
+        "is_breaking_drop": true
       },
       {
-        "theme": "Inc Big",
+        "theme": "Show Trailer",
         "keywords": [
-          "inc big",
-          "xqc",
-          "megacook games",
-          "games inc"
+          "show trailer",
+          "kai speed",
+          "speed show",
+          "kai"
         ],
         "sources": [
-          "twitch_live"
+          "youtube_viral"
         ],
         "niche": "irl",
         "heat_score": 100.0,
         "sample_headlines": [
-          "xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATC"
+          "The Kai N' Speed Show | Official Trailer"
         ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Big Updates",
-        "keywords": [
-          "big updates",
-          "xqc",
-          "megacook games",
-          "games inc",
-          "inc big"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATC"
-        ],
-        "is_breaking_drop": false
-      },
-      {
-        "theme": "Updates Tap",
-        "keywords": [
-          "updates tap",
-          "xqc",
-          "megacook games",
-          "games inc",
-          "inc big"
-        ],
-        "sources": [
-          "twitch_live"
-        ],
-        "niche": "irl",
-        "heat_score": 100.0,
-        "sample_headlines": [
-          "xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTAP IN\ud83d\udc7eBUILDING SOMETHING CRAZY\ud83d\udc7eWATC"
-        ],
-        "is_breaking_drop": false
+        "is_breaking_drop": true
       }
     ],
     "youtube_uploads_today_pt": 0,
@@ -1202,104 +1104,30 @@
     "instagram_enabled": false,
     "candidates": [
       {
-        "source_key": "clip:BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "cute",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/BigFastCasetteShazBotstix-ogytDufWpas9p-0Y",
-        "hype_score": 4555.65,
-        "peak_mps": 11.2,
-        "unique_chatters": 170,
-        "hype_ratio": 0.33,
-        "sample_messages": [
-          "HE IS STALKING YOU",
-          "Can I go make food rq? I\u2019ll leave the stream on",
-          "What???",
-          "CASE CAN I DLEEP OFF STREAM",
-          "Nahhh",
-          "NO GO BACK",
-          "MONSTER PERMIT",
-          "HE VERY CUTE"
-        ],
-        "view_count": 13796,
+        "source_key": "yt:Q83pQ7AuU8Y",
+        "source_type": "youtube_clip",
+        "broadcaster": "Speed gaming Hub",
+        "title": "Speed became IshowDiddy when Kai scared him #ishowspeed #kaicenat #funnmoments",
+        "source_url": "https://www.youtube.com/watch?v=Q83pQ7AuU8Y",
+        "hype_score": 247.69,
+        "peak_mps": 0.0,
+        "unique_chatters": 0,
+        "hype_ratio": 0.0,
+        "sample_messages": [],
+        "view_count": 8714,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "The Backrooms: Threshold",
-        "niche": "gaming",
-        "views_per_hour": 102.9,
+        "clip_trim_start_sec": 0.0,
+        "category_name": "Real Life / YouTube Viral",
+        "niche": "irl",
+        "views_per_hour": 0.0,
         "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (60,661 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
+          "Kai Speed",
+          "Speed Show",
+          "Show Trailer"
         ],
         "is_breaking_event": true,
         "index": 1,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_BigFastCasetteShazBotstix-o_short_preview.jpg",
-        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/caseoh__clip_BigFastCasetteShazBotstix-o_short_raw_grid.jpg",
-        "rendered": true
-      },
-      {
-        "source_key": "clip:FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
-        "source_type": "clip",
-        "broadcaster": "caseoh_",
-        "title": "still man",
-        "source_url": "https://www.twitch.tv/caseoh_/clip/FrailJoyousBananaDAESuppy-SEzgbKzeasMGxRzO",
-        "hype_score": 1403.61,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 5048,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "The Backrooms: Threshold",
-        "niche": "gaming",
-        "views_per_hour": 37.6,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: caseoh_ (60,661 live): \ud83d\udfe8SPOOKY TIME\ud83d\udfe8"
-        ],
-        "is_breaking_event": true,
-        "index": 2,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:BoredHomelyAmazonFreakinStinkin-DglFd1xsX4Bn2bGA",
-        "source_type": "clip",
-        "broadcaster": "xQc",
-        "title": "xqc new game?",
-        "source_url": "https://www.twitch.tv/xqc/clip/BoredHomelyAmazonFreakinStinkin-DglFd1xsX4Bn2bGA",
-        "hype_score": 1242.59,
-        "peak_mps": 0.0,
-        "unique_chatters": 0,
-        "hype_ratio": 0.0,
-        "sample_messages": [],
-        "view_count": 1300,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 2.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 43.7,
-        "matched_trends": [
-          "EVENT:Live Stream Surge: xQc (45,112 live): \ud83d\udc7eLIVE\ud83d\udc7eMEGACOOK \ud83d\udc7e NEW GAMES INC \ud83d\udc7eBIG UPDATES\ud83d\udc7eTA",
-          "Megacook Games",
-          "Games Inc",
-          "Inc Big"
-        ],
-        "is_breaking_event": true,
-        "index": 3,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1315,10 +1143,10 @@
         "broadcaster": "IShowSpeed",
         "title": "GTA 6 ENDING PART 3",
         "source_url": "https://www.twitch.tv/ishowspeed/clip/VivaciousDaintyVanillaKAPOW-UM7gW9-hUkR1r6Cl",
-        "hype_score": 3848.42,
+        "hype_score": 2561.17,
         "peak_mps": 12.6,
-        "unique_chatters": 239,
-        "hype_ratio": 0.56,
+        "unique_chatters": 237,
+        "hype_ratio": 0.55,
         "sample_messages": [
           "???????",
           "??????????????????",
@@ -1329,18 +1157,16 @@
           "NO F WAY",
           "l cutscene"
         ],
-        "view_count": 20399,
+        "view_count": 21703,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Grand Theft Auto VI",
         "niche": "gaming",
-        "views_per_hour": 127.5,
-        "matched_trends": [
-          "EVENT:GTA 6 Trailers, Leaks & Creator Marathons"
-        ],
+        "views_per_hour": 132.3,
+        "matched_trends": [],
         "is_breaking_event": false,
-        "index": 4,
+        "index": 2,
         "mood": "serious_or_story",
         "is_funny": false,
         "comedy_score": 0.05,
@@ -1356,10 +1182,10 @@
         "broadcaster": "Jynxzi",
         "title": "oops",
         "source_url": "https://www.twitch.tv/jynxzi/clip/AggressiveAffluentMarrowTebowing-YiX1uTm5_87FvyWe",
-        "hype_score": 2737.96,
+        "hype_score": 2381.01,
         "peak_mps": 15.8,
-        "unique_chatters": 197,
-        "hype_ratio": 0.52,
+        "unique_chatters": 189,
+        "hype_ratio": 0.54,
         "sample_messages": [
           "LUL LUL LUL LUL LUL",
           "PogChamp PogChamp PogChamp PogChamp PogChamp",
@@ -1370,24 +1196,24 @@
           "LUL",
           "LUL LUL LUL"
         ],
-        "view_count": 1781,
+        "view_count": 2369,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Chess",
         "niche": "gaming",
-        "views_per_hour": 319.1,
+        "views_per_hour": 245.6,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 5,
+        "index": 3,
         "mood": "comedy_slapstick",
         "is_funny": true,
         "comedy_score": 0.53,
         "recommended_meme_sfx": "slide_whistle",
         "mood_reason": "High chat laughter (88%, score=0.53) -> slide_whistle.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
+        "preview_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Jynxzi_clip_AggressiveAffluentMarrowTebo_short_preview.jpg",
+        "raw_grid_url": "https://raw.githubusercontent.com/Fluff485/viral-shorts-bot/cloud-state/previews/Jynxzi_clip_AggressiveAffluentMarrowTebo_short_raw_grid.jpg",
+        "rendered": true
       },
       {
         "source_key": "clip:ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm",
@@ -1395,10 +1221,10 @@
         "broadcaster": "Jynxzi",
         "title": "present",
         "source_url": "https://www.twitch.tv/jynxzi/clip/ScaryWittyNeanderthalPRChase-HCC9a4A1VpCAhybm",
-        "hype_score": 1784.89,
-        "peak_mps": 12.4,
-        "unique_chatters": 172,
-        "hype_ratio": 0.33,
+        "hype_score": 1854.16,
+        "peak_mps": 13.0,
+        "unique_chatters": 167,
+        "hype_ratio": 0.32,
         "sample_messages": [
           "wwwwww",
           "L bully",
@@ -1409,16 +1235,16 @@
           "L AI",
           "WWWW"
         ],
-        "view_count": 6314,
+        "view_count": 6544,
         "start_sec": null,
         "end_sec": null,
-        "clip_trim_start_sec": 4.0,
+        "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 118.6,
+        "views_per_hour": 114.2,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 6,
+        "index": 4,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.0,
@@ -1429,12 +1255,90 @@
         "rendered": false
       },
       {
+        "source_key": "clip:PluckyNurturingCrowWholeWheat-S2XinZOUWS4BSLTa",
+        "source_type": "clip",
+        "broadcaster": "Emiru",
+        "title": "Emi introduces her Dad, Greg",
+        "source_url": "https://www.twitch.tv/emiru/clip/PluckyNurturingCrowWholeWheat-S2XinZOUWS4BSLTa",
+        "hype_score": 1690.6,
+        "peak_mps": 14.6,
+        "unique_chatters": 198,
+        "hype_ratio": 0.33,
+        "sample_messages": [
+          "F OFF KID",
+          "BASED  \u034f",
+          "BASED",
+          "BASED No",
+          "AURA",
+          "SAJJ",
+          "BASED",
+          "GIGACHAD  \"no\""
+        ],
+        "view_count": 946,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 17.0,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 93.0,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 5,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.0,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
+        "source_key": "clip:CourteousSuspiciousLocustPipeHype-BewiDGEcyfnR3k4p",
+        "source_type": "clip",
+        "broadcaster": "xQc",
+        "title": "hahah",
+        "source_url": "https://www.twitch.tv/xqc/clip/CourteousSuspiciousLocustPipeHype-BewiDGEcyfnR3k4p",
+        "hype_score": 1594.18,
+        "peak_mps": 14.2,
+        "unique_chatters": 126,
+        "hype_ratio": 0.33,
+        "sample_messages": [
+          "gta npc lmao",
+          "HOLY",
+          "OMEGALUL",
+          "garbage creating lag machine PogU",
+          "wtf is this",
+          "wtf im i watching",
+          "HE COOCKED Cinema",
+          "MEGALUL"
+        ],
+        "view_count": 1422,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": null,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 58.2,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 6,
+        "mood": "hype_clutch",
+        "is_funny": false,
+        "comedy_score": 0.18,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.18); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
         "source_key": "clip:ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
         "source_type": "clip",
         "broadcaster": "HasanAbi",
         "title": "oh god.",
         "source_url": "https://www.twitch.tv/hasanabi/clip/ElatedLachrymoseBasenjiMoreCowbell-Oy8Cd3jwtMIijgeK",
-        "hype_score": 1362.62,
+        "hype_score": 1366.2,
         "peak_mps": 8.8,
         "unique_chatters": 160,
         "hype_ratio": 0.38,
@@ -1448,13 +1352,13 @@
           "MONKA",
           "ICANT STUPID"
         ],
-        "view_count": 9902,
+        "view_count": 10144,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 1.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 124.5,
+        "views_per_hour": 121.3,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 7,
@@ -1473,7 +1377,7 @@
         "broadcaster": "Lacy",
         "title": "LMFAO LACY X CLIX",
         "source_url": "https://www.twitch.tv/lacy/clip/ArtisticPatientSnailPartyTime-7-Rz0UPukny6mzqF",
-        "hype_score": 1349.75,
+        "hype_score": 1356.15,
         "peak_mps": 9.0,
         "unique_chatters": 102,
         "hype_ratio": 0.41,
@@ -1487,13 +1391,13 @@
           "OOOO",
           "OOOO"
         ],
-        "view_count": 14215,
+        "view_count": 14874,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 10.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 111.9,
+        "views_per_hour": 113.5,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 8,
@@ -1507,54 +1411,15 @@
         "rendered": false
       },
       {
-        "source_key": "clip:PluckyNurturingCrowWholeWheat-S2XinZOUWS4BSLTa",
-        "source_type": "clip",
-        "broadcaster": "Emiru",
-        "title": "Emi introduces her Dad, Greg",
-        "source_url": "https://www.twitch.tv/emiru/clip/PluckyNurturingCrowWholeWheat-S2XinZOUWS4BSLTa",
-        "hype_score": 1313.29,
-        "peak_mps": 13.6,
-        "unique_chatters": 133,
-        "hype_ratio": 0.29,
-        "sample_messages": [
-          "F OFF KID",
-          "BASED  \u034f",
-          "BASED",
-          "BASED No",
-          "AURA",
-          "SAJJ",
-          "BASED",
-          "GIGACHAD  \"no\""
-        ],
-        "view_count": 582,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": 1.0,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 95.2,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 9,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
         "source_key": "clip:ScaryGracefulSquidJonCarnage-p0LmX2G3tgRDTNnt",
         "source_type": "clip",
         "broadcaster": "Emiru",
         "title": "Emi introduces her Mom",
         "source_url": "https://www.twitch.tv/emiru/clip/ScaryGracefulSquidJonCarnage-p0LmX2G3tgRDTNnt",
-        "hype_score": 1145.64,
+        "hype_score": 1330.23,
         "peak_mps": 15.8,
-        "unique_chatters": 114,
-        "hype_ratio": 0.07,
+        "unique_chatters": 150,
+        "hype_ratio": 0.11,
         "sample_messages": [
           "HI!!!",
           "HELLOOOOOOO",
@@ -1565,16 +1430,16 @@
           "LUL",
           "ABOBA"
         ],
-        "view_count": 383,
+        "view_count": 543,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 65.9,
+        "views_per_hour": 55.0,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 10,
+        "index": 9,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.03,
@@ -1585,15 +1450,54 @@
         "rendered": false
       },
       {
+        "source_key": "clip:KitschySneakyLarkTinyFace-M1nhc6MCw5XSXvWG",
+        "source_type": "clip",
+        "broadcaster": "summit1g",
+        "title": "SUMMIT YOINK",
+        "source_url": "https://www.twitch.tv/summit1g/clip/KitschySneakyLarkTinyFace-M1nhc6MCw5XSXvWG",
+        "hype_score": 855.98,
+        "peak_mps": 6.8,
+        "unique_chatters": 52,
+        "hype_ratio": 0.49,
+        "sample_messages": [
+          "no way",
+          "clip it",
+          "LMAO",
+          "LMAO",
+          "KEKW",
+          "NOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO",
+          "LMAO",
+          "KEKW"
+        ],
+        "view_count": 7087,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 1.0,
+        "category_name": "ROB RUN",
+        "niche": "gaming",
+        "views_per_hour": 47.5,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 10,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.4,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.40); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
         "source_key": "clip:AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV",
         "source_type": "clip",
         "broadcaster": "Lacy",
         "title": "I swear",
         "source_url": "https://www.twitch.tv/lacy/clip/AmazonianOptimisticSnakeGingerPower-s1nhelwwhD1oN2fV",
-        "hype_score": 773.09,
+        "hype_score": 687.39,
         "peak_mps": 7.2,
-        "unique_chatters": 69,
-        "hype_ratio": 0.43,
+        "unique_chatters": 49,
+        "hype_ratio": 0.37,
         "sample_messages": [
           "LL LACY LL",
           "HE DIUDIDIDID",
@@ -1604,13 +1508,13 @@
           "LMAOOOOOO",
           "LL LACY"
         ],
-        "view_count": 1577,
+        "view_count": 1672,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 5.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 57.4,
+        "views_per_hour": 53.0,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 11,
@@ -1624,12 +1528,51 @@
         "rendered": false
       },
       {
+        "source_key": "clip:InventiveCulturedTardigradeEleGiggle-SKgm1hcCqcAn28Cb",
+        "source_type": "clip",
+        "broadcaster": "Emiru",
+        "title": "123",
+        "source_url": "https://www.twitch.tv/emiru/clip/InventiveCulturedTardigradeEleGiggle-SKgm1hcCqcAn28Cb",
+        "hype_score": 666.25,
+        "peak_mps": 6.4,
+        "unique_chatters": 80,
+        "hype_ratio": 0.1,
+        "sample_messages": [
+          "what happened?",
+          "plant died kekw",
+          "KEKW",
+          "w stream",
+          "lmfao bonnie braking shit and walking off",
+          "WW Stream",
+          "ASSEMBLE",
+          "LUL bonneh being bonneh"
+        ],
+        "view_count": 7888,
+        "start_sec": null,
+        "end_sec": null,
+        "clip_trim_start_sec": 2.6,
+        "category_name": "Just Chatting",
+        "niche": "irl",
+        "views_per_hour": 51.1,
+        "matched_trends": [],
+        "is_breaking_event": false,
+        "index": 12,
+        "mood": "neutral_hype",
+        "is_funny": false,
+        "comedy_score": 0.33,
+        "recommended_meme_sfx": "none",
+        "mood_reason": "Hype/excitement clip (comedy_score=0.33); skipping meme SFX.",
+        "preview_url": null,
+        "raw_grid_url": null,
+        "rendered": false
+      },
+      {
         "source_key": "clip:BumblingPrettySowAsianGlow-OFVdbCbtADdk_VuR",
         "source_type": "clip",
         "broadcaster": "Emiru",
         "title": "you still here?",
         "source_url": "https://www.twitch.tv/emiru/clip/BumblingPrettySowAsianGlow-OFVdbCbtADdk_VuR",
-        "hype_score": 655.58,
+        "hype_score": 661.36,
         "peak_mps": 5.2,
         "unique_chatters": 76,
         "hype_ratio": 0.28,
@@ -1643,16 +1586,16 @@
           "witcher 4 and divinity Cinema",
           "Witcher 4 Cinema"
         ],
-        "view_count": 12681,
+        "view_count": 13783,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 20.7,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 84.4,
+        "views_per_hour": 89.4,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 12,
+        "index": 13,
         "mood": "hype_clutch",
         "is_funny": false,
         "comedy_score": 0.16,
@@ -1668,7 +1611,7 @@
         "broadcaster": "HasanAbi",
         "title": "Bang bang bang bang",
         "source_url": "https://www.twitch.tv/hasanabi/clip/HumbleMuddySheepRaccAttack-bHQYnn8DPjY_bhjr",
-        "hype_score": 651.26,
+        "hype_score": 652.67,
         "peak_mps": 7.4,
         "unique_chatters": 36,
         "hype_ratio": 0.32,
@@ -1682,16 +1625,16 @@
           "AAAAAA AGONY",
           "COME ON"
         ],
-        "view_count": 2193,
+        "view_count": 2230,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": null,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 73.4,
+        "views_per_hour": 65.7,
         "matched_trends": [],
         "is_breaking_event": false,
-        "index": 13,
+        "index": 14,
         "mood": "neutral_hype",
         "is_funny": false,
         "comedy_score": 0.08,
@@ -1707,10 +1650,10 @@
         "broadcaster": "pokimane",
         "title": "pokimane: Viewer signal: +239 viewers (+3.7%) | Chat burst 5.1x b",
         "source_url": "https://www.twitch.tv/pokimane/clip/KindPlainBottleOptimizePrime-zpjxy846h-axrtie",
-        "hype_score": 595.27,
+        "hype_score": 637.88,
         "peak_mps": 5.8,
-        "unique_chatters": 92,
-        "hype_ratio": 0.15,
+        "unique_chatters": 120,
+        "hype_ratio": 0.16,
         "sample_messages": [
           "what are their names?!",
           "OMG",
@@ -1721,52 +1664,13 @@
           "NAMES NOWW",
           "pokiSodge  W"
         ],
-        "view_count": 3655,
+        "view_count": 3778,
         "start_sec": null,
         "end_sec": null,
         "clip_trim_start_sec": 18.0,
         "category_name": "Just Chatting",
         "niche": "irl",
-        "views_per_hour": 63.7,
-        "matched_trends": [],
-        "is_breaking_event": false,
-        "index": 14,
-        "mood": "neutral_hype",
-        "is_funny": false,
-        "comedy_score": 0.0,
-        "recommended_meme_sfx": "none",
-        "mood_reason": "Hype/excitement clip (comedy_score=0.00); skipping meme SFX.",
-        "preview_url": null,
-        "raw_grid_url": null,
-        "rendered": false
-      },
-      {
-        "source_key": "clip:SuaveCarelessSharkDoubleRainbow-u8tVLSdHnwmlj1Oq",
-        "source_type": "clip",
-        "broadcaster": "Emiru",
-        "title": "Emiru get's overwhelmed",
-        "source_url": "https://www.twitch.tv/emiru/clip/SuaveCarelessSharkDoubleRainbow-u8tVLSdHnwmlj1Oq",
-        "hype_score": 584.06,
-        "peak_mps": 8.6,
-        "unique_chatters": 46,
-        "hype_ratio": 0.2,
-        "sample_messages": [
-          "WW 5",
-          "WW",
-          "SCHIZO",
-          "READ THE FUCKIN CHAT",
-          "WW",
-          "hi goat emi",
-          "WW purebot",
-          "WW 5"
-        ],
-        "view_count": 456,
-        "start_sec": null,
-        "end_sec": null,
-        "clip_trim_start_sec": null,
-        "category_name": "Just Chatting",
-        "niche": "irl",
-        "views_per_hour": 71.3,
+        "views_per_hour": 61.5,
         "matched_trends": [],
         "is_breaking_event": false,
         "index": 15,
